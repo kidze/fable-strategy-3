@@ -1,0 +1,41 @@
+{
+ "note": "The list the freeze reads (python -m lab.freeze journal/finalists.json). haircut = factor (ii) of PROTOCOL 9; wf_sharpe = factor (i): the LOWEST blind walk-forward Sharpe recorded for the family (journal/walk_forward_table.json, research/_plan/WALK_FORWARD.md), fixed by the PROTOCOL addition of 2026-12-26 07:33 UTC. The kinder readings are in wf_note and in the report.",
+ "finalists": [
+  {"name": "found_trend", "file": "strategies/found_trend/final.py", "haircut": 0.25, "wf_sharpe": 0.55,
+   "wf_note": "one winner a year inside the family (456 variants, 2022-2025)"},
+  {"name": "trend_slow", "file": "strategies/trend_slow/final.py", "haircut": 0.45, "wf_sharpe": 0.99,
+   "wf_note": "first broad 5-minute sweep (210 variants); one winner over all 675 variants gives 1.07"},
+  {"name": "macro_fed", "file": "strategies/macro_fed/final.py", "haircut": 0.25, "wf_sharpe": 0.72,
+   "wf_note": "all 30 inputs on the long/short trend book, run before any choice (384 variants); single gates on the entry's own base give 1.43 (generous: the base was chosen after results)"},
+  {"name": "xsection", "file": "strategies/xsection/final.py", "haircut": 0.25, "wf_sharpe": 0.17,
+   "wf_note": "one winner over the nine single-signal sweeps (724 variants); nine own picks in equal parts give 0.88; the mixes (1.83, 1.23) are flattered"},
+  {"name": "carry_funding", "file": "strategies/carry_funding/final.py", "haircut": 0.45, "wf_sharpe": 0.22,
+   "wf_note": "the blind funding sweep (60 variants, the funding half of the rule only); the entry's own sweep gives 1.74 but is not blind"},
+  {"name": "intraday_momo", "file": "strategies/intraday_momo/final.py", "haircut": 0.25, "wf_sharpe": 0.17,
+   "wf_note": "the first two-sided breakout sweep (90 variants, breakout half only); the first buy-after-fall sweep gives 0.89; the later filtered sweeps (1.26 to 2.00) are flattered"},
+  {"name": "intraday_clock", "file": "strategies/intraday_clock/final.py", "haircut": 0.25, "wf_sharpe": null,
+   "wf_note": "no blind walk-forward exists: the only figure (1.18) is over weekend rules found by a scan of the same years, and no curves were stored; the plan rests on the haircut alone"},
+  {"name": "volatility", "file": "strategies/volatility/final.py", "haircut": 0.25, "wf_sharpe": 0.39,
+   "wf_note": "the first two crash sweeps (84 variants); one winner over all 219 variants gives 1.04 but always picks a trend-gated version, the entry's own shape gives 0.76"},
+  {"name": "events", "file": "strategies/events/final.py", "haircut": 0.25, "wf_sharpe": -0.10,
+   "wf_note": "one winner across the five event kinds (166 variants); within the FOMC reaction sweep alone (60 variants) it is 0.56"},
+  {"name": "cycle_value", "file": "strategies/cycle_value/primary.py", "haircut": 0.25, "wf_sharpe": 0.56,
+   "wf_note": "one winner across the BTC sweeps (1,920 variants), 2022-2025 part (1.02 on 2014-2025); the entry's own sweep gives 1.15; the picks do not choose the entry"},
+  {"name": "cycle_clock", "file": "strategies/cycle_clock/primary.py", "haircut": 0.25, "wf_sharpe": 1.0,
+   "seen": "in cash by the calendar for about 78% of the sealed year (the path follows from three finished cycles); a good or bad sealed mark says almost nothing about the rule",
+   "wf_note": "clock, trend and season sweeps together (161 variants); clock x trend alone gives 1.07; the picks never choose the template clock"},
+  {"name": "positioning", "file": "strategies/positioning/final.py", "haircut": 0.25, "wf_sharpe": 1.26,
+   "seen": "fading the crowd was already watched on 2026 data in the owner's earlier labs; its short side lost in the research years, so a good sealed year earned by shorts would not confirm the tested effect",
+   "wf_note": "auditor's blind pick, one winner at a time over all 996 first-stage variants from 2022 (research/positioning/AUDIT.md); over the 276 crowd-ratio variants it is 1.41 (from 2023) and 1.68 (2024-25); only two to three walk-forward years exist"},
+  {"name": "wide_trend", "file": "strategies/wide_trend/final.py", "haircut": 0.45, "wf_sharpe": 0.14, "wide": true,
+   "wf_note": "lowest of three views of ONE blind grid of 384 variants: the coins outside the lab's nine (PROTOCOL item 20 a); on all tradable coins, which is what the entry trades, it is 0.62 and on the majors 1.17; the file was named the family's entry after both it and the walk-forward's own pick had been judged (research/wide_trend/AUDIT.md)"},
+  {"name": "wide_xsection", "file": "strategies/wide_xsection/final.py", "haircut": 0.25, "wf_sharpe": 0.15, "wide": true,
+   "wf_note": "the blind grid on all tradable coins (300 variants, one winner a year, 2022-2025), recomputed by the auditor; the same grid gives 0.28 outside the nine, 1.08 on the majors and 1.25 on the top 20; the beta-neutral form was chosen after results (research/wide_xsection/AUDIT.md)"}
+ ],
+ "baselines": [
+  {"name": "base_trend", "file": "strategies/_baselines/trend_plain.py"},
+  {"name": "base_btc_hold", "file": "strategies/_baselines/btc_hold.py"},
+  {"name": "base_btc_200d", "file": "strategies/_baselines/btc_200d_long.py"},
+  {"name": "base_wide_trend", "file": "strategies/_baselines/wide_trend_plain.py"}
+ ]
+}

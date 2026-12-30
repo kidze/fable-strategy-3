@@ -1,0 +1,25 @@
+{
+ "name": "macro_fed",
+ "scale": 1.3813680485460325,
+ "parts": [
+  {
+   "file": "strategies/macro_fed/final.py",
+   "alloc": 1.0,
+   "kwargs": null,
+   "sha256": "4a13bf8f72403ad21bd8cc0ec7323e0c925e352ec050006ee19d650fab3ae481"
+  }
+ ],
+ "kind": "finalist",
+ "haircut": 0.25,
+ "wf_sharpe": 0.72,
+ "plan_growth": 0.08144020764577098,
+ "seen": null,
+ "other_scales": {
+  "20%": 1.1011131963274092,
+  "35%": 1.9339152679644454
+ },
+ "past_growth": 0.47489812198818737,
+ "past_drop_inbar": -0.2492522221647161,
+ "weights_sha": "88c1f42f0bac88f9c1a9a940fcb37247b0e95199a885bbee5adb0755cd984fea",
+ "lab_sha": "ae53e752c3d88e411115157dd1cd157c4c5dc895eae846f9cf2589d0dd116b74"
+}

@@ -1,0 +1,29 @@
+primary size for drop 20%: x1.15  CAGR +41.3%  drop -17.9% (in-bar -19.9%)  Calmar 2.31  Sharpe 1.75  avg gross 0.70  max gross 1.77
+primary size for drop 25%: x1.46  CAGR +54.1%  drop -22.3% (in-bar -24.9%)  Calmar 2.42  Sharpe 1.75  avg gross 0.89  max gross 2.27
+primary size for drop 35%: x2.13  CAGR +84.4%  drop -31.4% (in-bar -34.9%)  Calmar 2.69  Sharpe 1.76  avg gross 1.31  max gross 3.43
+primary bootstrap at x1 (20-day blocks): drop median -14.8%, 1-in-20 -22.7%, growth 5..95% +20%..+55%
+primary Sharpe by year: 2020:2.31 2021:2.05 2022:1.55 2023:2.06 2024:2.17 2025:0.75
+alt1 size for drop 20%: x0.62  CAGR +19.3%  drop -19.5% (in-bar -19.9%)  Calmar 0.99  Sharpe 1.16  avg gross 0.56  max gross 1.08
+alt1 size for drop 25%: x0.80  CAGR +24.8%  drop -24.4% (in-bar -25.0%)  Calmar 1.02  Sharpe 1.17  avg gross 0.71  max gross 1.43
+alt1 size for drop 35%: x1.17  CAGR +36.5%  drop -34.2% (in-bar -34.9%)  Calmar 1.07  Sharpe 1.16  avg gross 1.05  max gross 2.28
+alt1 bootstrap at x1 (20-day blocks): drop median -29.3%, 1-in-20 -48.3%, growth 5..95% +8%..+61%
+alt1 Sharpe by year: 2020:-1.70 2021:1.69 2022:0.62 2023:2.43 2024:1.75 2025:-0.06
+
+daily correlation with primary and alt1
+                                primary  alt1
+primary                            1.00  0.76
+alt1                               0.76  1.00
+trend_book                         0.19 -0.10
+cycle_clock/alt1                   0.08 -0.08
+cycle_clock/alt2                   0.07 -0.07
+cycle_clock/primary                0.05 -0.07
+cycle_clock/ref_alt_clock_only    -0.07 -0.09
+cycle_clock/ref_alt_trend_only     0.05 -0.12
+cycle_clock/ref_btc_clock_only    -0.02 -0.08
+cycle_clock/ref_btc_trend_only     0.03 -0.09
+trend_slow/alt1                    0.03 -0.09
+trend_slow/alt2                    0.11 -0.09
+trend_slow/primary                 0.11 -0.09
+volatility/alt1                    0.26  0.07
+volatility/alt2                    0.23  0.31
+volatility/primary                 0.14  0.20

@@ -1,0 +1,21 @@
+{
+ "name": "base_wide_trend",
+ "scale": 0.9734832358741423,
+ "parts": [
+  {
+   "file": "strategies/_baselines/wide_trend_plain.py",
+   "alloc": 1.0,
+   "kwargs": null,
+   "sha256": "74fbf47d6936edaac40ec15da3142859ba75913dc949c0ab372e79f8af972ea1"
+  }
+ ],
+ "kind": "baseline",
+ "other_scales": {
+  "20%": 0.7787865886993139,
+  "35%": 1.2278127945911028
+ },
+ "past_growth": 0.1861164858686224,
+ "past_drop_inbar": -0.24509620819078537,
+ "weights_sha": "6c16fd98da9b6859bcb3cf828c4fc554e88af0d3667ccf4d3788b5e94dcb3938",
+ "lab_sha": "ae53e752c3d88e411115157dd1cd157c4c5dc895eae846f9cf2589d0dd116b74"
+}

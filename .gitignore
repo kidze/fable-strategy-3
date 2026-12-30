@@ -1,0 +1,10 @@
+.venv/
+data/
+scratch/
+__pycache__/
+*.pyc
+.pytest_cache/
+results/curves/
+results/tmp/
+*.npy
+*.tmp

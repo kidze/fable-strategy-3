@@ -1,0 +1,74 @@
+{
+ "name": "mix_plan_blind",
+ "scale": 1.9254675629889284,
+ "parts": [
+  {
+   "file": "strategies/trend_slow/final.py",
+   "alloc": 0.12461038591531612,
+   "kwargs": null,
+   "sha256": "30ab1869c12315922d853d9ffa31a525476c06b60901e90a755fe78de19dfb47"
+  },
+  {
+   "file": "strategies/intraday_clock/final.py",
+   "alloc": 0.17583227402571922,
+   "kwargs": null,
+   "sha256": "aabcef5cf9a232531962d32e7b3eb6b8b5efc6b4e64559ad52de42aa2e969926"
+  },
+  {
+   "file": "strategies/cycle_value/primary.py",
+   "alloc": 0.09124775679173268,
+   "kwargs": null,
+   "sha256": "b1595a6394ddaa3f1fd25254f099da6c5dc27656fc1eb54bb6cf5534b8968719"
+  },
+  {
+   "file": "strategies/volatility/final.py",
+   "alloc": 0.09560927394955422,
+   "kwargs": null,
+   "sha256": "d7d10fd66b1e776e3ba6846a6c7f122db6c3af8cbfccf56b6fa8cae479c78d6a"
+  },
+  {
+   "file": "strategies/carry_funding/final.py",
+   "alloc": 0.16366076883679498,
+   "kwargs": null,
+   "sha256": "a509247c5e84b28a4d9709467faad7d0e86e46988f223bbaeb227db109494d85"
+  },
+  {
+   "file": "strategies/intraday_momo/final.py",
+   "alloc": 0.12802271646499594,
+   "kwargs": null,
+   "sha256": "992f6239acb7561876c919ef615b7eaaf94046d40390830f0160bae33719ec4c"
+  },
+  {
+   "file": "strategies/wide_xsection/final.py",
+   "alloc": 0.3439148783910735,
+   "kwargs": null,
+   "sha256": "56e6a100b80a2ea26a7a8634aa494f4557ed6a1fdc9bde1f39ff3ec46eea1b63"
+  },
+  {
+   "file": "strategies/wide_trend/final.py",
+   "alloc": 0.07805879471428998,
+   "kwargs": null,
+   "sha256": "23fae97b43fa52ea95c6a25d22e7e46246b5df562abba0fde9273be7fc0ad096"
+  }
+ ],
+ "kind": "mix",
+ "plan_growth": 0.10996275559114488,
+ "shares": {
+  "trend_slow": 0.12003582989375253,
+  "intraday_clock": 0.12459029999556474,
+  "cycle_value": 0.14910804461666066,
+  "volatility": 0.17021534834572702,
+  "carry_funding": 0.11189790811865398,
+  "intraday_momo": 0.12780620947512425,
+  "wide_xsection": 0.09979991026681317,
+  "wide_trend": 0.09654644928770367
+ },
+ "other_scales": {
+  "20%": 1.53208674383024,
+  "35%": 2.7764883292993168
+ },
+ "past_growth": 0.7738754149512068,
+ "past_drop_inbar": -0.24793356638794617,
+ "weights_sha": "fcf8d09119427120847859512eb3211a56b33ef5de48bf11ab00a2fd2093d264",
+ "lab_sha": "ae53e752c3d88e411115157dd1cd157c4c5dc895eae846f9cf2589d0dd116b74"
+}

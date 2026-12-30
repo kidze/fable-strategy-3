@@ -1,0 +1,205 @@
+{
+ "shape": [
+  767654,
+  346
+ ],
+ "dtype_ok": true,
+ "ts_byte_identical": true,
+ "main_columns_identical": {
+  "open": true,
+  "high": true,
+  "low": true,
+  "close": true,
+  "volume": true,
+  "valid": true,
+  "funding": true,
+  "fundset": true
+ },
+ "coins_with_nan_or_invalid_in_life": [],
+ "bars_held_against_trades": 722780,
+ "bars_still_short_of_trades": 0,
+ "bars_still_short_list": [],
+ "bars_with_more_trades_left_as_kline": 71,
+ "unknown_funding_spans_not_empty": [],
+ "last_bar_of_live_coins": {
+  "2026-12-25T23:55:00+00:00": 281
+ },
+ "coins_with_values_outside_life": [],
+ "daily_volume_store_vs_1d": {
+  "coin_days": 407339,
+  "coin_days_off_0p5pct": 590,
+  "coin_days_store_short_of_1d_over_0p1pct": 0,
+  "coin_days_store_above_1d_over_0p5pct": 590,
+  "days_with_most_differences": {
+   "2024-10-28": 210,
+   "2025-01-14": 204,
+   "2023-08-16": 147,
+   "2025-01-29": 6,
+   "2025-01-28": 5,
+   "2023-11-30": 5,
+   "2023-09-21": 4,
+   "2023-09-20": 4
+  },
+  "worst": [
+   [
+    "aave",
+    2262,
+    5,
+    0.5064778296607881
+   ],
+   [
+    "crv",
+    2307,
+    5,
+    0.7836721905203088
+   ],
+   [
+    "dash",
+    2517,
+    5,
+    0.11828516138080025
+   ],
+   [
+    "dydx",
+    1933,
+    5,
+    1.3125089139418535
+   ],
+   [
+    "ace",
+    1104,
+    4,
+    0.13156656520248133
+   ],
+   [
+    "arb",
+    1374,
+    4,
+    1.7885673346214395
+   ],
+   [
+    "ata",
+    1723,
+    4,
+    0.12754895010437695
+   ],
+   [
+    "bnx",
+    755,
+    4,
+    0.9852984129092082
+   ],
+   [
+    "egld",
+    2294,
+    4,
+    2.01308623072904
+   ],
+   [
+    "fil",
+    2262,
+    4,
+    0.9714304239856979
+   ],
+   [
+    "gtc",
+    2024,
+    4,
+    2.5693829787967952
+   ],
+   [
+    "inj",
+    1592,
+    4,
+    0.9155388052724662
+   ],
+   [
+    "iota",
+    2509,
+    4,
+    0.25891012929514723
+   ],
+   [
+    "lit",
+    1444,
+    4,
+    1.039134264659919
+   ],
+   [
+    "lpt",
+    1871,
+    4,
+    0.43549643270571714
+   ]
+  ]
+ },
+ "zips": 89753,
+ "zips_checksum_ok": 89753,
+ "zips_failed": [],
+ "download_checksum_failures": [],
+ "raw_bytes": 11210316657,
+ "store_bytes": 17006056742,
+ "eth": {
+  "mine_first": "2019-12-31T00:00:00+00:00",
+  "mine_last": "2026-12-25T23:55:00+00:00",
+  "main_first": "2019-11-27T07:45:00+00:00",
+  "bars_compared": 734976,
+  "main_bars_after_archive_end": 61,
+  "share_identical_open": 0.9999986,
+  "share_within_1e-9_open": 0.9999986,
+  "share_identical_high": 0.9999932,
+  "share_within_1e-9_high": 0.9999932,
+  "share_identical_low": 0.9999986,
+  "share_within_1e-9_low": 0.9999986,
+  "share_identical_close": 0.9999918,
+  "share_within_1e-9_close": 0.9999918,
+  "close_days_with_differences": 3,
+  "close_top_days": [
+   [
+    "2024-10-28",
+    4
+   ],
+   [
+    "2023-11-10",
+    1
+   ],
+   [
+    "2024-03-27",
+    1
+   ]
+  ],
+  "share_identical_volume": 0.9999823,
+  "share_within_1e-9_volume": 0.9999823,
+  "volume_days_with_differences": 5,
+  "volume_top_days": [
+   [
+    "2024-10-28",
+    6
+   ],
+   [
+    "2024-03-28",
+    3
+   ],
+   [
+    "2024-03-27",
+    2
+   ],
+   [
+    "2023-11-10",
+    1
+   ],
+   [
+    "2025-01-29",
+    1
+   ]
+  ],
+  "settlements_main": 7656,
+  "settlements_mine": 7578,
+  "settlements_both": 7578,
+  "settlements_both_same_rate": 7578,
+  "settlement_mismatch_first_last": [
+   "2019-12-31T00:00:00+00:00",
+   "2026-12-25T16:00:00+00:00"
+  ]
+ }
+}

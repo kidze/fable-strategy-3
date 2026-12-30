@@ -1,0 +1,81 @@
+{
+ "name": "mix_blind",
+ "scale": 2.1662743552941106,
+ "parts": [
+  {
+   "file": "strategies/xsection/final.py",
+   "alloc": 0.12949236864064886,
+   "kwargs": null,
+   "sha256": "eef6ed9ad18ceabf3a42b2d40272c1ddacdc509a241796fb7085ce9f90f1b6d5"
+  },
+  {
+   "file": "strategies/found_trend/final.py",
+   "alloc": 0.13956318983759944,
+   "kwargs": null,
+   "sha256": "8604dc5ee3110c6b21a3b407ccb2f658bab98215d06e0e29627314d5ee33b1e3"
+  },
+  {
+   "file": "strategies/intraday_momo/final.py",
+   "alloc": 0.1174415903659275,
+   "kwargs": null,
+   "sha256": "992f6239acb7561876c919ef615b7eaaf94046d40390830f0160bae33719ec4c"
+  },
+  {
+   "file": "strategies/wide_xsection/final.py",
+   "alloc": 0.3154901831800739,
+   "kwargs": null,
+   "sha256": "56e6a100b80a2ea26a7a8634aa494f4557ed6a1fdc9bde1f39ff3ec46eea1b63"
+  },
+  {
+   "file": "strategies/cycle_value/primary.py",
+   "alloc": 0.08370609506535899,
+   "kwargs": null,
+   "sha256": "b1595a6394ddaa3f1fd25254f099da6c5dc27656fc1eb54bb6cf5534b8968719"
+  },
+  {
+   "file": "strategies/events/final.py",
+   "alloc": 0.17982711601626367,
+   "kwargs": null,
+   "sha256": "099ad6ee9b924b4c5365e5905a28b1c1cc18231fc6b8bae56fb98bb30fae7c99"
+  },
+  {
+   "file": "strategies/volatility/final.py",
+   "alloc": 0.08770713117493796,
+   "kwargs": null,
+   "sha256": "d7d10fd66b1e776e3ba6846a6c7f122db6c3af8cbfccf56b6fa8cae479c78d6a"
+  },
+  {
+   "file": "strategies/wide_trend/final.py",
+   "alloc": 0.0716072057086854,
+   "kwargs": null,
+   "sha256": "23fae97b43fa52ea95c6a25d22e7e46246b5df562abba0fde9273be7fc0ad096"
+  },
+  {
+   "file": "strategies/intraday_clock/final.py",
+   "alloc": 0.16129966985104688,
+   "kwargs": null,
+   "sha256": "aabcef5cf9a232531962d32e7b3eb6b8b5efc6b4e64559ad52de42aa2e969926"
+  }
+ ],
+ "kind": "mix",
+ "plan_growth": 0.08534424300872212,
+ "shares": {
+  "xsection": 0.07353237840097755,
+  "found_trend": 0.09076882349233864,
+  "intraday_momo": 0.11724297776093076,
+  "wide_xsection": 0.09155140981027432,
+  "cycle_value": 0.1367842081442031,
+  "events": 0.1311135041452058,
+  "volatility": 0.1561469852100686,
+  "wide_trend": 0.08856684861574146,
+  "intraday_clock": 0.11429286442025972
+ },
+ "other_scales": {
+  "20%": 1.6721629141724412,
+  "35%": 3.073932933319479
+ },
+ "past_growth": 0.9893167185324387,
+ "past_drop_inbar": -0.24995264516858495,
+ "weights_sha": "16a65e5115524af704bd58b344750fb2cd94739a158dd822961f35d66d9b6343",
+ "lab_sha": "ae53e752c3d88e411115157dd1cd157c4c5dc895eae846f9cf2589d0dd116b74"
+}

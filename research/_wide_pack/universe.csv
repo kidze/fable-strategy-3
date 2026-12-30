@@ -1,0 +1,1126 @@
+symbol,name,included,reason,asset,best_median_30d_usd,first_qualified,days,first_day,last_day
+0GUSDT,0g,True,,,179259798.72025,2025-10-16,465.0,2025-09-17,2026-12-25
+1000000BOBUSDT,1000000bob,False,never reached the threshold (best 30-day median $53.7M),,53709621.59657,,488.0,2025-06-05,2026-10-05
+1000000MOGUSDT,1000000mog,False,never reached the threshold (best 30-day median $55.0M),,55024565.41144501,,779.0,2024-11-07,2026-12-25
+1000BONKUSDC,,False,not USDT-margined,,,,,,
+1000BONKUSDT,1000bonk,True,,,678717337.8804035,2023-12-21,1130.0,2023-11-22,2026-12-25
+1000BTTCUSDT,1000bttc,False,never reached the threshold (best 30-day median $9.2M),,9223851.029873,,76.0,2022-01-26,2022-04-11
+1000CATUSDT,1000cat,False,never reached the threshold (best 30-day median $89.4M),,89383209.04788,,796.0,2024-10-21,2026-12-25
+1000CHEEMSUSDT,1000cheems,False,never reached the threshold (best 30-day median $46.9M),,46878553.40841555,,761.0,2024-11-25,2026-12-25
+1000FLOKIUSDT,1000floki,True,,,613682517.887225,2024-03-12,1330.0,2023-05-06,2026-12-25
+1000LUNCBUSD,,False,not USDT-margined,,,,,,
+1000LUNCUSDT,1000lunc,True,,,474661283.75135005,2022-10-08,1569.0,2022-09-09,2026-12-25
+1000PEPEUSDC,,False,not USDT-margined,,,,,,
+1000PEPEUSDT,1000pepe,True,,,2382085836.9974985,2023-06-03,1331.0,2023-05-05,2026-12-25
+1000RATSUSDT,1000rats,True,,,193930142.875265,2024-01-13,1107.0,2023-12-15,2026-12-25
+1000SATSUSDT,1000sats,True,,,455776984.38106334,2024-01-10,1110.0,2023-12-12,2026-12-25
+1000SHIBBUSD,,False,not USDT-margined,,,,,,
+1000SHIBUSDC,,False,not USDT-margined,,,,,,
+1000SHIBUSDT,1000shib,True,,,3554415719.790696,2021-06-08,2056.0,2021-05-10,2026-12-25
+1000WHYUSDT,1000why,False,never reached the threshold (best 30-day median $13.6M),,13635792.23365955,,478.0,2024-11-25,2026-03-17
+1000XECUSDT,1000xec,False,never reached the threshold (best 30-day median $84.6M),,84554665.76390001,,1926.0,2021-09-17,2026-12-25
+1000XUSDT,1000x,False,never reached the threshold (best 30-day median $44.9M),,44944793.445775,,367.0,2024-11-13,2025-11-14
+1INCHUSDT,1inch,True,,,184562930.41125,2021-02-08,2192.0,2020-12-25,2026-12-25
+1MBABYDOGEUSDT,1mbabydoge,True,,,300162192.78071225,2024-10-15,831.0,2024-09-16,2026-12-25
+2ZUSDT,2z,False,never reached the threshold (best 30-day median $82.0M),,82017988.249915,,450.0,2025-10-02,2026-12-25
+42USDT,42,False,never reached the threshold (best 30-day median $11.2M),,11206532.937320001,,96.0,2025-10-27,2026-01-30
+4USDT,4,True,,,191367321.44810998,2025-11-06,444.0,2025-10-08,2026-12-25
+A2ZUSDT,a2z,False,never reached the threshold (best 30-day median $39.3M),,39260093.7675635,,238.0,2025-07-30,2026-03-24
+AAOIUSDT,aaoi,False,never reached the threshold (best 30-day median $64.2M),,64200333.77075,,201.0,2026-06-08,2026-12-25
+AAPLUSDT,aapl,False,never reached the threshold (best 30-day median $77.5M),,77496066.2923,,264.0,2026-04-06,2026-12-25
+AAVEUSDC,,False,not USDT-margined,,,,,,
+AAVEUSDT,aave,True,,,453960947.7185,2021-02-06,2262.0,2020-10-16,2026-12-25
+ABBVUSDT,abbv,False,never reached the threshold (best 30-day median $0.2M),,163763.9339,,61.0,2026-10-26,2026-12-25
+ACEUSDT,ace,True,,,157149448.53985548,2024-01-16,1104.0,2023-12-18,2026-12-25
+ACHUSDT,ach,True,,,140395553.2522725,2025-02-19,1403.0,2023-02-22,2026-12-25
+ACNUSDT,acn,False,never reached the threshold (best 30-day median $0.5M),,469648.76625,,88.0,2026-09-29,2026-12-25
+ACTUSDT,act,True,,,447712729.53615,2024-12-10,775.0,2024-11-11,2026-12-25
+ACUUSDT,acu,False,never reached the threshold (best 30-day median $24.4M),,24429115.4005,,339.0,2026-01-21,2026-12-25
+ACXUSDT,acx,False,never reached the threshold (best 30-day median $60.7M),,60749591.370124996,,610.0,2024-12-06,2026-08-07
+ADABUSD,,False,not USDT-margined,,,,,,
+ADAUSDC,,False,not USDT-margined,,,,,,
+ADAUSDT,ada,False,already in the main store,,2283304528.9916897,2020-07-25,2521.0,2020-01-31,2026-12-25
+ADBEUSDT,adbe,False,never reached the threshold (best 30-day median $1.4M),,1382685.1997,,198.0,2026-06-11,2026-12-25
+AERGOUSDT,aergo,False,never reached the threshold (best 30-day median $37.6M),,37578996.20988,,663.0,2024-09-10,2026-07-23
+AERGOUSDTSETTLED,,False,"archive stub of a settled contract (empty, or a copy of the base symbol's early history)",,,,,,
+AERGOUSDTSETTLEDSETTLED,,False,"archive stub of a settled contract (empty, or a copy of the base symbol's early history)",,,,,,
+AEROUSDT,aero,False,never reached the threshold (best 30-day median $41.2M),,41165871.984095,,752.0,2024-12-04,2026-12-25
+AEVOUSDT,aevo,True,,,241257193.32095,2024-04-11,1018.0,2024-03-13,2026-12-25
+AGIXBUSD,,False,not USDT-margined,,,,,,
+AGIXUSDT,agix,True,,,277099072.376,2023-03-17,496.0,2023-02-16,2024-06-25
+AGLDUSDT,agld,True,,,254085268.93554997,2025-01-04,1246.0,2023-07-29,2026-12-25
+AGPUUSDT,agpu,False,never reached the threshold (best 30-day median $1.1M),,1064180.8974000001,,99.0,2026-09-18,2026-12-25
+AGTUSDT,agt,False,never reached the threshold (best 30-day median $55.8M),,55770772.0169845,,585.0,2025-05-20,2026-12-25
+AI16ZUSDT,ai16z,True,,,342089438.376245,2025-01-31,309.0,2025-01-02,2025-11-06
+AIAUSDT,aia,True,,,204060034.920665,2025-10-17,425.0,2025-09-18,2026-12-25
+AIAUSDTSETTLED,,False,"archive stub of a settled contract (empty, or a copy of the base symbol's early history)",,,,,,
+AIGENSYNUSDT,aigensyn,False,never reached the threshold (best 30-day median $40.3M),,40314021.23764,,241.0,2026-04-29,2026-12-25
+AINUSDT,ain,False,never reached the threshold (best 30-day median $49.1M),,49053990.760205,,534.0,2025-07-10,2026-12-25
+AIOTUSDT,aiot,False,never reached the threshold (best 30-day median $46.9M),,46940857.71187,,605.0,2025-04-30,2026-12-25
+AIOUSDT,aio,False,never reached the threshold (best 30-day median $18.5M),,18512372.07914,,500.0,2025-08-13,2026-12-25
+AIUSDT,ai,True,,,209292466.682785,2024-02-06,842.0,2024-01-08,2026-04-28
+AIXBTUSDT,aixbt,True,,,329270713.45869994,2025-01-18,736.0,2024-12-20,2026-12-25
+AKAMUSDT,akam,False,never reached the threshold (best 30-day median $0.3M),,267664.2206,,81.0,2026-10-06,2026-12-25
+AKEUSDT,ake,True,,,219655196.37248445,2026-07-29,456.0,2025-09-26,2026-12-25
+AKROUSDT,akro,False,never reached the threshold (best 30-day median $55.0M),,54956672.393175006,,494.0,2021-01-19,2022-05-27
+AKTUSDT,akt,False,never reached the threshold (best 30-day median $19.8M),,19815481.15795,,768.0,2024-11-18,2026-12-25
+ALABUSDT,alab,False,never reached the threshold (best 30-day median $6.6M),,6641923.12345,,187.0,2026-06-22,2026-12-25
+ALCHUSDT,alch,True,,,186902810.045575,2025-03-13,718.0,2025-01-07,2026-12-25
+ALGOUSDT,algo,True,,,429653626.631745,2021-04-07,2384.0,2020-06-16,2026-12-25
+ALICEUSDT,alice,True,,,456531241.15425,2021-05-09,2111.0,2021-03-16,2026-12-25
+ALLOUSDT,allo,False,never reached the threshold (best 30-day median $87.2M),,87173392.932855,,410.0,2025-11-11,2026-12-25
+ALLUSDT,all,False,basket or index,,11400397.552299999,,507.0,2025-08-06,2026-12-25
+ALPACAUSDT,alpaca,False,never reached the threshold (best 30-day median $26.1M),,26058912.390625,,252.0,2024-08-22,2025-04-30
+ALPHAUSDT,alpha,True,,,123342888.550945,2021-02-13,1766.0,2020-11-23,2025-09-23
+ALPINEUSDT,alpine,False,never reached the threshold (best 30-day median $31.6M),,31619782.521575,,599.0,2025-05-06,2026-12-25
+ALTUSDT,alt,True,,,249788598.402825,2024-02-23,1066.0,2024-01-25,2026-12-25
+AMATUSDT,amat,False,never reached the threshold (best 30-day median $7.8M),,7793063.43475,,201.0,2026-06-08,2026-12-25
+AMBBUSD,,False,not USDT-margined,,,,,,
+AMBUSDT,amb,False,never reached the threshold (best 30-day median $73.7M),,73716335.8273695,,695.0,2023-03-30,2025-02-21
+AMCUSDT,amc,False,never reached the threshold (best 30-day median $1.2M),,1180017.528475,,99.0,2026-09-18,2026-12-25
+AMDLUSDT,amdl,False,never reached the threshold (best 30-day median $1.4M),,1381408.5654,,36.0,2026-11-20,2026-12-25
+AMDUSDT,amd,False,not a crypto asset: stock,,192827146.85995,2026-11-10,234.0,2026-05-06,2026-12-25
+AMGNUSDT,amgn,False,never reached the threshold (best 30-day median $0.1M),,143803.5577,,58.0,2026-10-29,2026-12-25
+AMZNUSDT,amzn,False,never reached the threshold (best 30-day median $34.6M),,34567084.3362,,320.0,2026-02-09,2026-12-25
+ANCBUSD,,False,not USDT-margined,,,,,,
+ANCUSDT,anc,False,never reached the threshold (best 30-day median $44.4M),,44423613.4113,,67.0,2022-03-08,2022-05-13
+ANDDUSDT,andd,False,never reached the threshold (best 30-day median $0.0M),,0.0,,18.0,2026-12-08,2026-12-25
+ANETUSDT,anet,False,never reached the threshold (best 30-day median $0.6M),,552408.6842,,99.0,2026-09-18,2026-12-25
+ANIMEUSDT,anime,False,never reached the threshold (best 30-day median $95.8M),,95793233.466185,,702.0,2025-01-23,2026-12-25
+ANKRUSDT,ankr,True,,,124358939.13269201,2021-04-01,2160.0,2021-01-26,2026-12-25
+ANTHROPICUSDT,anthropic,False,never reached the threshold (best 30-day median $37.1M),,37124250.3981,,169.0,2026-06-02,2026-11-17
+ANTUSDT,ant,False,never reached the threshold (best 30-day median $99.1M),Aragon,99116185.8213,,827.0,2021-12-27,2024-04-01
+ANTUSDT,ant_2026,False,"not a crypto asset: stock-like (weekend volume about 0.1 of weekdays, listed 2026-11)",relisting of the ticker for a non-crypto underlying,1065949069.5306001,2026-12-16,39.0,2026-11-17,2026-12-25
+ANUUUSDT,anuu,False,never reached the threshold (best 30-day median $0.0M),,0.0,,18.0,2026-12-08,2026-12-25
+APEBUSD,,False,not USDT-margined,,,,,,
+APEUSDT,ape,True,,,2575417582.7405,2022-04-15,1745.0,2022-03-17,2026-12-25
+API3USDT,api3,True,,,237782267.89029998,2024-02-06,1768.0,2022-02-22,2026-12-25
+APLDUSDT,apld,False,never reached the threshold (best 30-day median $0.9M),,869258.9901,,99.0,2026-09-18,2026-12-25
+APPUSDT,app,False,never reached the threshold (best 30-day median $5.2M),,5161746.2226,,169.0,2026-07-10,2026-12-25
+APRUSDT,apr,False,never reached the threshold (best 30-day median $57.5M),,57467083.79744,,429.0,2025-10-23,2026-12-25
+APTBUSD,,False,not USDT-margined,,,,,,
+APTUSDT,apt,True,,,1810637354.281805,2022-11-17,1529.0,2022-10-19,2026-12-25
+ARBUSDC,,False,not USDT-margined,,,,,,
+ARBUSDT,arb,True,,,1346070796.77495,2023-04-21,1374.0,2023-03-23,2026-12-25
+ARCUSDT,arc,True,,,259889588.484025,2025-02-15,708.0,2025-01-17,2026-12-25
+ARIAUSDT,aria,False,never reached the threshold (best 30-day median $90.7M),,90694123.3382,,479.0,2025-09-03,2026-12-25
+ARKMUSDT,arkm,True,,,232054833.3592,2024-03-02,1247.0,2023-07-28,2026-12-25
+ARKUSDT,ark,True,,,239203559.42769998,2023-11-09,1194.0,2023-09-19,2026-12-25
+ARMUSDT,arm,False,never reached the threshold (best 30-day median $35.2M),,35210504.47035,,214.0,2026-05-26,2026-12-25
+ARPAUSDT,arpa,True,,,256670004.78058,2023-05-26,1894.0,2021-10-19,2026-12-25
+ARTYUSDT,arty,False,never reached the threshold (best 30-day median $0.2M),,176309.5032,,38.0,2026-11-18,2026-12-25
+ARUSDT,ar,True,,,140226612.10635,2024-03-15,1915.0,2021-09-28,2026-12-25
+ARXUSDT,arx,False,never reached the threshold (best 30-day median $44.4M),,44413891.16645,,186.0,2026-06-23,2026-12-25
+ASEUSDT,ase,False,never reached the threshold (best 30-day median $0.0M),,0.0,,23.0,2026-12-03,2026-12-25
+ASMLUSDT,asml,False,never reached the threshold (best 30-day median $5.2M),,5153274.4246,,198.0,2026-06-11,2026-12-25
+ASRUSDT,asr,False,never reached the threshold (best 30-day median $51.0M),,50966924.7233,,599.0,2025-05-06,2026-12-25
+ASTERUSDT,aster,True,,,1442512221.9664502,2025-10-18,463.0,2025-09-19,2026-12-25
+ASTRUSDT,astr,True,,,103863601.46094501,2024-01-21,1411.0,2023-02-14,2026-12-25
+ASTSUSDT,asts,False,never reached the threshold (best 30-day median $5.9M),,5935760.4399500005,,208.0,2026-06-01,2026-12-25
+ATAUSDT,ata,True,,,120472604.24915001,2024-05-01,1723.0,2021-08-31,2026-05-19
+ATHUSDT,ath,False,never reached the threshold (best 30-day median $46.1M),,46105037.667095,,633.0,2025-04-02,2026-12-25
+ATOMUSDT,atom,True,,,1167380691.55885,2021-02-23,2514.0,2020-02-07,2026-12-25
+ATUSDT,at,False,never reached the threshold (best 30-day median $26.8M),,26847530.596649997,,423.0,2025-10-29,2026-12-25
+AUCTIONBUSD,,False,not USDT-margined,,,,,,
+AUCTIONUSDT,auction,True,,,299535630.94974506,2025-03-20,1107.0,2023-12-15,2026-12-25
+AUDIOUSDT,audio,False,never reached the threshold (best 30-day median $90.5M),,90496787.94355,,1002.0,2021-08-19,2024-05-16
+AUSDT,a,False,never reached the threshold (best 30-day median $16.3M),,16331410.01525,,577.0,2025-05-28,2026-12-25
+AVAAIUSDT,avaai,False,never reached the threshold (best 30-day median $51.4M),,51421834.696355,,708.0,2025-01-17,2026-12-25
+AVAUSDT,ava,False,never reached the threshold (best 30-day median $49.1M),,49065979.527455,,743.0,2024-12-13,2026-12-25
+AVAXBUSD,,False,not USDT-margined,,,,,,
+AVAXUSDC,,False,not USDT-margined,,,,,,
+AVAXUSDT,avax,True,,,1175583681.1095,2021-02-20,2285.0,2020-09-23,2026-12-25
+AVGOUSDT,avgo,False,never reached the threshold (best 30-day median $45.1M),,45082473.4054,,250.0,2026-04-20,2026-12-25
+AVNTUSDT,avnt,True,,,535300791.506415,2025-10-08,473.0,2025-09-09,2026-12-25
+AWEUSDT,awe,False,never reached the threshold (best 30-day median $27.6M),,27623160.983599998,,584.0,2025-05-21,2026-12-25
+AXLUSDT,axl,False,never reached the threshold (best 30-day median $40.2M),,40174159.394755006,,1030.0,2024-03-01,2026-12-25
+AXSUSDT,axs,True,,,2032472620.661,2021-07-15,2227.0,2020-11-20,2026-12-25
+AXTIUSDT,axti,False,never reached the threshold (best 30-day median $38.3M),,38264491.8335,,201.0,2026-06-08,2026-12-25
+AZTECUSDT,aztec,False,never reached the threshold (best 30-day median $19.9M),,19906294.598504998,,318.0,2026-02-11,2026-12-25
+B2USDT,b2,False,never reached the threshold (best 30-day median $24.4M),,24392177.4463,,599.0,2025-05-06,2026-12-25
+B3USDT,b3,False,never reached the threshold (best 30-day median $27.6M),,27625101.75553,,440.0,2025-02-13,2026-04-28
+BABAUSDT,baba,False,never reached the threshold (best 30-day median $16.9M),,16941282.25665,,250.0,2026-04-20,2026-12-25
+BABYUSDT,baby,True,,,136894219.017825,2025-05-04,630.0,2025-04-05,2026-12-25
+BACUSDT,bac,False,never reached the threshold (best 30-day median $0.9M),,926217.64955,,66.0,2026-10-21,2026-12-25
+BADGERUSDT,badger,False,never reached the threshold (best 30-day median $33.1M),,33100715.541,,523.0,2023-11-09,2025-04-14
+BAKEUSDT,bake,True,,,284823249.92065,2021-08-19,1599.0,2021-05-19,2025-10-03
+BALUSDT,bal,False,never reached the threshold (best 30-day median $43.6M),,43568986.9278,,1687.0,2020-09-01,2025-04-14
+BANANAS31USDT,bananas31,True,,,227627716.8287915,2025-07-09,644.0,2025-03-22,2026-12-25
+BANANAUSDT,banana,False,never reached the threshold (best 30-day median $62.6M),,62632145.1866,,863.0,2024-08-15,2026-12-25
+BANDUSDT,band,True,,,177919936.32213,2020-09-02,2341.0,2020-07-29,2026-12-25
+BANKUSDT,bank,True,,,451777633.097335,2026-07-31,617.0,2025-04-18,2026-12-25
+BANUSDT,ban,True,,,134730146.28635,2024-12-17,768.0,2024-11-18,2026-12-25
+BARDUSDT,bard,True,,,110194593.95359999,2025-10-17,464.0,2025-09-18,2026-12-25
+BASEDUSDT,based,False,never reached the threshold (best 30-day median $56.7M),,56719516.31518,,271.0,2026-03-30,2026-12-25
+BASUSDT,bas,False,never reached the threshold (best 30-day median $39.5M),,39465209.297868505,,487.0,2025-08-26,2026-12-25
+BATUSDT,bat,True,,,155766983.01682,2021-11-27,2508.0,2020-02-13,2026-12-25
+BBUSDT,bb,True,,,298161773.7671,2024-06-11,957.0,2024-05-13,2026-12-25
+BBXUSDT,bbx,False,never reached the threshold (best 30-day median $3.8M),,3848584.49465,,208.0,2026-06-01,2026-12-25
+BCHUSDC,,False,not USDT-margined,,,,,,
+BCHUSDT,bch,True,,,1792134953.698455,2020-01-29,2552.0,2019-12-31,2026-12-25
+BDXNUSDT,bdxn,False,never reached the threshold (best 30-day median $14.6M),,14606097.012335,,288.0,2025-06-03,2026-03-17
+BDXNUSDTSETTLED,,False,"archive stub of a settled contract (empty, or a copy of the base symbol's early history)",,,,,,
+BEAMXUSDT,beamx,False,never reached the threshold (best 30-day median $83.0M),,82997353.866127,,1135.0,2023-11-17,2026-12-25
+BEATUSDT,beat,True,,,547692832.6067901,2025-12-11,409.0,2025-11-12,2026-12-25
+BELUSDT,bel,True,,,305196619.0611,2022-06-11,2229.0,2020-11-18,2026-12-25
+BERAUSDT,bera,True,,,281400341.96965003,2025-03-07,688.0,2025-02-06,2026-12-25
+BEUSDT,be,False,never reached the threshold (best 30-day median $46.4M),,46363488.1034,,214.0,2026-05-26,2026-12-25
+BICOUSDT,bico,False,never reached the threshold (best 30-day median $38.0M),,38024738.671399996,,1185.0,2023-09-28,2026-12-25
+BIDUSDT,bid,False,never reached the threshold (best 30-day median $69.7M),,69747146.339795,,308.0,2025-03-20,2026-01-21
+BIGTIMEUSDT,bigtime,True,,,270102492.1824,2023-11-10,1171.0,2023-10-12,2026-12-25
+BILLUSDT,bill,True,,,179088846.851655,2026-06-05,233.0,2026-05-07,2026-12-25
+BIOUSDC,,False,not USDT-margined,,,,,,
+BIOUSDT,bio,True,,,311147682.07395995,2025-02-01,722.0,2025-01-03,2026-12-25
+BIRBUSDT,birb,False,never reached the threshold (best 30-day median $24.0M),,24014973.899325,,331.0,2026-01-29,2026-12-25
+BITOUSDT,bito,False,never reached the threshold (best 30-day median $0.7M),,694915.36775,,152.0,2026-07-27,2026-12-25
+BLESSUSDT,bless,True,,,158725647.3190225,2025-10-22,459.0,2025-09-23,2026-12-25
+BLUAIUSDT,bluai,False,never reached the threshold (best 30-day median $27.9M),,27921994.639435,,431.0,2025-10-21,2026-12-25
+BLUEBIRDUSDT,bluebird,False,basket or index,,4646233.7182,,511.0,2022-11-02,2024-03-26
+BLURUSDT,blur,True,,,337375938.28970003,2023-11-11,1338.0,2023-04-28,2026-12-25
+BLZUSDT,blz,True,,,452995388.825765,2021-12-10,1559.0,2020-09-17,2024-12-23
+BMNRUSDT,bmnr,False,never reached the threshold (best 30-day median $31.9M),,31920210.741949998,,198.0,2026-06-11,2026-12-25
+BMTUSDT,bmt,False,never reached the threshold (best 30-day median $52.4M),,52381343.627895,,649.0,2025-03-17,2026-12-25
+BNBBUSD,,False,not USDT-margined,,,,,,
+BNBUSDC,,False,not USDT-margined,,,,,,
+BNBUSDT,bnb,False,already in the main store,,3473445043.43841,2021-01-07,2511.0,2020-02-10,2026-12-25
+BNCUSDT,bnc,False,never reached the threshold (best 30-day median $8.8M),,8829451.53821,,170.0,2026-07-09,2026-12-25
+BNTUSDT,bnt,False,never reached the threshold (best 30-day median $46.8M),,46763540.78885,,1234.0,2023-08-10,2026-12-25
+BNXUSDT,bnx_presplit,True,,BinaryX before its 1:100 unit change,110057234.874,2022-12-21,317.0,2022-04-01,2023-02-11
+BNXUSDT,bnx,True,,BinaryX after its 1:100 unit change,203365128.94605,2023-03-23,755.0,2023-02-22,2025-03-17
+BNXUSDTSETTLED,,False,"archive stub of a settled contract (empty, or a copy of the base symbol's early history)",,,,,,
+BOBUSDT,bob,False,never reached the threshold (best 30-day median $24.9M),,24865994.1844275,,159.0,2025-11-21,2026-04-28
+BOMEUSDC,,False,not USDT-margined,,,,,,
+BOMEUSDT,bome,True,,,650425243.6926174,2024-04-14,1015.0,2024-03-16,2026-12-25
+BONDUSDT,bond,False,never reached the threshold (best 30-day median $91.4M),,91350440.44035,,429.0,2023-10-15,2024-12-16
+BOTUSDT,bot,False,never reached the threshold (best 30-day median $1.7M),,1744565.21815,,170.0,2026-07-09,2026-12-25
+BRETTUSDT,brett,False,never reached the threshold (best 30-day median $69.9M),,69912137.65134999,,858.0,2024-08-20,2026-12-25
+BREVUSDT,brev,False,never reached the threshold (best 30-day median $33.6M),,33634572.19285,,361.0,2025-12-30,2026-12-25
+BRKBUSDT,brkb,False,never reached the threshold (best 30-day median $1.2M),,1222650.7587000001,,222.0,2026-05-18,2026-12-25
+BROCCOLI714USDT,broccoli714,False,never reached the threshold (best 30-day median $32.2M),,32226998.68168,,645.0,2025-03-21,2026-12-25
+BROCCOLIF3BUSDT,broccolif3b,False,never reached the threshold (best 30-day median $51.4M),,51413998.407712,,645.0,2025-03-21,2026-12-25
+BRUSDT,br,False,never reached the threshold (best 30-day median $65.0M),,65032612.362075,,645.0,2025-03-21,2026-12-25
+BSBUSDT,bsb,True,,,266868064.25262502,2026-05-09,276.0,2026-03-25,2026-12-25
+BSPUSDT,bsp,False,never reached the threshold (best 30-day median $1.6M),,1639778.0973,,177.0,2026-07-02,2026-12-25
+BSVUSDT,bsv,True,,,100897821.414,2024-01-12,1163.0,2023-10-20,2026-12-25
+BSWUSDT,bsw,False,never reached the threshold (best 30-day median $36.0M),,36037811.796855,,376.0,2024-09-05,2025-09-15
+BTCBUSD,,False,not USDT-margined,,,,,,
+BTCBUSD_210129,,False,dated delivery contract (underscore in the symbol),,,,,,
+BTCBUSD_210226,,False,dated delivery contract (underscore in the symbol),,,,,,
+BTCDOMUSDT,btcdom,False,basket or index,,21607465.48265,,2014.0,2021-06-21,2026-12-25
+BTCSTUSDT,btcst,False,never reached the threshold (best 30-day median $0.0M),,0.0,,9.0,2021-03-04,2021-03-12
+BTCSTUSDTSETTLED,,False,"archive stub of a settled contract (empty, or a copy of the base symbol's early history)",,,,,,
+BTCU,,False,not USDT-margined,,,,,,
+BTCUSD1,,False,not USDT-margined,,,,,,
+BTCUSDC,,False,not USDT-margined,,,,,,
+BTCUSDT,btc,False,already in the main store,,26934181619.864853,2020-01-29,2552.0,2019-12-31,2026-12-25
+BTCUSDT_210326,,False,dated delivery contract (underscore in the symbol),,,,,,
+BTCUSDT_210625,,False,dated delivery contract (underscore in the symbol),,,,,,
+BTCUSDT_210924,,False,dated delivery contract (underscore in the symbol),,,,,,
+BTCUSDT_211231,,False,dated delivery contract (underscore in the symbol),,,,,,
+BTCUSDT_220325,,False,dated delivery contract (underscore in the symbol),,,,,,
+BTCUSDT_220624,,False,dated delivery contract (underscore in the symbol),,,,,,
+BTCUSDT_220930,,False,dated delivery contract (underscore in the symbol),,,,,,
+BTCUSDT_221230,,False,dated delivery contract (underscore in the symbol),,,,,,
+BTCUSDT_230331,,False,dated delivery contract (underscore in the symbol),,,,,,
+BTCUSDT_230630,,False,dated delivery contract (underscore in the symbol),,,,,,
+BTCUSDT_230929,,False,dated delivery contract (underscore in the symbol),,,,,,
+BTCUSDT_231229,,False,dated delivery contract (underscore in the symbol),,,,,,
+BTCUSDT_240329,,False,dated delivery contract (underscore in the symbol),,,,,,
+BTCUSDT_240628,,False,dated delivery contract (underscore in the symbol),,,,,,
+BTCUSDT_240927,,False,dated delivery contract (underscore in the symbol),,,,,,
+BTCUSDT_241227,,False,dated delivery contract (underscore in the symbol),,,,,,
+BTCUSDT_250328,,False,dated delivery contract (underscore in the symbol),,,,,,
+BTCUSDT_250627,,False,dated delivery contract (underscore in the symbol),,,,,,
+BTCUSDT_250926,,False,dated delivery contract (underscore in the symbol),,,,,,
+BTCUSDT_251226,,False,dated delivery contract (underscore in the symbol),,,,,,
+BTCUSDT_260327,,False,dated delivery contract (underscore in the symbol),,,,,,
+BTCUSDT_260626,,False,dated delivery contract (underscore in the symbol),,,,,,
+BTCUSDT_260925,,False,dated delivery contract (underscore in the symbol),,,,,,
+BTCUSDT_261225,,False,dated delivery contract (underscore in the symbol),,,,,,
+BTCUSDT_270326,,False,dated delivery contract (underscore in the symbol),,,,,,
+BTCUSDT_270625,,False,dated delivery contract (underscore in the symbol),,,,,,
+BTRUSDT,btr,False,never reached the threshold (best 30-day median $46.6M),,46647942.45223001,,486.0,2025-08-27,2026-12-25
+BTSUSDT,bts,False,never reached the threshold (best 30-day median $40.7M),,40669185.502289996,,564.0,2021-02-01,2022-08-18
+BTTUSDT,btt,True,,,197698461.1389565,2021-05-05,284.0,2021-04-06,2022-01-14
+BTWUSDT,btw,True,,,219930093.581,2026-10-11,205.0,2026-06-04,2026-12-25
+BULLAUSDT,bulla,False,never reached the threshold (best 30-day median $50.7M),,50732146.016464,,540.0,2025-07-04,2026-12-25
+BUSDT,b,False,never reached the threshold (best 30-day median $49.1M),,49088521.508605,,583.0,2025-05-22,2026-12-25
+BWETUSDT,bwet,False,never reached the threshold (best 30-day median $1.4M),,1435302.87185,,88.0,2026-09-29,2026-12-25
+BXUSDT,bx,False,never reached the threshold (best 30-day median $1.0M),,976151.9975,,201.0,2026-06-08,2026-12-25
+BYDUSDT,byd,False,never reached the threshold (best 30-day median $1.1M),,1056260.3926900001,,110.0,2026-09-07,2026-12-25
+BZRXUSDT,bzrx,False,never reached the threshold (best 30-day median $76.3M),,76318563.57925001,,471.0,2020-09-05,2021-12-19
+BZUSDT,bz,False,not a crypto asset: oil,,560845903.4493,2026-04-30,269.0,2026-04-01,2026-12-25
+C98USDT,c98,True,,,317598258.3677,2021-09-22,1950.0,2021-08-24,2026-12-25
+CAKEUSDT,cake,True,,,113766264.53475,2025-10-17,1150.0,2023-11-02,2026-12-25
+CAPUSDT,cap,False,never reached the threshold (best 30-day median $27.9M),,27915619.25796,,182.0,2026-06-27,2026-12-25
+CARVUSDT,carv,False,never reached the threshold (best 30-day median $5.0M),,4999094.006650001,,506.0,2025-08-07,2026-12-25
+CATIUSDT,cati,True,,,214385234.77455002,2024-10-19,827.0,2024-09-20,2026-12-25
+CATUSDT,cat,False,never reached the threshold (best 30-day median $1.2M),,1232490.9124,,177.0,2026-07-02,2026-12-25
+CBRSUSDT,cbrs,False,never reached the threshold (best 30-day median $59.7M),,59666185.3784,,221.0,2026-05-19,2026-12-25
+CCJUSDT,ccj,False,never reached the threshold (best 30-day median $0.1M),,113070.44795,,38.0,2026-11-18,2026-12-25
+CCUSDT,cc,False,never reached the threshold (best 30-day median $31.9M),,31885022.000285,,421.0,2025-10-31,2026-12-25
+CEGUSDT,ceg,False,never reached the threshold (best 30-day median $0.3M),,267939.03245,,66.0,2026-10-21,2026-12-25
+CELOUSDT,celo,False,never reached the threshold (best 30-day median $97.0M),,96989282.07124999,,1916.0,2021-09-27,2026-12-25
+CELRUSDT,celr,True,,,313657353.98018503,2021-09-21,2098.0,2021-03-29,2026-12-25
+CETUSUSDT,cetus,False,never reached the threshold (best 30-day median $57.8M),,57813403.57978,,780.0,2024-11-06,2026-12-25
+CFGUSDT,cfg,False,never reached the threshold (best 30-day median $22.8M),,22771697.7602,,285.0,2026-03-16,2026-12-25
+CFXUSDT,cfx,True,,,986075686.1449001,2023-03-21,1405.0,2023-02-20,2026-12-25
+CGPTUSDT,cgpt,False,never reached the threshold (best 30-day median $70.4M),,70356477.97872001,,736.0,2024-12-20,2026-12-25
+CHESSUSDT,chess,False,never reached the threshold (best 30-day median $17.0M),,16980220.94906,,527.0,2024-08-29,2026-02-06
+CHILLGUYUSDT,chillguy,True,,,156951042.00975,2024-12-26,759.0,2024-11-27,2026-12-25
+CHIPUSDT,chip,False,never reached the threshold (best 30-day median $98.0M),,98001184.733345,,254.0,2026-04-16,2026-12-25
+CHRUSDT,chr,True,,,399459339.311,2021-07-27,2115.0,2021-03-12,2026-12-25
+CHZUSDT,chz,True,,,730900142.028105,2021-03-16,2165.0,2021-01-21,2026-12-25
+CIENUSDT,cien,False,never reached the threshold (best 30-day median $1.5M),,1529670.4866,,187.0,2026-06-22,2026-12-25
+CKBUSDT,ckb,True,,,164824117.183147,2024-02-22,1397.0,2023-02-28,2026-12-25
+CLANKERUSDT,clanker,False,never reached the threshold (best 30-day median $7.7M),,7728097.013900001,,409.0,2025-11-12,2026-12-25
+CLOUSDT,clo,False,never reached the threshold (best 30-day median $39.4M),,39360929.827275,,438.0,2025-10-14,2026-12-25
+CLUSDT,cl,False,not a crypto asset: oil,,1082554332.3274999,2026-04-30,269.0,2026-04-01,2026-12-25
+COAIUSDT,coai,True,,,901307083.81602,2025-10-24,457.0,2025-09-25,2026-12-25
+COCOSUSDT,cocos,True,,,101116253.65075001,2023-05-18,94.0,2023-02-21,2023-05-25
+COHRUSDT,cohr,False,never reached the threshold (best 30-day median $31.2M),,31199710.802249998,,214.0,2026-05-26,2026-12-25
+COINUSDT,coin,False,never reached the threshold (best 30-day median $56.5M),,56542983.7016,,320.0,2026-02-09,2026-12-25
+COLLECTUSDT,collect,False,never reached the threshold (best 30-day median $35.0M),,34952189.196145,,360.0,2025-12-31,2026-12-25
+COMBOUSDT,combo,False,never reached the threshold (best 30-day median $16.2M),,16207132.092574999,,665.0,2023-06-02,2025-03-27
+COMMONUSDT,common,False,never reached the threshold (best 30-day median $30.6M),,30635053.76188,,96.0,2025-10-27,2026-01-30
+COMPUSDT,comp,True,,,500870020.07894003,2021-07-21,2370.0,2020-06-30,2026-12-25
+COOKIEUSDT,cookie,False,never reached the threshold (best 30-day median $94.2M),,94155822.6877,,718.0,2025-01-07,2026-12-25
+COPPERUSDT,copper,False,never reached the threshold (best 30-day median $18.8M),,18821157.001050003,,295.0,2026-03-06,2026-12-25
+COSTUSDT,cost,False,never reached the threshold (best 30-day median $3.2M),,3191145.0662000002,,200.0,2026-06-09,2026-12-25
+COSUSDT,cos,False,never reached the threshold (best 30-day median $30.7M),,30744547.2902995,,620.0,2024-09-30,2026-06-11
+COTIUSDT,coti,True,,,214642325.257185,2021-09-28,2117.0,2021-03-10,2026-12-25
+COWUSDT,cow,True,,,181944330.51779997,2024-12-26,780.0,2024-11-06,2026-12-25
+CRCLUSDT,crcl,False,not a crypto asset: stock,,259282195.20315,2026-04-10,320.0,2026-02-09,2026-12-25
+CRDOUSDT,crdo,False,never reached the threshold (best 30-day median $8.4M),,8414321.6602,,201.0,2026-06-08,2026-12-25
+CRMLUSDT,crml,False,never reached the threshold (best 30-day median $0.8M),,822733.22352,,88.0,2026-09-29,2026-12-25
+CRMUSDT,crm,False,never reached the threshold (best 30-day median $1.6M),,1610765.7448,,206.0,2026-06-03,2026-12-25
+CROSSUSDT,cross,False,never reached the threshold (best 30-day median $66.4M),,66411979.003315,,534.0,2025-07-10,2026-12-25
+CRVUSDC,,False,not USDT-margined,,,,,,
+CRVUSDT,crv,True,,,418670859.6797,2021-02-04,2307.0,2020-09-01,2026-12-25
+CRWDUSDT,crwd,False,never reached the threshold (best 30-day median $5.7M),,5654098.690400001,,201.0,2026-06-08,2026-12-25
+CRWVUSDT,crwv,False,never reached the threshold (best 30-day median $81.3M),,81311318.22389999,,222.0,2026-05-18,2026-12-25
+CSCOUSDT,csco,False,never reached the threshold (best 30-day median $1.3M),,1262011.29965,,225.0,2026-05-15,2026-12-25
+CSOPSAMSUNG2LUSDT,csopsamsung2l,False,never reached the threshold (best 30-day median $5.8M),,5770617.067670001,,137.0,2026-08-11,2026-12-25
+CSOPSKHYNIX2LUSDT,csopskhynix2l,False,never reached the threshold (best 30-day median $31.8M),,31822413.54859,,137.0,2026-08-11,2026-12-25
+CTKUSDT,ctk,False,never reached the threshold (best 30-day median $83.6M),,83614547.14268,,1835.0,2020-11-19,2026-12-25
+CTKUSDTSETTLED,,False,"archive stub of a settled contract (empty, or a copy of the base symbol's early history)",,,,,,
+CTRUSDT,ctr,False,never reached the threshold (best 30-day median $3.2M),,3166746.470605,,212.0,2026-05-28,2026-12-25
+CTSIUSDT,ctsi,True,,,182422788.43215,2023-05-01,1887.0,2021-10-26,2026-12-25
+CTUSDT,ct,False,never reached the threshold (best 30-day median $31.3M),,31317696.125905,,86.0,2026-10-01,2026-12-25
+CUDISUSDT,cudis,False,never reached the threshold (best 30-day median $14.0M),,13961791.11812,,164.0,2025-08-20,2026-01-30
+CUSDT,c,True,,,104264818.89463499,2025-08-13,529.0,2025-07-15,2026-12-25
+CVCUSDT,cvc,False,never reached the threshold (best 30-day median $75.0M),,74986602.553505,,1338.0,2020-11-11,2026-12-25
+CVCUSDTSETTLED,,False,"archive stub of a settled contract (empty, or a copy of the base symbol's early history)",,,,,,
+CVNAUSDT,cvna,False,never reached the threshold (best 30-day median $0.8M),,814685.04475,,89.0,2026-09-28,2026-12-25
+CVXBUSD,,False,not USDT-margined,,,,,,
+CVXUSDT,cvx,False,never reached the threshold (best 30-day median $18.3M),,18263582.0705,,1122.0,2022-09-22,2026-12-25
+CVXUSDTSETTLED,,False,"archive stub of a settled contract (empty, or a copy of the base symbol's early history)",,,,,,
+CXMTUSDT,cxmt,False,never reached the threshold (best 30-day median $19.1M),,19114226.617115,,130.0,2026-08-18,2026-12-25
+CYBERUSDT,cyber,True,,,131016710.2334,2023-09-19,1223.0,2023-08-21,2026-12-25
+CYPHUSDT,cyph,False,never reached the threshold (best 30-day median $2.2M),,2226235.987265,,99.0,2026-09-18,2026-12-25
+CYSUSDT,cys,True,,,142332064.82485002,2026-08-19,379.0,2025-12-12,2026-12-25
+DAMDUSDT,damd,False,never reached the threshold (best 30-day median $0.0M),,0.0,,18.0,2026-12-08,2026-12-25
+DAMUSDT,dam,False,never reached the threshold (best 30-day median $42.2M),,42191124.21322,,255.0,2025-08-18,2026-04-29
+DARUSDT,dar,False,never reached the threshold (best 30-day median $98.4M),,98374540.1624,,973.0,2022-04-29,2024-12-26
+DASHUSDT,dash,True,,,206866826.76041502,2021-04-25,2517.0,2020-02-04,2026-12-25
+DATAIPUSDC,,False,not USDT-margined,,,,,,
+DATAIPUSDT,dataip,False,never reached the threshold (best 30-day median $4.8M),,4813009.49855,,176.0,2026-07-03,2026-12-25
+DDOGUSDT,ddog,False,never reached the threshold (best 30-day median $0.7M),,713517.3322000001,,115.0,2026-09-02,2026-12-25
+DEEPUSDT,deep,False,never reached the threshold (best 30-day median $39.4M),,39371918.61834,,613.0,2025-04-22,2026-12-25
+DEFIUSDT,defi,False,basket or index,,59236777.04495,,1810.0,2020-08-28,2025-08-11
+DEGENUSDT,degen,False,never reached the threshold (best 30-day median $49.9M),,49876746.265139505,,530.0,2024-11-15,2026-04-28
+DEGOUSDT,dego,False,never reached the threshold (best 30-day median $39.6M),,39566420.633505,,495.0,2024-12-13,2026-04-21
+DELLUSDT,dell,False,never reached the threshold (best 30-day median $37.6M),,37554560.3361,,206.0,2026-06-03,2026-12-25
+DENTUSDT,dent,True,,,195675323.31455952,2021-04-22,1855.0,2021-03-24,2026-04-21
+DEXEUSDT,dexe,True,,,100246852.07914001,2026-07-30,732.0,2024-12-24,2026-12-25
+DFUSDT,df,False,never reached the threshold (best 30-day median $28.7M),,28698485.317625,,404.0,2024-12-30,2026-02-06
+DGBUSDT,dgb,False,never reached the threshold (best 30-day median $25.9M),,25899215.02913,,1077.0,2021-04-21,2024-04-01
+DIAUSDT,dia,True,,,102249974.38905,2024-10-31,815.0,2024-10-02,2026-12-25
+DISUSDT,dis,False,never reached the threshold (best 30-day median $1.2M),,1174791.3456000001,,225.0,2026-05-15,2026-12-25
+DJTUSDT,djt,False,never reached the threshold (best 30-day median $3.2M),,3245001.797085,,123.0,2026-08-25,2026-12-25
+DKNGUSDT,dkng,False,never reached the threshold (best 30-day median $1.2M),,1151155.7963,,199.0,2026-06-10,2026-12-25
+DMCUSDT,dmc,False,never reached the threshold (best 30-day median $32.3M),,32322313.452853,,212.0,2025-06-24,2026-01-21
+DODOBUSD,,False,not USDT-margined,,,,,,
+DODOUSDT,dodo,True,,,104942477.9073,2021-09-07,463.0,2021-02-19,2022-05-27
+DODOXUSDT,dodox,False,never reached the threshold (best 30-day median $22.5M),,22549369.1974,,1236.0,2023-08-08,2026-12-25
+DOGEBUSD,,False,not USDT-margined,,,,,,
+DOGEUSDC,,False,not USDT-margined,,,,,,
+DOGEUSDT,doge,False,already in the main store,,5219878683.150496,2021-02-11,2360.0,2020-07-10,2026-12-25
+DOGSUSDT,dogs,True,,,479054820.8688121,2024-09-24,852.0,2024-08-26,2026-12-25
+DOLOUSDT,dolo,False,never reached the threshold (best 30-day median $73.4M),,73357807.12855,,604.0,2025-05-01,2026-12-25
+DOODUSDT,dood,False,never reached the threshold (best 30-day median $23.7M),,23670731.792440698,,596.0,2025-05-09,2026-12-25
+DOSUSDT,dos,False,never reached the threshold (best 30-day median $14.5M),,14540117.93945,,137.0,2026-08-11,2026-12-25
+DOTBUSD,,False,not USDT-margined,,,,,,
+DOTECOUSDT,doteco,False,never reached the threshold (best 30-day median $17.8M),,17817072.1426,,31.0,2021-01-20,2021-02-19
+DOTUSDT,dot,True,,,1099117297.6987,2020-09-20,2317.0,2020-08-22,2026-12-25
+DRAMUSDT,dram,False,"not a crypto asset: fund (ETF, plain or leveraged)",,280382497.61615,2026-07-03,222.0,2026-05-18,2026-12-25
+DRIFTUSDT,drift,False,never reached the threshold (best 30-day median $62.7M),,62673651.06705,,778.0,2024-11-08,2026-12-25
+DUSDT,d,False,never reached the threshold (best 30-day median $25.1M),,25060895.848915003,,519.0,2025-01-09,2026-06-11
+DUSKUSDT,dusk,False,never reached the threshold (best 30-day median $90.5M),,90544574.35983,,1814.0,2022-01-07,2026-12-25
+DYDXUSDT,dydx,True,,,721555044.42765,2021-10-09,1933.0,2021-09-10,2026-12-25
+DYMUSDT,dym,True,,,141259819.5252,2024-03-07,1053.0,2024-02-07,2026-12-25
+EBAYUSDT,ebay,False,never reached the threshold (best 30-day median $0.6M),,590307.6233,,200.0,2026-06-09,2026-12-25
+EDENUSDT,eden,False,never reached the threshold (best 30-day median $67.8M),,67846120.77149999,,452.0,2025-09-30,2026-12-25
+EDGEUSDT,edge,False,never reached the threshold (best 30-day median $56.9M),,56888110.1163,,282.0,2026-03-19,2026-12-25
+EDUUSDT,edu,True,,,212201643.7801,2023-05-29,1336.0,2023-04-30,2026-12-25
+EGLDUSDT,egld,True,,,241441561.05949998,2021-02-22,2294.0,2020-09-14,2026-12-25
+EIDOUSDT,eido,False,never reached the threshold (best 30-day median $1.7M),,1691207.19848,,61.0,2026-10-26,2026-12-25
+EIGENUSDT,eigen,True,,,206471444.07386,2024-10-30,816.0,2024-10-01,2026-12-25
+ELSAUSDT,elsa,False,never reached the threshold (best 30-day median $19.2M),,19207960.857890002,,338.0,2026-01-22,2026-12-25
+ENAUSDC,,False,not USDT-margined,,,,,,
+ENAUSDT,ena,True,,,1249107477.3855,2024-05-01,998.0,2024-04-02,2026-12-25
+ENJUSDT,enj,True,,,318708826.251975,2021-03-15,2279.0,2020-09-29,2026-12-25
+ENSOUSDT,enso,True,,,101893049.85007,2026-02-21,438.0,2025-10-14,2026-12-25
+ENSUSDT,ens,True,,,377061250.38385,2022-05-10,1852.0,2021-11-30,2026-12-25
+EOSUSDT,eos,True,,,1503420498.7375998,2020-08-25,1961.0,2020-01-08,2025-05-21
+EPICUSDT,epic,False,never reached the threshold (best 30-day median $24.7M),,24691910.970205,,587.0,2025-03-13,2026-10-20
+EPTUSDT,ept,False,never reached the threshold (best 30-day median $23.2M),,23238360.4801075,,285.0,2025-04-21,2026-01-30
+EQTUSDT,eqt,False,never reached the threshold (best 30-day median $0.3M),,333948.2205,,61.0,2026-10-26,2026-12-25
+ERAUSDT,era,False,never reached the threshold (best 30-day median $83.0M),,83043448.20545,,527.0,2025-07-17,2026-12-25
+ESPORTSUSDT,esports,True,,,118988920.09652999,2026-06-18,515.0,2025-07-29,2026-12-25
+ESPUSDT,esp,False,never reached the threshold (best 30-day median $59.1M),,59135899.921335,,319.0,2026-02-10,2026-12-25
+ETCBUSD,,False,not USDT-margined,,,,,,
+ETCUSDT,etc,True,,,1815930541.931165,2021-02-21,2536.0,2020-01-16,2026-12-25
+ETHBTC,,False,not USDT-margined,,,,,,
+ETHBUSD,,False,not USDT-margined,,,,,,
+ETHFIUSDC,,False,not USDT-margined,,,,,,
+ETHFIUSDT,ethfi,True,,,330047929.51735,2024-04-16,1013.0,2024-03-18,2026-12-25
+ETHU,,False,not USDT-margined,,,,,,
+ETHUSD1,,False,not USDT-margined,,,,,,
+ETHUSDC,,False,not USDT-margined,,,,,,
+ETHUSDT,eth,False,already in the main store,,26782264059.42916,2020-01-31,2552.0,2019-12-31,2026-12-25
+ETHUSDT_210326,,False,dated delivery contract (underscore in the symbol),,,,,,
+ETHUSDT_210625,,False,dated delivery contract (underscore in the symbol),,,,,,
+ETHUSDT_210924,,False,dated delivery contract (underscore in the symbol),,,,,,
+ETHUSDT_211231,,False,dated delivery contract (underscore in the symbol),,,,,,
+ETHUSDT_220325,,False,dated delivery contract (underscore in the symbol),,,,,,
+ETHUSDT_220624,,False,dated delivery contract (underscore in the symbol),,,,,,
+ETHUSDT_220930,,False,dated delivery contract (underscore in the symbol),,,,,,
+ETHUSDT_221230,,False,dated delivery contract (underscore in the symbol),,,,,,
+ETHUSDT_230331,,False,dated delivery contract (underscore in the symbol),,,,,,
+ETHUSDT_230630,,False,dated delivery contract (underscore in the symbol),,,,,,
+ETHUSDT_230929,,False,dated delivery contract (underscore in the symbol),,,,,,
+ETHUSDT_231229,,False,dated delivery contract (underscore in the symbol),,,,,,
+ETHUSDT_240329,,False,dated delivery contract (underscore in the symbol),,,,,,
+ETHUSDT_240628,,False,dated delivery contract (underscore in the symbol),,,,,,
+ETHUSDT_240927,,False,dated delivery contract (underscore in the symbol),,,,,,
+ETHUSDT_241227,,False,dated delivery contract (underscore in the symbol),,,,,,
+ETHUSDT_250328,,False,dated delivery contract (underscore in the symbol),,,,,,
+ETHUSDT_250627,,False,dated delivery contract (underscore in the symbol),,,,,,
+ETHUSDT_250926,,False,dated delivery contract (underscore in the symbol),,,,,,
+ETHUSDT_251226,,False,dated delivery contract (underscore in the symbol),,,,,,
+ETHUSDT_260327,,False,dated delivery contract (underscore in the symbol),,,,,,
+ETHUSDT_260626,,False,dated delivery contract (underscore in the symbol),,,,,,
+ETHUSDT_260925,,False,dated delivery contract (underscore in the symbol),,,,,,
+ETHUSDT_261225,,False,dated delivery contract (underscore in the symbol),,,,,,
+ETHUSDT_270326,,False,dated delivery contract (underscore in the symbol),,,,,,
+ETHUSDT_270625,,False,dated delivery contract (underscore in the symbol),,,,,,
+ETHWUSDT,ethw,False,never reached the threshold (best 30-day median $24.8M),,24786684.161250003,,1124.0,2023-11-28,2026-12-25
+ETNUSDT,etn,False,never reached the threshold (best 30-day median $0.4M),,364368.51749999996,,38.0,2026-11-18,2026-12-25
+EULUSDT,eul,False,never reached the threshold (best 30-day median $16.9M),,16943810.251199998,,439.0,2025-10-13,2026-12-25
+EURUSDUSDC,,False,not USDT-margined,,,,,,
+EVAAUSDT,evaa,True,,,405522587.398095,2025-11-01,449.0,2025-10-03,2026-12-25
+EWJUSDT,ewj,False,never reached the threshold (best 30-day median $1.3M),,1309106.0814999999,,282.0,2026-03-19,2026-12-25
+EWTUSDT,ewt,False,never reached the threshold (best 30-day median $2.8M),,2758468.1701499997,,208.0,2026-06-01,2026-12-25
+EWYUSDT,ewy,False,"not a crypto asset: fund (ETF, plain or leveraged)",,209660009.9609,2026-07-07,285.0,2026-03-16,2026-12-25
+EWZSUSDT,ewzs,False,never reached the threshold (best 30-day median $1.4M),,1373861.67138,,58.0,2026-10-29,2026-12-25
+EWZUSDT,ewz,False,never reached the threshold (best 30-day median $1.0M),,1043000.6673,,199.0,2026-06-10,2026-12-25
+FARTCOINUSDT,fartcoin,False,already in the main store,,725189081.479435,2025-01-18,736.0,2024-12-20,2026-12-25
+FETUSDT,fet,True,,,425117312.706,2023-02-15,1439.0,2023-01-17,2026-12-25
+FFUSDT,ff,True,,,157894829.7985,2025-10-28,453.0,2025-09-29,2026-12-25
+FHEUSDT,fhe,False,never reached the threshold (best 30-day median $52.6M),,52604936.663935,,623.0,2025-04-12,2026-12-25
+FIDAUSDT,fida,False,never reached the threshold (best 30-day median $45.9M),,45920749.017079994,,828.0,2024-09-19,2026-12-25
+FIGHTUSDT,fight,False,never reached the threshold (best 30-day median $79.1M),,79089908.5672,,337.0,2026-01-23,2026-12-25
+FILBUSD,,False,not USDT-margined,,,,,,
+FILUSDC,,False,not USDT-margined,,,,,,
+FILUSDT,fil,True,,,785697228.97375,2020-11-14,2262.0,2020-10-16,2026-12-25
+FIOUSDT,fio,False,never reached the threshold (best 30-day median $23.1M),,23124153.307275,,573.0,2024-09-20,2026-04-15
+FISUSDT,fis,False,never reached the threshold (best 30-day median $14.8M),,14790341.7471,,230.0,2025-04-25,2025-12-10
+FLEXUSDT,flex,False,never reached the threshold (best 30-day median $0.8M),,786320.7975999999,,177.0,2026-07-02,2026-12-25
+FLMUSDT,flm,True,,,109626369.65815,2022-08-09,1880.0,2020-09-29,2025-11-21
+FLNCUSDT,flnc,False,never reached the threshold (best 30-day median $8.5M),,8487494.5622,,222.0,2026-05-18,2026-12-25
+FLOCKUSDT,flock,False,never reached the threshold (best 30-day median $37.1M),,37125430.58203,,473.0,2025-09-09,2026-12-25
+FLOWUSDT,flow,False,never reached the threshold (best 30-day median $85.7M),,85705957.76589999,,1780.0,2022-02-10,2026-12-25
+FLUIDUSDT,fluid,False,never reached the threshold (best 30-day median $7.8M),,7813391.09145,,458.0,2025-09-24,2026-12-25
+FLUXUSDT,flux,False,never reached the threshold (best 30-day median $10.1M),,10117464.7445,,844.0,2024-09-03,2026-12-25
+FOGOUSDT,fogo,False,never reached the threshold (best 30-day median $62.4M),,62397340.690615,,350.0,2026-01-10,2026-12-25
+FOLKSUSDT,folks,True,,,100668981.10185,2025-12-23,415.0,2025-11-06,2026-12-25
+FOOTBALLUSDT,football,False,basket or index,,66627414.16945,,573.0,2022-09-01,2024-03-26
+FORMUSDT,form,False,never reached the threshold (best 30-day median $83.2M),,83227160.39265,,647.0,2025-03-19,2026-12-25
+FORTHUSDT,forth,False,never reached the threshold (best 30-day median $6.5M),,6504109.0823,,351.0,2025-04-08,2026-03-24
+FOXCONNUSDT,foxconn,False,never reached the threshold (best 30-day median $0.0M),,0.0,,23.0,2026-12-03,2026-12-25
+FRAXUSDT,frax,False,never reached the threshold (best 30-day median $39.8M),,39839642.3299,,345.0,2026-01-15,2026-12-25
+FRHCUSDT,frhc,False,never reached the threshold (best 30-day median $0.9M),,947931.56975,,44.0,2026-11-12,2026-12-25
+FRONTUSDT,front,True,,,155047755.99925,2024-05-18,337.0,2023-09-22,2024-08-23
+FTMBUSD,,False,not USDT-margined,,,,,,
+FTMUSDT,ftm,True,,,1782671956.330075,2021-03-12,1566.0,2020-09-24,2025-01-06
+FTNTUSDT,ftnt,False,never reached the threshold (best 30-day median $0.0M),,0.0,,9.0,2026-12-17,2026-12-25
+FTTBUSD,,False,not USDT-margined,,,,,,
+FTTUSDT,ftt,False,never reached the threshold (best 30-day median $23.6M),,23556454.037,,214.0,2022-04-15,2022-11-14
+FUNUSDT,fun,True,,,257571110.600098,2025-07-06,381.0,2025-03-31,2026-04-15
+FUSDT,f,False,never reached the threshold (best 30-day median $29.4M),,29370410.972434,,556.0,2025-06-18,2026-12-25
+FWDIUSDT,fwdi,False,never reached the threshold (best 30-day median $1.5M),,1465599.848485,,170.0,2026-07-09,2026-12-25
+FXSUSDT,fxs,False,never reached the threshold (best 30-day median $68.5M),,68468799.40375,,1083.0,2023-01-20,2026-01-06
+GALABUSD,,False,not USDT-margined,,,,,,
+GALAUSDT,gala,True,,,1816491120.368845,2021-10-17,1925.0,2021-09-18,2026-12-25
+GALBUSD,,False,not USDT-margined,,,,,,
+GALUSDT,gal,True,,,515114695.86755,2022-06-03,799.0,2022-05-05,2024-07-11
+GASUSDT,gas,True,,,798696738.4583,2023-11-23,1158.0,2023-10-25,2026-12-25
+GBPUSDUSDC,,False,not USDT-margined,,,,,,
+GDXUSDT,gdx,False,never reached the threshold (best 30-day median $0.7M),,738759.396,,131.0,2026-08-17,2026-12-25
+GENIUSUSDT,genius,False,never reached the threshold (best 30-day median $21.8M),,21768026.1945,,254.0,2026-04-16,2026-12-25
+GEVUSDT,gev,False,never reached the threshold (best 30-day median $1.6M),,1565244.3969999999,,169.0,2026-07-10,2026-12-25
+GHSTUSDT,ghst,False,never reached the threshold (best 30-day median $15.5M),,15487432.3737,,502.0,2024-09-23,2026-02-06
+GIGADEVUSDT,gigadev,False,never reached the threshold (best 30-day median $8.6M),,8623676.24145,,145.0,2026-08-03,2026-12-25
+GIGGLEUSDT,giggle,True,,,352272956.3811,2025-11-07,443.0,2025-10-09,2026-12-25
+GLMRUSDT,glmr,False,never reached the threshold (best 30-day median $21.6M),,21567469.09315,,233.0,2023-09-26,2024-05-15
+GLMUSDT,glm,False,never reached the threshold (best 30-day median $83.9M),,83885147.8324,,1038.0,2024-02-22,2026-12-25
+GLWUSDT,glw,False,never reached the threshold (best 30-day median $21.4M),,21393356.2691,,198.0,2026-06-11,2026-12-25
+GMEUSDT,gme,False,never reached the threshold (best 30-day median $2.6M),,2553723.5472999997,,199.0,2026-06-10,2026-12-25
+GMTBUSD,,False,not USDT-margined,,,,,,
+GMTUSDT,gmt,True,,,3038935090.22253,2022-04-13,1747.0,2022-03-15,2026-12-25
+GMXUSDT,gmx,False,never reached the threshold (best 30-day median $32.5M),,32535789.91365,,1408.0,2023-02-17,2026-12-25
+GOATUSDT,goat,True,,,492172234.31925,2024-11-22,793.0,2024-10-24,2026-12-25
+GOOGLUSDT,googl,False,not a crypto asset: stock,,233825149.53605002,2026-10-13,275.0,2026-03-26,2026-12-25
+GPROUSDT,gpro,False,never reached the threshold (best 30-day median $1.3M),,1348937.800185,,114.0,2026-09-03,2026-12-25
+GPSUSDT,gps,False,never reached the threshold (best 30-day median $56.0M),,55950328.6967,,677.0,2025-02-17,2026-12-25
+GRAMUSDT,gram,False,never reached the threshold (best 30-day median $19.1M),,19079182.48405,,177.0,2026-07-02,2026-12-25
+GRASSUSDT,grass,True,,,108396628.72664,2024-12-07,778.0,2024-11-08,2026-12-25
+GRIFFAINUSDT,griffain,True,,,153414129.502545,2025-01-31,723.0,2025-01-02,2026-12-25
+GRTUSDT,grt,True,,,216170184.22584,2021-02-06,2198.0,2020-12-19,2026-12-25
+GRVTUSDT,grvt,False,never reached the threshold (best 30-day median $38.3M),,38256948.7824,,148.0,2026-07-31,2026-12-25
+GSUSDT,gs,False,never reached the threshold (best 30-day median $0.5M),,522400.93200000003,,150.0,2026-07-29,2026-12-25
+GTCUSDT,gtc,True,,,141727239.34539998,2021-12-17,2024.0,2021-06-11,2026-12-25
+GTLBUSDT,gtlb,False,never reached the threshold (best 30-day median $1.2M),,1151816.36245,,115.0,2026-09-02,2026-12-25
+GUAUSDT,gua,False,never reached the threshold (best 30-day median $43.7M),,43666684.94527,,362.0,2025-12-21,2026-12-17
+GUNUSDT,gun,True,,,187100254.73404998,2025-04-29,635.0,2025-03-31,2026-12-25
+GUSDT,g,False,never reached the threshold (best 30-day median $17.3M),,17271120.2334,,863.0,2024-08-15,2026-12-25
+GWEIUSDT,gwei,False,never reached the threshold (best 30-day median $21.4M),,21393387.953038,,331.0,2026-01-29,2026-12-25
+HAEDALUSDT,haedal,False,never reached the threshold (best 30-day median $77.7M),,77722095.2674495,,604.0,2025-05-01,2026-12-25
+HANAUSDT,hana,False,never reached the threshold (best 30-day median $76.2M),,76181339.16741,,456.0,2025-09-26,2026-12-25
+HANMIUSDT,hanmi,False,never reached the threshold (best 30-day median $0.6M),,632111.42215,,134.0,2026-08-14,2026-12-25
+HBARUSDC,,False,not USDT-margined,,,,,,
+HBARUSDT,hbar,True,,,680277121.1159351,2021-09-22,2110.0,2021-03-17,2026-12-25
+HDUSDT,hd,False,never reached the threshold (best 30-day median $0.7M),,655847.6508,,225.0,2026-05-15,2026-12-25
+HEIUSDT,hei,False,never reached the threshold (best 30-day median $29.3M),,29300831.5319625,,670.0,2025-02-13,2026-12-14
+HEMIUSDT,hemi,False,never reached the threshold (best 30-day median $88.0M),,88019347.19480601,,484.0,2025-08-29,2026-12-25
+HFTUSDT,hft,False,never reached the threshold (best 30-day median $34.4M),,34377836.683855,,1220.0,2023-04-06,2026-08-07
+HIFIUSDT,hifi,False,never reached the threshold (best 30-day median $81.9M),,81925036.6126,,749.0,2023-09-16,2025-10-03
+HIGHUSDT,high,True,,,168997771.48787,2024-05-13,1221.0,2023-02-07,2026-06-11
+HIMSUSDT,hims,False,never reached the threshold (best 30-day median $3.1M),,3120957.76045,,200.0,2026-06-09,2026-12-25
+HIPPOUSDT,hippo,False,never reached the threshold (best 30-day median $98.8M),,98821683.76737,,512.0,2024-11-13,2026-04-08
+HIVEUSDT,hive,True,,,118687287.744555,2025-01-24,733.0,2024-12-23,2026-12-25
+HK0625USDT,hk0625,False,never reached the threshold (best 30-day median $0.6M),,584429.88685,,116.0,2026-09-01,2026-12-25
+HK0700USDT,hk0700,False,never reached the threshold (best 30-day median $4.2M),,4181988.3984000003,,157.0,2026-07-22,2026-12-25
+HK0992USDT,hk0992,False,never reached the threshold (best 30-day median $1.0M),,1005980.86475,,110.0,2026-09-07,2026-12-25
+HK1810USDT,hk1810,False,never reached the threshold (best 30-day median $7.4M),,7387053.16815,,157.0,2026-07-22,2026-12-25
+HK1888USDT,hk1888,False,never reached the threshold (best 30-day median $0.0M),,0.0,,29.0,2026-11-27,2026-12-25
+HMSTRUSDT,hmstr,True,,,110050074.5305375,2024-10-25,821.0,2024-09-26,2026-12-25
+HNTUSDT,hnt,True,,,162210928.97,2022-09-18,904.0,2020-09-28,2023-03-20
+HOLOUSDT,holo,False,never reached the threshold (best 30-day median $67.9M),,67856732.8296,,471.0,2025-09-11,2026-12-25
+HOMEUSDT,home,False,never reached the threshold (best 30-day median $59.6M),,59587329.0124515,,564.0,2025-06-10,2026-12-25
+HOODUSDT,hood,False,never reached the threshold (best 30-day median $49.4M),,49413287.43715,,327.0,2026-02-02,2026-12-25
+HOOKUSDT,hook,True,,,204311505.29479998,2023-02-21,1157.0,2023-01-23,2026-03-24
+HOTUSDT,hot,True,,,246504973.102411,2021-04-28,2097.0,2021-03-30,2026-12-25
+HPEUSDT,hpe,False,never reached the threshold (best 30-day median $2.0M),,2010450.70975,,201.0,2026-06-08,2026-12-25
+HUMAUSDT,huma,False,never reached the threshold (best 30-day median $99.9M),,99863586.31685,,579.0,2025-05-26,2026-12-25
+HUSDT,h,True,,,257020215.42848498,2025-07-24,549.0,2025-06-25,2026-12-25
+HUTUSDT,hut,False,never reached the threshold (best 30-day median $1.3M),,1287696.3706999999,,99.0,2026-09-18,2026-12-25
+HYPERUSDT,hyper,True,,,121001553.43605,2025-07-29,613.0,2025-04-22,2026-12-25
+HYPEUSDC,,False,not USDT-margined,,,,,,
+HYPEUSDT,hype,False,already in the main store,,1464310910.0156,2025-06-28,575.0,2025-05-30,2026-12-25
+HYUNDAIUSDT,hyundai,False,never reached the threshold (best 30-day median $2.5M),,2543118.4657,,207.0,2026-06-02,2026-12-25
+IBITUSDT,ibit,False,never reached the threshold (best 30-day median $0.4M),,375752.47335,,38.0,2026-11-18,2026-12-25
+IBKRUSDT,ibkr,False,never reached the threshold (best 30-day median $1.0M),,1042960.26945,,66.0,2026-10-21,2026-12-25
+IBMUSDT,ibm,False,never reached the threshold (best 30-day median $7.2M),,7190054.2545,,206.0,2026-06-03,2026-12-25
+ICNTUSDT,icnt,False,never reached the threshold (best 30-day median $28.7M),,28651707.28255,,541.0,2025-07-03,2026-12-25
+ICPBUSD,,False,not USDT-margined,,,,,,
+ICPUSDT,icp,True,,,497789691.45445,2021-06-09,1947.0,2021-05-11,2026-12-25
+ICPUSDT_SETTLED,,False,"archive stub of a settled contract (empty, or a copy of the base symbol's early history)",,,,,,
+ICXUSDT,icx,False,never reached the threshold (best 30-day median $92.2M),,92210580.8009,,2172.0,2020-09-15,2026-08-26
+IDEXUSDT,idex,False,never reached the threshold (best 30-day median $15.6M),,15644153.149345,,379.0,2023-05-03,2024-05-15
+IDOLUSDT,idol,False,never reached the threshold (best 30-day median $63.8M),,63750535.86287001,,540.0,2025-07-04,2026-12-25
+IDUSDT,id,True,,,300776736.06615,2023-04-21,1374.0,2023-03-23,2026-12-25
+IGVUSDT,igv,False,never reached the threshold (best 30-day median $0.1M),,105540.35975,,38.0,2026-11-18,2026-12-25
+ILVUSDT,ilv,False,never reached the threshold (best 30-day median $31.4M),,31384288.347,,1142.0,2023-11-10,2026-12-25
+IMXUSDT,imx,True,,,147062692.6501,2022-03-23,1779.0,2022-02-11,2026-12-25
+INITUSDT,init,True,,,188979676.7078,2025-05-15,619.0,2025-04-16,2026-12-25
+INJUSDT,inj,True,,,445835935.80215,2023-04-03,1592.0,2022-08-17,2026-12-25
+INTCUSDC,,False,not USDT-margined,,,,,,
+INTCUSDT,intc,False,not a crypto asset: stock,,247569275.12065,2026-06-09,327.0,2026-02-02,2026-12-25
+INTWUSDT,intw,False,never reached the threshold (best 30-day median $54.3M),,54293375.66842,,170.0,2026-07-09,2026-12-25
+INUSDT,in,False,never reached the threshold (best 30-day median $29.4M),,29432923.369255,,506.0,2025-08-07,2026-12-25
+INXUSDT,inx,False,never reached the threshold (best 30-day median $6.3M),,6342391.121786,,330.0,2026-01-30,2026-12-25
+IONQUSDT,ionq,False,never reached the threshold (best 30-day median $2.8M),,2766742.6182,,120.0,2026-08-28,2026-12-25
+IOSTUSDT,iost,True,,,162443618.21578652,2021-04-24,2500.0,2020-02-21,2026-12-25
+IOTAUSDT,iota,True,,,108297904.8483,2021-04-28,2509.0,2020-02-12,2026-12-25
+IOTXUSDT,iotx,True,,,198233115.39656502,2021-11-19,1962.0,2021-08-12,2026-12-25
+IOUSDT,io,True,,,288551760.8182,2024-07-10,928.0,2024-06-11,2026-12-25
+IPUSDC,,False,not USDT-margined,,,,,,
+IPUSDT,ip,True,,,342429226.041837,2025-03-14,501.0,2025-02-13,2026-06-28
+IRENUSDT,iren,False,never reached the threshold (best 30-day median $25.5M),,25503672.570749998,,206.0,2026-06-03,2026-12-25
+IRUSDT,ir,False,never reached the threshold (best 30-day median $28.6M),,28603586.75084,,130.0,2025-12-21,2026-04-29
+IRYSUSDT,irys,False,never reached the threshold (best 30-day median $20.9M),,20912056.475635998,,395.0,2025-11-26,2026-12-25
+IVVUSDT,ivv,False,never reached the threshold (best 30-day median $0.0M),,0.0,,9.0,2026-12-17,2026-12-25
+IWMUSDT,iwm,False,never reached the threshold (best 30-day median $0.9M),,909254.363,,201.0,2026-06-08,2026-12-25
+JASMYUSDT,jasmy,True,,,243196450.28693402,2022-05-19,1711.0,2022-04-20,2026-12-25
+JCTUSDT,jct,True,,,169237210.095935,2026-11-07,411.0,2025-11-10,2026-12-25
+JDUSDT,jd,False,never reached the threshold (best 30-day median $0.0M),,0.0,,9.0,2026-12-17,2026-12-25
+JELLYJELLYUSDT,jellyjelly,False,never reached the threshold (best 30-day median $55.3M),,55327961.86934,,640.0,2025-03-26,2026-12-25
+JNJUSDT,jnj,False,never reached the threshold (best 30-day median $0.3M),,298130.4739,,36.0,2026-11-20,2026-12-25
+JOEUSDT,joe,False,never reached the threshold (best 30-day median $41.7M),,41722286.106800005,,1368.0,2023-03-29,2026-12-25
+JPMUSDT,jpm,False,never reached the threshold (best 30-day median $0.7M),,721722.00235,,222.0,2026-05-18,2026-12-25
+JSTUSDT,jst,False,never reached the threshold (best 30-day median $6.3M),,6318577.6911375,,607.0,2025-04-28,2026-12-25
+JTOUSDT,jto,True,,,251757820.89545,2024-01-06,1114.0,2023-12-08,2026-12-25
+JUPUSDT,jup,True,,,333566421.7556,2024-02-29,1060.0,2024-01-31,2026-12-25
+KAIAUSDT,kaia,False,never reached the threshold (best 30-day median $68.1M),,68063616.84445,,752.0,2024-12-04,2026-12-25
+KAITOUSDC,,False,not USDT-margined,,,,,,
+KAITOUSDT,kaito,True,,,512248223.81644,2025-03-21,674.0,2025-02-20,2026-12-25
+KASUSDT,kas,False,never reached the threshold (best 30-day median $60.0M),,59970320.061505005,,1135.0,2023-11-17,2026-12-25
+KATUSDT,kat,False,never reached the threshold (best 30-day median $20.2M),,20224870.736735,,299.0,2026-03-02,2026-12-25
+KAVAUSDT,kava,True,,,150555178.97024,2021-08-28,2342.0,2020-07-28,2026-12-25
+KDAUSDT,kda,False,never reached the threshold (best 30-day median $33.9M),,33940213.765200004,,415.0,2024-09-18,2025-11-06
+KEEPUSDT,keep,False,never reached the threshold (best 30-day median $81.6M),,81571602.7818,,239.0,2021-06-22,2022-02-15
+KERNELUSDT,kernel,False,never reached the threshold (best 30-day median $44.3M),,44291274.15115,,621.0,2025-04-14,2026-12-25
+KEYUSDT,key,False,never reached the threshold (best 30-day median $50.0M),,50024946.9890305,,560.0,2023-05-24,2024-12-03
+KGENUSDT,kgen,True,,,122947677.460605,2025-11-05,445.0,2025-10-07,2026-12-25
+KITEUSDT,kite,True,,,111718166.462075,2026-03-09,423.0,2025-10-29,2026-12-25
+KLACUSDT,klac,False,never reached the threshold (best 30-day median $1.6M),,1579414.0506000002,,187.0,2026-06-22,2026-12-25
+KLAYUSDT,klay,False,never reached the threshold (best 30-day median $85.0M),,85011441.83608,,1107.0,2021-10-12,2024-10-22
+KMNOUSDT,kmno,False,never reached the threshold (best 30-day median $18.0M),,17998573.054870002,,736.0,2024-12-20,2026-12-25
+KNCUSDT,knc,True,,,427819349.7005,2022-02-22,2378.0,2020-06-22,2026-12-25
+KODEX200USDT,kodex200,False,never reached the threshold (best 30-day median $0.2M),,192359.8344,,134.0,2026-08-14,2026-12-25
+KOMAUSDT,koma,False,never reached the threshold (best 30-day median $41.5M),,41532160.60073,,746.0,2024-12-10,2026-12-25
+KORUUSDC,,False,not USDT-margined,,,,,,
+KORUUSDT,koru,False,"not a crypto asset: fund (ETF, plain or leveraged)",,934327504.5132,2026-07-21,187.0,2026-06-22,2026-12-25
+KOUSDT,ko,False,never reached the threshold (best 30-day median $1.2M),,1203133.3719000001,,142.0,2026-08-06,2026-12-25
+KSMUSDT,ksm,True,,,192256206.597,2021-04-03,2264.0,2020-10-14,2026-12-25
+KSTRUSDT,kstr,False,never reached the threshold (best 30-day median $7.4M),,7390816.8322,,177.0,2026-07-02,2026-12-25
+KUAISHOUUSDT,kuaishou,False,never reached the threshold (best 30-day median $1.0M),,966140.2079950001,,137.0,2026-08-11,2026-12-25
+LABUSDT,lab,True,,,455118296.49277496,2026-05-13,435.0,2025-10-17,2026-12-25
+LAUSDT,la,False,never reached the threshold (best 30-day median $51.2M),,51162658.58485,,569.0,2025-06-05,2026-12-25
+LAYERUSDT,layer,True,,,255557236.505085,2025-03-12,683.0,2025-02-11,2026-12-25
+LDOBUSD,,False,not USDT-margined,,,,,,
+LDOUSDT,ldo,True,,,300016858.17069995,2023-01-15,1556.0,2022-09-22,2026-12-25
+LENDUSDT,lend,False,never reached the threshold (best 30-day median $48.8M),,48770449.142455,,79.0,2020-07-23,2020-10-09
+LEVERBUSD,,False,not USDT-margined,,,,,,
+LEVERUSDT,lever,True,,,119338763.537008,2023-10-08,889.0,2023-03-30,2025-09-03
+LGELECTRONICSUSDT,lgelectronics,False,never reached the threshold (best 30-day median $0.6M),,588678.1344999999,,134.0,2026-08-14,2026-12-25
+LIGHTUSDT,light,True,,,131314870.68055001,2025-12-26,455.0,2025-09-27,2026-12-25
+LINAUSDT,lina,True,,,628361642.868225,2023-04-08,1470.0,2021-03-19,2025-03-27
+LINEAUSDT,linea,True,,,241264288.41329,2025-09-30,481.0,2025-09-01,2026-12-25
+LINKBUSD,,False,not USDT-margined,,,,,,
+LINKUSDC,,False,not USDT-margined,,,,,,
+LINKUSDT,link,True,,,932083310.607615,2020-03-07,2535.0,2020-01-17,2026-12-25
+LISTAUSDT,lista,True,,,168403557.48085,2024-07-19,919.0,2024-06-20,2026-12-25
+LITEUSDT,lite,False,never reached the threshold (best 30-day median $97.5M),,97510643.86155,,225.0,2026-05-15,2026-12-25
+LITUSDT,lit,True,,Litentry,138661368.49645,2022-06-26,1444.0,2021-02-18,2025-01-31
+LITUSDT,lit_2025,False,never reached the threshold (best 30-day median $98.5M),Lighter,98491741.2124,,368.0,2025-12-23,2026-12-25
+LITUSDTSETTLED,,False,"archive stub of a settled contract (empty, or a copy of the base symbol's early history)",,,,,,
+LLYUSDT,lly,False,never reached the threshold (best 30-day median $4.5M),,4503517.1723,,208.0,2026-06-01,2026-12-25
+LOKAUSDT,loka,False,never reached the threshold (best 30-day median $10.6M),,10584411.71426,,301.0,2024-09-24,2025-07-21
+LOOMUSDT,loom,True,,,279849815.00925,2023-11-09,426.0,2023-10-11,2024-12-09
+LPTUSDT,lpt,True,,,315677177.91045,2023-08-22,1871.0,2021-11-11,2026-12-25
+LQTYUSDT,lqty,True,,,130663207.144,2023-04-08,1387.0,2023-03-10,2026-12-25
+LRCUSDT,lrc,True,,,988920937.5576949,2021-11-10,1983.0,2020-10-19,2026-03-24
+LRCXUSDT,lrcx,False,never reached the threshold (best 30-day median $3.3M),,3264309.52785,,187.0,2026-06-22,2026-12-25
+LSKUSDT,lsk,False,never reached the threshold (best 30-day median $79.2M),,79219640.72492501,,1066.0,2024-01-25,2026-12-25
+LTCBUSD,,False,not USDT-margined,,,,,,
+LTCUSDC,,False,not USDT-margined,,,,,,
+LTCUSDT,ltc,True,,,1526949407.4671602,2020-08-15,2543.0,2020-01-09,2026-12-25
+LUMIAUSDT,lumia,False,never reached the threshold (best 30-day median $17.6M),,17645335.0834,,738.0,2024-12-18,2026-12-25
+LUNA2BUSD,,False,not USDT-margined,,,,,,
+LUNA2USDT,luna2,True,,,221463784.2538,2022-10-09,1568.0,2022-09-10,2026-12-25
+LUNABUSD,,False,not USDT-margined,,,,,,
+LUNAUSDT,luna,True,,,2156794516.145,2021-03-06,470.0,2021-01-28,2022-05-12
+LYNUSDT,lyn,False,never reached the threshold (best 30-day median $52.6M),,52574321.576925,,438.0,2025-10-06,2026-12-17
+LYTEUSDT,lyte,False,never reached the threshold (best 30-day median $0.7M),,749955.34745,,131.0,2026-08-17,2026-12-25
+MAGICUSDT,magic,True,,,220254875.86399,2023-02-23,1431.0,2023-01-25,2026-12-25
+MAGMAUSDT,magma,False,never reached the threshold (best 30-day median $29.4M),,29360669.992914997,,360.0,2025-12-31,2026-12-25
+MANAUSDT,mana,True,,,2045088465.73635,2021-11-11,2112.0,2021-03-15,2026-12-25
+MANTAUSDT,manta,True,,,355958120.88476,2024-02-16,1073.0,2024-01-18,2026-12-25
+MANTRAUSDT,mantra,False,never reached the threshold (best 30-day median $16.6M),,16550062.09936,,297.0,2026-03-04,2026-12-25
+MARAUSDT,mara,False,never reached the threshold (best 30-day median $1.7M),,1735918.7236600001,,120.0,2026-08-28,2026-12-25
+MARSCOINUSDT,marscoin,True,,,103636349.177155,2026-09-30,116.0,2026-09-01,2026-12-25
+MASKUSDT,mask,True,,,769662735.027,2021-12-08,1947.0,2021-08-27,2026-12-25
+MATICBUSD,,False,not USDT-margined,,,,,,
+MATICUSDC,,False,not USDT-margined,,,,,,
+MATICUSDT,matic,True,,,1564301429.28812,2021-03-14,1414.0,2020-10-22,2024-09-04
+MAVIAUSDT,mavia,False,never reached the threshold (best 30-day median $30.9M),,30946948.15563,,940.0,2024-02-21,2026-12-25
+MAVIAUSDTSETTLED,,False,"archive stub of a settled contract (empty, or a copy of the base symbol's early history)",,,,,,
+MAVUSDT,mav,False,never reached the threshold (best 30-day median $60.8M),,60784387.1914,,1276.0,2023-06-29,2026-12-25
+MBLUSDT,mbl,False,never reached the threshold (best 30-day median $16.2M),,16168737.336277999,,182.0,2023-11-14,2024-05-13
+MBOXUSDT,mbox,False,never reached the threshold (best 30-day median $16.0M),,15963357.541299999,,653.0,2024-08-28,2026-06-11
+MCDUSDT,mcd,False,never reached the threshold (best 30-day median $1.2M),,1150435.14825,,81.0,2026-10-06,2026-12-25
+MDBUSDT,mdb,False,never reached the threshold (best 30-day median $1.0M),,1029682.771,,115.0,2026-09-02,2026-12-25
+MDTUSDT,mdt,False,never reached the threshold (best 30-day median $44.6M),,44550677.540704995,,388.0,2023-06-30,2026-12-25
+MDTUSDTSETTLED,,False,"archive stub of a settled contract (empty, or a copy of the base symbol's early history)",,,,,,
+MEDIATEKUSDT,mediatek,False,never reached the threshold (best 30-day median $0.0M),,0.0,,23.0,2026-12-03,2026-12-25
+MEGAUSDT,mega,False,never reached the threshold (best 30-day median $19.1M),,19131141.85562,,330.0,2026-01-30,2026-12-25
+MEITUANUSDT,meituan,False,never reached the threshold (best 30-day median $0.8M),,777524.1639449999,,137.0,2026-08-11,2026-12-25
+MELANIAUSDT,melania,True,,,252904912.06106,2025-02-18,705.0,2025-01-20,2026-12-25
+MELIUSDT,meli,False,never reached the threshold (best 30-day median $0.2M),,217541.85590000002,,58.0,2026-10-29,2026-12-25
+MEMEFIUSDT,memefi,True,,,110408333.014063,2025-05-24,109.0,2025-04-25,2025-08-11
+MEMEUSDT,meme,True,,,367014490.2253405,2023-12-02,1149.0,2023-11-03,2026-12-25
+MERLUSDT,merl,False,never reached the threshold (best 30-day median $46.5M),,46492382.85895,,576.0,2025-05-29,2026-12-25
+METAUSDT,meta,False,never reached the threshold (best 30-day median $69.7M),,69679790.52155,,275.0,2026-03-26,2026-12-25
+METISUSDT,metis,False,never reached the threshold (best 30-day median $24.5M),,24501658.45105,,1019.0,2024-03-12,2026-12-25
+METUSDT,met,False,never reached the threshold (best 30-day median $56.5M),,56473754.363350004,,441.0,2025-10-11,2026-12-25
+MEUSDT,me,True,,,223962846.33425,2025-01-08,746.0,2024-12-10,2026-12-25
+MEWUSDT,mew,True,,,281443507.630956,2024-08-03,922.0,2024-06-17,2026-12-25
+MILKUSDT,milk,False,never reached the threshold (best 30-day median $8.2M),,8196293.56275,,214.0,2025-05-06,2025-12-05
+MINAUSDT,mina,True,,,178914119.59759998,2024-01-02,1419.0,2023-02-06,2026-12-25
+MINAUSDTSETTLED,,False,"archive stub of a settled contract (empty, or a copy of the base symbol's early history)",,,,,,
+MINIMAXUSDT,minimax,False,never reached the threshold (best 30-day median $67.6M),,67633944.2083,,162.0,2026-07-17,2026-12-25
+MIRAUSDT,mira,False,never reached the threshold (best 30-day median $62.9M),,62888673.933249995,,456.0,2025-09-26,2026-12-25
+MITOUSDT,mito,False,never reached the threshold (best 30-day median $72.0M),,71987339.39864999,,422.0,2025-08-28,2026-10-23
+MKRUSDT,mkr,True,,,309893854.15981,2021-01-23,1853.0,2020-08-13,2025-09-08
+MLNUSDT,mln,False,never reached the threshold (best 30-day median $11.0M),,10971720.412785001,,415.0,2025-03-31,2026-05-19
+MMTUSDT,mmt,False,never reached the threshold (best 30-day median $81.4M),,81394844.2399,,417.0,2025-11-04,2026-12-25
+MOCAUSDT,moca,True,,,168399808.3962,2025-01-14,740.0,2024-12-16,2026-12-25
+MONUSDT,mon,False,never reached the threshold (best 30-day median $72.2M),,72248860.42836499,,442.0,2025-10-10,2026-12-25
+MOODENGUSDT,moodeng,True,,,717457453.277755,2024-11-23,792.0,2024-10-25,2026-12-25
+MOONSHOTUSDT,moonshot,False,never reached the threshold (best 30-day median $0.4M),,419171.9082,,95.0,2026-09-22,2026-12-25
+MORPHOUSDT,morpho,True,,,111699326.584355,2024-12-26,759.0,2024-11-27,2026-12-25
+MOVEUSDT,move,True,,,420154716.31665003,2025-01-07,747.0,2024-12-09,2026-12-25
+MOVRUSDT,movr,False,never reached the threshold (best 30-day median $66.4M),,66351653.217195,,1085.0,2023-12-26,2026-12-14
+MPUSDT,mp,False,never reached the threshold (best 30-day median $0.4M),,437097.33775,,88.0,2026-09-29,2026-12-25
+MRKUSDT,mrk,False,never reached the threshold (best 30-day median $0.3M),,296820.2818,,120.0,2026-08-28,2026-12-25
+MRNAUSDT,mrna,False,never reached the threshold (best 30-day median $19.4M),,19371902.23805,,123.0,2026-08-25,2026-12-25
+MRVLUSDT,mrvl,False,not a crypto asset: stock,,255095553.91105002,2026-06-23,225.0,2026-05-15,2026-12-25
+MSFTUSDT,msft,False,never reached the threshold (best 30-day median $34.0M),,33994653.06215,,250.0,2026-04-20,2026-12-25
+MSTRUSDT,mstr,False,not a crypto asset: stock,,261577711.50525,2026-07-02,320.0,2026-02-09,2026-12-25
+MSTUUSDT,mstu,False,never reached the threshold (best 30-day median $19.6M),,19589204.760250002,,75.0,2026-10-12,2026-12-25
+MTLUSDT,mtl,True,,,184141353.1475,2022-04-27,2096.0,2021-03-31,2026-12-25
+MUBARAKUSDT,mubarak,True,,,181489824.01575,2025-04-15,649.0,2025-03-17,2026-12-25
+MUSDT,m,True,,,130250892.74985,2025-08-05,537.0,2025-07-07,2026-12-25
+MUUSDC,,False,not USDT-margined,,,,,,
+MUUSDT,mu,False,not a crypto asset: stock,,1270587472.4965,2026-06-01,263.0,2026-04-07,2026-12-25
+MUUUSDT,muu,False,"not a crypto asset: fund (ETF, plain or leveraged)",,156840922.41615,2026-08-18,163.0,2026-07-16,2026-12-25
+MVLLUSDT,mvll,False,never reached the threshold (best 30-day median $55.7M),,55657514.0378,,180.0,2026-06-29,2026-12-25
+MYROUSDT,myro,True,,,146999642.341985,2024-04-03,620.0,2024-03-05,2025-11-14
+MYXUSDT,myx,True,,,408472713.60325,2025-07-17,556.0,2025-06-18,2026-12-25
+NAORISUSDT,naoris,False,never reached the threshold (best 30-day median $35.3M),,35329783.35739,,513.0,2025-07-31,2026-12-25
+NATGASUSDT,natgas,False,never reached the threshold (best 30-day median $57.2M),,57241079.39475,,269.0,2026-04-01,2026-12-25
+NAVERUSDT,naver,False,never reached the threshold (best 30-day median $0.4M),,360706.2811,,134.0,2026-08-14,2026-12-25
+NBISUSDT,nbis,False,not a crypto asset: stock,,179347597.39055002,2026-11-09,214.0,2026-05-26,2026-12-25
+NEARBUSD,,False,not USDT-margined,,,,,,
+NEARUSDC,,False,not USDT-margined,,,,,,
+NEARUSDT,near,True,,,1244972998.5295,2021-09-04,2263.0,2020-10-15,2026-12-25
+NEIROETHUSDT,neiroeth,True,,,327914796.6536,2024-10-05,386.0,2024-09-06,2025-09-26
+NEIROUSDT,neiro,True,,,1277363612.3181186,2024-10-15,831.0,2024-09-16,2026-12-25
+NEOUSDC,,False,not USDT-margined,,,,,,
+NEOUSDT,neo,True,,,297729677.910565,2021-04-18,2504.0,2020-02-17,2026-12-25
+NETUSDT,net,False,never reached the threshold (best 30-day median $2.1M),,2096290.62715,,131.0,2026-08-17,2026-12-25
+NEWTUSDT,newt,False,never reached the threshold (best 30-day median $53.9M),,53853098.6945,,555.0,2025-06-19,2026-12-25
+NFLXUSDT,nflx,False,never reached the threshold (best 30-day median $7.1M),,7115135.82905,,200.0,2026-06-09,2026-12-25
+NFPUSDT,nfp,True,,,110556414.177035,2024-03-11,919.0,2023-12-27,2026-07-02
+NIGHTUSDT,night,True,,,152469791.316145,2026-01-08,381.0,2025-12-10,2026-12-25
+NILUSDT,nil,False,never reached the threshold (best 30-day median $69.9M),,69909647.63084,,642.0,2025-03-24,2026-12-25
+NIOUSDT,nio,False,never reached the threshold (best 30-day median $0.5M),,496833.80442,,36.0,2026-11-20,2026-12-25
+NKEUSDT,nke,False,never reached the threshold (best 30-day median $1.0M),,978434.09675,,88.0,2026-09-29,2026-12-25
+NKNUSDT,nkn,False,never reached the threshold (best 30-day median $80.6M),,80593605.20625,,1765.0,2021-04-09,2026-02-06
+NMRUSDT,nmr,False,never reached the threshold (best 30-day median $90.6M),,90609272.1764,,1283.0,2023-06-22,2026-12-25
+NOKUSDT,nok,False,never reached the threshold (best 30-day median $16.0M),,16030550.29455,,208.0,2026-06-01,2026-12-25
+NOMUSDT,nom,False,never reached the threshold (best 30-day median $53.5M),,53517375.070407495,,451.0,2025-10-01,2026-12-25
+NOTUSDT,not,True,,,1188564524.3156657,2024-06-14,954.0,2024-05-16,2026-12-25
+NOWUSDT,now,False,never reached the threshold (best 30-day median $2.1M),,2118572.4329,,206.0,2026-06-03,2026-12-25
+NTRNUSDT,ntrn,False,never reached the threshold (best 30-day median $85.7M),,85658269.01725,,862.0,2023-11-14,2026-03-24
+NULSUSDT,nuls,False,never reached the threshold (best 30-day median $16.3M),,16260619.3994,,232.0,2024-08-26,2025-04-14
+NUUSDT,nu,False,never reached the threshold (best 30-day median $38.3M),,38283588.075125,,162.0,2021-10-21,2026-12-25
+NVDAUSDC,,False,not USDT-margined,,,,,,
+NVDAUSDT,nvda,False,not a crypto asset: stock,,1772822671.34445,2026-08-04,275.0,2026-03-26,2026-12-25
+NVDLUSDT,nvdl,False,never reached the threshold (best 30-day median $18.4M),,18440880.80805,,115.0,2026-09-02,2026-12-25
+NVDUSDT,nvd,False,never reached the threshold (best 30-day median $0.0M),,0.0,,18.0,2026-12-08,2026-12-25
+NVOUSDT,nvo,False,never reached the threshold (best 30-day median $0.9M),,883175.4311,,208.0,2026-06-01,2026-12-25
+NXPCUSDT,nxpc,True,,,240659607.55308503,2025-06-13,590.0,2025-05-15,2026-12-25
+OBOLUSDT,obol,False,never reached the threshold (best 30-day median $18.3M),,18307660.63443,,213.0,2025-05-07,2025-12-05
+OCEANUSDT,ocean,True,,,196046872.564745,2022-12-28,1331.0,2020-11-03,2024-06-25
+OGNUSDT,ogn,True,,,187168187.026,2022-03-28,2095.0,2021-04-01,2026-12-25
+OGUSDT,og,False,never reached the threshold (best 30-day median $39.6M),,39597632.2227,,593.0,2025-05-12,2026-12-25
+OKLOUSDT,oklo,False,never reached the threshold (best 30-day median $0.8M),,814088.06745,,89.0,2026-09-28,2026-12-25
+OLUSDT,ol,False,never reached the threshold (best 30-day median $7.3M),,7254621.18191,,288.0,2025-06-25,2026-04-08
+OMGUSDT,omg,True,,,371277768.697505,2021-05-13,1675.0,2020-07-02,2025-01-31
+OMNIUSDT,omni,False,never reached the threshold (best 30-day median $66.9M),,66904475.0384,,524.0,2024-04-17,2025-09-22
+OMUSDT,om,True,,,214520316.34558553,2024-04-10,742.0,2024-02-13,2026-02-23
+ONDOUSDT,ondo,True,,,406754987.521105,2024-02-18,1071.0,2024-01-20,2026-12-25
+ONDSUSDT,onds,False,never reached the threshold (best 30-day median $2.7M),,2708286.94948,,206.0,2026-06-03,2026-12-25
+ONEUSDT,one,True,,,432182328.149395,2021-04-16,2109.0,2021-03-18,2026-12-25
+ONGUSDT,ong,True,,,244555377.7844,2024-04-26,1125.0,2023-11-27,2026-12-25
+ONTUSDT,ont,True,,,173748337.54334998,2021-04-08,2510.0,2020-02-11,2026-12-25
+ONUSDT,on,False,never reached the threshold (best 30-day median $43.8M),,43773660.562405005,,428.0,2025-10-24,2026-12-25
+OPENAIUSDT,openai,False,never reached the threshold (best 30-day median $13.6M),,13621362.8917,,214.0,2026-05-26,2026-12-25
+OPENUSDT,open,True,,,163322641.56445003,2025-10-07,474.0,2025-09-08,2026-12-25
+OPGUSDT,opg,False,never reached the threshold (best 30-day median $41.6M),,41620074.233150005,,248.0,2026-04-22,2026-12-25
+OPNUSDT,opn,False,never reached the threshold (best 30-day median $48.9M),,48905101.20885,,308.0,2026-02-21,2026-12-25
+OPUSDT,op,True,,,705737301.56354,2022-06-30,1669.0,2022-06-01,2026-12-25
+ORBSUSDT,orbs,False,never reached the threshold (best 30-day median $63.8M),,63757977.987955004,,420.0,2023-10-17,2024-12-09
+ORCAUSDT,orca,False,never reached the threshold (best 30-day median $96.1M),,96088739.42484999,,750.0,2024-12-06,2026-12-25
+ORCLUSDT,orcl,False,never reached the threshold (best 30-day median $36.8M),,36838995.254700005,,225.0,2026-05-15,2026-12-25
+ORDERUSDT,order,False,never reached the threshold (best 30-day median $35.4M),,35395833.957705,,456.0,2025-09-26,2026-12-25
+ORDIUSDC,,False,not USDT-margined,,,,,,
+ORDIUSDT,ordi,True,,,1375302469.6247501,2023-12-06,1145.0,2023-11-07,2026-12-25
+OURAUSDT,oura,False,never reached the threshold (best 30-day median $0.2M),,200590.53785,,94.0,2026-09-23,2026-12-25
+OUSDT,o,False,never reached the threshold (best 30-day median $48.3M),,48326505.1463,,185.0,2026-06-24,2026-12-25
+OXTUSDT,oxt,False,never reached the threshold (best 30-day median $15.1M),,15142788.525139999,,979.0,2023-08-11,2026-04-15
+OXYUSDT,oxy,False,never reached the threshold (best 30-day median $0.3M),,301105.4736,,58.0,2026-10-29,2026-12-25
+PANWUSDT,panw,False,never reached the threshold (best 30-day median $6.8M),,6800852.232349999,,158.0,2026-07-21,2026-12-25
+PARTIUSDT,parti,True,,,114730295.00999999,2025-04-23,641.0,2025-03-25,2026-12-25
+PATHUSDT,path,False,never reached the threshold (best 30-day median $0.4M),,412212.287985,,99.0,2026-09-18,2026-12-25
+PAXGUSDT,paxg,False,not a crypto asset: gold-backed token (underlying is a metal),,305232774.612785,2025-10-11,639.0,2025-03-27,2026-12-25
+PAYPUSDT,payp,False,never reached the threshold (best 30-day median $1.1M),,1052955.91215,,278.0,2026-03-23,2026-12-25
+PDDUSDT,pdd,False,never reached the threshold (best 30-day median $1.1M),,1116900.0799,,120.0,2026-08-28,2026-12-25
+PENDLEUSDT,pendle,True,,,228581612.57205,2024-02-06,1247.0,2023-07-28,2026-12-25
+PENGUSDT,peng,False,never reached the threshold (best 30-day median $3.4M),,3407322.6514999997,,158.0,2026-07-21,2026-12-25
+PENGUUSDC,,False,not USDT-margined,,,,,,
+PENGUUSDT,pengu,True,,,711818473.7308915,2025-01-15,739.0,2024-12-17,2026-12-25
+PEOPLEUSDT,people,True,,,905796101.645795,2022-01-22,1828.0,2021-12-24,2026-12-25
+PERPUSDT,perp,True,,,111967711.435975,2023-09-20,992.0,2023-03-06,2025-11-21
+PFEUSDT,pfe,False,never reached the threshold (best 30-day median $0.5M),,532006.6021,,58.0,2026-10-29,2026-12-25
+PHAROSUSDT,pharos,False,never reached the threshold (best 30-day median $37.8M),,37848433.51005,,226.0,2026-05-14,2026-12-25
+PHAUSDT,pha,False,never reached the threshold (best 30-day median $65.0M),,65033425.628315,,726.0,2024-12-30,2026-12-25
+PHBBUSD,,False,not USDT-margined,,,,,,
+PHBUSDT,phb,False,never reached the threshold (best 30-day median $71.6M),,71579231.0434,,1189.0,2023-02-16,2026-05-19
+PIEVERSEUSDT,pieverse,True,,,221654670.2488,2025-12-13,407.0,2025-11-14,2026-12-25
+PIPPINUSDT,pippin,True,,,702232626.0796101,2025-12-07,701.0,2025-01-24,2026-12-25
+PIXELUSDT,pixel,True,,,264923864.15710002,2024-03-19,1041.0,2024-02-19,2026-12-25
+PLAYUSDT,play,False,never reached the threshold (best 30-day median $88.5M),,88537883.4246,,513.0,2025-07-31,2026-12-25
+PLTRUSDT,pltr,False,never reached the threshold (best 30-day median $28.8M),,28800569.4247,,320.0,2026-02-09,2026-12-25
+PLUMEUSDT,plume,False,never reached the threshold (best 30-day median $30.5M),,30478395.41602,,645.0,2025-03-21,2026-12-25
+PNUTUSDC,,False,not USDT-margined,,,,,,
+PNUTUSDT,pnut,True,,,1345939922.2570648,2024-12-10,766.0,2024-11-11,2026-12-16
+POLUSDT,pol,True,,,135684453.07455498,2024-11-30,834.0,2024-09-13,2026-12-25
+POLYXUSDT,polyx,True,,,299280115.626665,2024-04-03,1158.0,2023-10-25,2026-12-25
+PONKEUSDT,ponke,False,never reached the threshold (best 30-day median $35.9M),,35898498.713984996,,390.0,2024-11-04,2025-11-28
+PONSUSDT,pons,False,never reached the threshold (best 30-day median $96.1M),,96141359.944,,111.0,2026-09-06,2026-12-25
+POPCATUSDT,popcat,True,,,332087555.54705,2024-09-20,856.0,2024-08-22,2026-12-25
+POPMARTUSDT,popmart,False,never reached the threshold (best 30-day median $0.9M),,928411.66925,,156.0,2026-07-23,2026-12-25
+PORT3USDT,port3,False,never reached the threshold (best 30-day median $16.9M),,16874058.260945,,173.0,2025-06-04,2025-11-23
+PORTALUSDT,portal,False,never reached the threshold (best 30-day median $88.3M),,88278962.449245,,1031.0,2024-02-29,2026-12-25
+POWERUSDT,power,True,,,136720693.42222,2026-03-03,385.0,2025-12-06,2026-12-25
+POWRUSDT,powr,False,never reached the threshold (best 30-day median $39.5M),,39473927.451000005,,1156.0,2023-10-27,2026-12-25
+PREDICTUSDT,predict,False,never reached the threshold (best 30-day median $3.5M),,3493022.3900499996,,62.0,2026-10-25,2026-12-25
+PRLUSDT,prl,False,never reached the threshold (best 30-day median $13.5M),,13469858.49925,,269.0,2026-04-01,2026-12-25
+PROMPTUSDT,prompt,False,never reached the threshold (best 30-day median $65.8M),,65783087.459,,543.0,2025-04-11,2026-10-05
+PROMUSDT,prom,False,never reached the threshold (best 30-day median $59.4M),,59364192.707,,710.0,2025-01-15,2026-12-25
+PROVEUSDT,prove,True,,,147379873.882175,2025-09-03,508.0,2025-08-05,2026-12-25
+PTBUSDT,ptb,False,never reached the threshold (best 30-day median $39.5M),,39483164.822565004,,416.0,2025-09-03,2026-10-23
+PUFFERUSDT,puffer,False,never reached the threshold (best 30-day median $4.8M),,4815221.39857,,309.0,2025-06-04,2026-04-08
+PUMPBTCUSDT,pumpbtc,False,never reached the threshold (best 30-day median $41.7M),,41705575.520624995,,480.0,2025-06-13,2026-10-05
+PUMPUSDT,pump_btc,False,never reached the threshold (best 30-day median $19.8M),PumpBTC (the symbol was later renamed PUMPBTC),19765409.906485,,63.0,2025-04-12,2025-06-13
+PUMPUSDT,pump,True,,pump.fun,702116249.5155625,2025-08-08,534.0,2025-07-10,2026-12-25
+PUMPUSDTSETTLED,,False,"archive stub of a settled contract (empty, or a copy of the base symbol's early history)",,,,,,
+PUNDIXUSDT,pundix,False,never reached the threshold (best 30-day median $43.2M),,43194005.403850004,,605.0,2025-04-30,2026-12-25
+PYPLUSDT,pypl,False,never reached the threshold (best 30-day median $0.3M),,321290.9825,,150.0,2026-07-29,2026-12-25
+PYTHUSDT,pyth,True,,,133317464.12509999,2023-12-21,1130.0,2023-11-22,2026-12-25
+QCOMUSDT,qcom,False,never reached the threshold (best 30-day median $17.7M),,17681837.987800002,,234.0,2026-05-06,2026-12-25
+QNTUSDT,qnt,True,,,194360312.953,2026-10-10,1528.0,2022-10-20,2026-12-25
+QNTXUSDT,qntx,False,never reached the threshold (best 30-day median $5.4M),,5397184.539799999,,211.0,2026-05-29,2026-12-25
+QQQUSDT,qqq,False,"not a crypto asset: fund (ETF, plain or leveraged)",,473743293.19675004,2026-06-26,264.0,2026-04-06,2026-12-25
+QTUMUSDT,qtum,True,,,164031335.82465,2021-04-15,2501.0,2020-02-20,2026-12-25
+QUICKUSDT,quick,False,never reached the threshold (best 30-day median $11.6M),,11572151.95617,,449.0,2024-09-06,2025-11-28
+QUSDT,q,True,,,128118701.406163,2026-10-29,480.0,2025-09-02,2026-12-25
+RADUSDT,rad,False,never reached the threshold (best 30-day median $22.7M),,22675748.66,,371.0,2023-05-10,2024-05-14
+RAMUSDT,ram,False,never reached the threshold (best 30-day median $8.9M),,8935526.45253,,123.0,2026-08-25,2026-12-25
+RAREUSDT,rare,True,,,267813987.45455,2024-09-13,863.0,2024-08-15,2026-12-25
+RAVEUSDT,rave,True,,,375921203.936655,2026-01-12,377.0,2025-12-14,2026-12-25
+RAYSOLUSDT,raysol,False,never reached the threshold (best 30-day median $53.6M),,53598977.77972,,746.0,2024-12-10,2026-12-25
+RAYUSDT,ray,True,,,157864437.63955,2021-09-18,453.0,2021-08-20,2022-11-15
+RBLXUSDT,rblx,False,never reached the threshold (best 30-day median $0.0M),,0.0,,9.0,2026-12-17,2026-12-25
+RDDTUSDT,rddt,False,never reached the threshold (best 30-day median $1.3M),,1300084.06445,,142.0,2026-08-06,2026-12-25
+RDNTUSDT,rdnt,False,never reached the threshold (best 30-day median $60.5M),,60462435.0296,,1085.0,2023-04-05,2026-03-24
+RDWUSDT,rdw,False,never reached the threshold (best 30-day median $0.4M),,419264.39905500005,,75.0,2026-10-12,2026-12-25
+RECALLUSDT,recall,False,never reached the threshold (best 30-day median $48.2M),,48189624.926915005,,437.0,2025-10-15,2026-12-25
+REDUSDT,red,True,,,116965376.55635,2025-04-04,660.0,2025-03-06,2026-12-25
+REEFUSDT,reef,True,,,407392752.809235,2021-05-11,1431.0,2021-02-22,2025-01-22
+REIUSDT,rei,False,never reached the threshold (best 30-day median $11.9M),,11928529.826665,,440.0,2024-09-27,2025-12-10
+RENDERUSDT,render,True,,,165823913.26185,2024-11-25,883.0,2024-07-26,2026-12-25
+RENUSDT,ren,True,,,103946214.55061999,2021-10-11,1513.0,2020-10-13,2024-12-03
+RESOLVUSDT,resolv,True,,,123286684.12071499,2025-07-09,564.0,2025-06-10,2026-12-25
+REUSDT,re,True,,,111729266.60635,2026-07-17,191.0,2026-06-18,2026-12-25
+REZUSDT,rez,True,,,107845063.07679999,2024-05-29,970.0,2024-04-30,2026-12-25
+RIFUSDT,rif,False,never reached the threshold (best 30-day median $25.3M),,25265459.820955,,1162.0,2023-10-21,2026-12-25
+RIVERUSDT,river,True,,,868383699.2081499,2026-01-08,435.0,2025-10-17,2026-12-25
+RIVNUSDT,rivn,False,never reached the threshold (best 30-day median $0.8M),,834591.52055,,199.0,2026-06-10,2026-12-25
+RKLBUSDT,rklb,False,never reached the threshold (best 30-day median $28.7M),,28685183.712899998,,222.0,2026-05-18,2026-12-25
+RLCUSDT,rlc,True,,,207833756.40671998,2021-05-18,2339.0,2020-07-31,2026-12-25
+RLSUSDT,rls,False,never reached the threshold (best 30-day median $30.9M),,30913612.3267985,,128.0,2025-12-02,2026-04-08
+RNDRUSDT,rndr,True,,,319992267.899735,2023-04-28,530.0,2023-02-03,2024-07-16
+ROBOUSDT,robo,False,never reached the threshold (best 30-day median $62.6M),,62640399.87567,,302.0,2026-02-27,2026-12-25
+RONINUSDT,ronin,False,never reached the threshold (best 30-day median $43.7M),,43698585.453899994,,1054.0,2024-02-06,2026-12-25
+ROSEUSDT,rose,True,,,218508607.39771,2022-01-29,1821.0,2021-12-31,2026-12-25
+RPLUSDT,rpl,False,never reached the threshold (best 30-day median $15.0M),,14973690.948199999,,838.0,2024-09-09,2026-12-25
+RSRUSDT,rsr,True,,,266711377.322361,2022-06-10,2259.0,2020-10-19,2026-12-25
+RUMUSDT,rum,False,never reached the threshold (best 30-day median $0.4M),,399460.09309,,89.0,2026-09-28,2026-12-25
+RUNEUSDT,rune,True,,,460895521.651,2021-05-05,2304.0,2020-09-04,2026-12-25
+RVNUSDT,rvn,True,,,220145520.131415,2022-09-19,2132.0,2021-02-23,2026-12-25
+RVVUSDT,rvv,False,never reached the threshold (best 30-day median $26.9M),,26860203.7681505,,116.0,2025-10-18,2026-02-10
+SAFEUSDT,safe,False,never reached the threshold (best 30-day median $32.5M),,32543879.200000003,,792.0,2024-10-25,2026-12-25
+SAGAUSDT,saga,True,,,287272095.41083,2024-05-08,991.0,2024-04-09,2026-12-25
+SAHARAUSDT,sahara,True,,,137060722.59658,2025-07-25,548.0,2025-06-26,2026-12-25
+SAMSUNGEMUSDT,samsungem,False,never reached the threshold (best 30-day median $1.3M),,1272525.2428000001,,134.0,2026-08-14,2026-12-25
+SAMSUNGUSDT,samsung,False,not a crypto asset: stock,,221956969.62550002,2026-07-24,207.0,2026-06-02,2026-12-25
+SANDBUSD,,False,not USDT-margined,,,,,,
+SANDUSDT,sand,True,,,2624398057.9495354,2021-07-21,2161.0,2021-01-25,2026-12-25
+SANTOSUSDT,santos,False,never reached the threshold (best 30-day median $38.5M),,38497306.177949995,,789.0,2024-10-28,2026-12-25
+SAPIENUSDT,sapien,False,never reached the threshold (best 30-day median $72.4M),,72407487.54067999,,493.0,2025-08-20,2026-12-25
+SCRTUSDT,scrt,False,never reached the threshold (best 30-day median $22.2M),,22239698.073250003,,644.0,2024-11-21,2026-08-26
+SCRUSDT,scr,False,never reached the threshold (best 30-day median $72.8M),,72819617.36495,,795.0,2024-10-22,2026-12-25
+SCUSDT,sc,False,never reached the threshold (best 30-day median $56.1M),,56114976.737660006,,432.0,2021-04-12,2022-06-17
+SECZUSDT,secz,False,never reached the threshold (best 30-day median $0.9M),,941960.29865,,88.0,2026-09-29,2026-12-25
+SEIUSDT,sei,True,,,540886660.1958001,2023-11-30,1227.0,2023-08-17,2026-12-25
+SENTUSDT,sent,False,never reached the threshold (best 30-day median $60.1M),,60111006.315294996,,407.0,2025-11-14,2026-12-25
+SFPUSDT,sfp,True,,,122282108.10890001,2021-12-10,2131.0,2021-02-24,2026-12-25
+SHAZUSDT,shaz,False,never reached the threshold (best 30-day median $4.8M),,4798739.61075,,158.0,2026-07-21,2026-12-25
+SHELLUSDT,shell,True,,,101299729.24000001,2025-03-18,677.0,2025-02-17,2026-12-25
+SHOPUSDT,shop,False,never reached the threshold (best 30-day median $1.2M),,1217762.79815,,131.0,2026-08-17,2026-12-25
+SIGNUSDT,sign,False,never reached the threshold (best 30-day median $60.4M),,60374032.71107,,607.0,2025-04-28,2026-12-25
+SIRENUSDT,siren,True,,,427109407.80793,2026-03-03,644.0,2025-03-22,2026-12-25
+SKATEUSDT,skate,False,never reached the threshold (best 30-day median $24.4M),,24406562.935385,,185.0,2025-06-09,2025-12-10
+SKDDUSDT,skdd,False,never reached the threshold (best 30-day median $23.1M),,23052830.347085,,123.0,2026-08-25,2026-12-25
+SKHYNIXUSDT,skhynix,False,not a crypto asset: stock,,1792104605.9536,2026-07-01,207.0,2026-06-02,2026-12-25
+SKHYUSDC,,False,not USDT-margined,,,,,,
+SKHYUSDT,skhy,False,not a crypto asset: stock,,802391249.6938,2026-08-08,169.0,2026-07-10,2026-12-25
+SKLUSDT,skl,False,never reached the threshold (best 30-day median $74.0M),,73983408.08425501,,2209.0,2020-12-08,2026-12-25
+SKRUSDT,skr,False,never reached the threshold (best 30-day median $30.7M),,30727774.269491002,,338.0,2026-01-22,2026-12-25
+SKUUUSDT,skuu,False,never reached the threshold (best 30-day median $18.7M),,18734615.7923,,123.0,2026-08-25,2026-12-25
+SKYAIUSDT,skyai,True,,,125656511.98416501,2026-05-12,592.0,2025-05-13,2026-12-25
+SKYUSDT,sky,False,never reached the threshold (best 30-day median $18.2M),,18202138.499245003,,473.0,2025-09-09,2026-12-25
+SLERFUSDT,slerf,False,never reached the threshold (best 30-day median $21.6M),,21604230.3833,,334.0,2024-11-21,2025-10-20
+SLPUSDT,slp,False,never reached the threshold (best 30-day median $31.6M),,31606300.9081755,,719.0,2023-10-31,2026-12-25
+SLPUSDTSETTLED,,False,"archive stub of a settled contract (empty, or a copy of the base symbol's early history)",,,,,,
+SLXUSDT,slx,False,never reached the threshold (best 30-day median $64.2M),,64214563.30863,,208.0,2026-06-01,2026-12-25
+SMCIUSDT,smci,False,never reached the threshold (best 30-day median $5.7M),,5679471.2357,,187.0,2026-06-22,2026-12-25
+SMHUSDT,smh,False,never reached the threshold (best 30-day median $2.1M),,2062377.5781,,150.0,2026-07-29,2026-12-25
+SMRUSDT,smr,False,never reached the threshold (best 30-day median $0.6M),,633763.47374,,58.0,2026-10-29,2026-12-25
+SNDKUSDC,,False,not USDT-margined,,,,,,
+SNDKUSDT,sndk,False,not a crypto asset: stock,,3803667618.6747,2026-05-28,263.0,2026-04-07,2026-12-25
+SNOWUSDT,snow,False,never reached the threshold (best 30-day median $1.3M),,1315947.8646,,169.0,2026-07-10,2026-12-25
+SNPSUSDT,snps,False,never reached the threshold (best 30-day median $0.9M),,881090.97645,,75.0,2026-10-12,2026-12-25
+SNTUSDT,snt,False,never reached the threshold (best 30-day median $14.3M),,14259955.957445,,194.0,2023-11-02,2024-05-13
+SNXUSDT,snx,True,,,137861595.0079,2022-07-14,2325.0,2020-08-14,2026-12-25
+SNXXUSDT,snxx,False,"not a crypto asset: fund (ETF, plain or leveraged)",,520189474.80550003,2026-08-11,170.0,2026-07-09,2026-12-25
+SOFIUSDT,sofi,False,never reached the threshold (best 30-day median $1.1M),,1102668.9356499999,,158.0,2026-07-21,2026-12-25
+SOLBUSD,,False,not USDT-margined,,,,,,
+SOLUSDC,,False,not USDT-margined,,,,,,
+SOLUSDT,sol,False,already in the main store,,6173670109.964205,2021-03-10,2294.0,2020-09-14,2026-12-25
+SOLVUSDT,solv,False,never reached the threshold (best 30-day median $69.9M),,69893136.16,,708.0,2025-01-17,2026-12-25
+SOMIUSDT,somi,True,,,354088173.95045,2025-09-23,488.0,2025-08-25,2026-12-25
+SONICUSDT,sonic,False,never reached the threshold (best 30-day median $65.6M),,65620769.456965,,717.0,2025-01-08,2026-12-25
+SONYUSDT,sony,False,never reached the threshold (best 30-day median $1.0M),,958732.13015,,187.0,2026-06-22,2026-12-25
+SOONUSDT,soon,False,never reached the threshold (best 30-day median $64.2M),,64180103.227095,,582.0,2025-05-23,2026-12-25
+SOPHUSDT,soph,False,never reached the threshold (best 30-day median $84.6M),,84649832.277234,,577.0,2025-05-28,2026-12-25
+SOXLUSDC,,False,not USDT-margined,,,,,,
+SOXLUSDT,soxl,False,"not a crypto asset: fund (ETF, plain or leveraged)",,5126970617.1761,2026-06-17,225.0,2026-05-15,2026-12-25
+SOXSUSDT,soxs,False,"not a crypto asset: fund (ETF, plain or leveraged)",,1198407432.889,2026-08-17,163.0,2026-07-16,2026-12-25
+SOXXUSDT,soxx,False,never reached the threshold (best 30-day median $6.1M),,6054484.27665,,38.0,2026-11-18,2026-12-25
+SPACEUSDT,space,False,never reached the threshold (best 30-day median $52.1M),,52085715.6978525,,337.0,2026-01-23,2026-12-25
+SPCXUSD1,,False,not USDT-margined,,,,,,
+SPCXUSDC,,False,not USDT-margined,,,,,,
+SPCXUSDT,spcx,False,not a crypto asset: stock,,1180248572.2316499,2026-06-20,219.0,2026-05-21,2026-12-25
+SPELLUSDT,spell,True,,,128974148.71257314,2025-02-03,1572.0,2022-09-06,2026-12-25
+SPKUSDT,spk,True,,,212550986.210045,2025-08-04,557.0,2025-06-17,2026-12-25
+SPORTFUNUSDT,sportfun,False,never reached the threshold (best 30-day median $6.2M),,6231226.63861,,344.0,2026-01-16,2026-12-25
+SPXUSDT,spx,True,,,148101620.68215,2025-01-21,746.0,2024-12-10,2026-12-25
+SPYUSDT,spy,False,"not a crypto asset: fund (ETF, plain or leveraged)",,187321596.9166,2026-11-12,264.0,2026-04-06,2026-12-25
+SQDUSDT,sqd,False,never reached the threshold (best 30-day median $20.4M),,20389773.812945,,563.0,2025-06-11,2026-12-25
+SQQQUSDT,sqqq,False,never reached the threshold (best 30-day median $86.5M),,86526738.43180001,,180.0,2026-06-29,2026-12-25
+SRMUSDT,srm,True,,,287111772.4855,2021-04-30,802.0,2020-09-05,2022-11-15
+SSVUSDT,ssv,False,never reached the threshold (best 30-day median $80.3M),,80326423.54089999,,1401.0,2023-02-24,2026-12-25
+STABLEUSDT,stable,False,never reached the threshold (best 30-day median $42.4M),,42367418.350154504,,415.0,2025-11-06,2026-12-25
+STARUSDT,star,False,never reached the threshold (best 30-day median $5.1M),,5086149.368065,,226.0,2026-05-14,2026-12-25
+STBLUSDT,stbl,True,,,199337949.02798998,2025-10-16,465.0,2025-09-17,2026-12-25
+STEEMUSDT,steem,False,never reached the threshold (best 30-day median $90.1M),,90059801.05035,,1144.0,2023-11-08,2026-12-25
+STGUSDT,stg,True,,,112558093.30835,2022-09-23,1492.0,2022-08-25,2026-09-24
+STMUSDT,stm,False,never reached the threshold (best 30-day median $0.4M),,395261.08455,,61.0,2026-10-26,2026-12-25
+STMXUSDT,stmx,True,,,184479042.279265,2023-08-03,1433.0,2021-03-22,2025-02-21
+STORJUSDT,storj,True,,,292508822.4527,2021-04-07,2171.0,2020-09-16,2026-08-26
+STOUSDT,sto,False,never reached the threshold (best 30-day median $49.5M),,49479514.53269,,623.0,2025-04-12,2026-12-25
+STPTUSDT,stpt,False,never reached the threshold (best 30-day median $12.2M),,12189836.14138,,209.0,2023-10-18,2024-05-13
+STRAXUSDT,strax,False,never reached the threshold (best 30-day median $69.3M),,69283847.9561,,157.0,2023-10-11,2024-03-15
+STRCUSDT,strc,False,never reached the threshold (best 30-day median $8.9M),,8936321.736949999,,177.0,2026-07-02,2026-12-25
+STRKUSDT,strk,True,,,219671163.19217002,2024-03-20,1040.0,2024-02-20,2026-12-25
+STXUSDT,stx,True,,,386944664.44044995,2023-03-22,1404.0,2023-02-21,2026-12-25
+STXXUSDT,stxx,False,never reached the threshold (best 30-day median $7.1M),,7098005.5765,,198.0,2026-06-11,2026-12-25
+SUIUSDC,,False,not USDT-margined,,,,,,
+SUIUSDT,sui,True,,,1301153436.78843,2023-06-01,1333.0,2023-05-03,2026-12-25
+SUNUSDT,sun,True,,,180822245.5063095,2024-09-20,856.0,2024-08-22,2026-12-25
+SUPERUSDT,super,False,never reached the threshold (best 30-day median $57.1M),,57053688.83145,,1126.0,2023-11-26,2026-12-25
+SUSDT,s,True,,,156312326.43835002,2025-03-02,709.0,2025-01-16,2026-12-25
+SUSHIUSDT,sushi,True,,,431196665.6575,2020-10-03,2304.0,2020-09-04,2026-12-25
+SWARMSUSDT,swarms,True,,,259459474.6101,2025-02-05,718.0,2025-01-07,2026-12-25
+SWELLUSDT,swell,False,never reached the threshold (best 30-day median $42.2M),,42202499.910019994,,386.0,2024-11-08,2025-11-28
+SXPUSDT,sxp,True,,,399930909.612755,2020-08-21,1964.0,2020-07-21,2025-12-05
+SXPUSDTSETTLED,,False,"archive stub of a settled contract (empty, or a copy of the base symbol's early history)",,,,,,
+SXTUSDT,sxt,False,never reached the threshold (best 30-day median $44.2M),,44248001.14836,,603.0,2025-05-02,2026-12-25
+SYNUSDT,syn,True,,,130835881.59340501,2026-07-02,862.0,2024-08-16,2026-12-25
+SYRUPUSDT,syrup,True,,,107953430.424235,2025-06-05,598.0,2025-05-07,2026-12-25
+SYSUSDT,sys,False,never reached the threshold (best 30-day median $18.7M),,18714901.39005,,639.0,2024-08-19,2026-05-19
+TACUSDT,tac,False,never reached the threshold (best 30-day median $19.8M),,19829479.004809998,,529.0,2025-07-15,2026-12-25
+TAGUSDT,tag,False,never reached the threshold (best 30-day median $15.5M),,15494559.6417732,,519.0,2025-07-25,2026-12-25
+TAIKOUSDT,taiko,False,never reached the threshold (best 30-day median $4.5M),,4493299.526000001,,563.0,2025-06-11,2026-12-25
+TAKEUSDT,take,False,never reached the threshold (best 30-day median $19.2M),,19191067.692135,,479.0,2025-09-03,2026-12-25
+TANSSIUSDT,tanssi,False,never reached the threshold (best 30-day median $16.3M),,16326966.231575001,,197.0,2025-07-09,2026-01-21
+TAOUSDT,tao,True,,,406688692.16359496,2024-10-03,989.0,2024-04-11,2026-12-25
+TAUSDT,ta,False,never reached the threshold (best 30-day median $74.3M),,74272994.5081,,523.0,2025-07-21,2026-12-25
+TBTUSDT,tbt,False,never reached the threshold (best 30-day median $0.3M),,301559.11445,,152.0,2026-07-27,2026-12-25
+TEAMUSDT,team,False,never reached the threshold (best 30-day median $0.8M),,834784.89775,,115.0,2026-09-02,2026-12-25
+TEMUSDT,tem,False,never reached the threshold (best 30-day median $1.7M),,1691237.151,,120.0,2026-08-28,2026-12-25
+TENCENTUSDT,tencent,False,never reached the threshold (best 30-day median $2.7M),,2696296.6860499997,,157.0,2026-07-22,2026-12-25
+TERUSDT,ter,False,never reached the threshold (best 30-day median $1.5M),,1494026.8391,,177.0,2026-07-02,2026-12-25
+THETAUSDT,theta,True,,,326892200.800255,2021-03-20,2404.0,2020-05-27,2026-12-25
+THEUSDT,the,True,,,149504818.657485,2024-12-26,759.0,2024-11-27,2026-12-25
+TIAUSDC,,False,not USDT-margined,,,,,,
+TIAUSDT,tia,True,,,669336772.4428,2023-11-29,1152.0,2023-10-31,2026-12-25
+TLMBUSD,,False,not USDT-margined,,,,,,
+TLMUSDT,tlm,True,,,290576710.514,2021-08-14,1696.0,2021-07-16,2026-12-25
+TLMUSDTSETTLED,,False,"archive stub of a settled contract (empty, or a copy of the base symbol's early history)",,,,,,
+TMFUSDT,tmf,False,never reached the threshold (best 30-day median $2.0M),,2046395.45645,,152.0,2026-07-27,2026-12-25
+TNSRUSDT,tnsr,True,,,128144653.2129,2024-05-07,992.0,2024-04-08,2026-12-25
+TOKENUSDT,token,False,never reached the threshold (best 30-day median $91.7M),,91749974.99479,,764.0,2023-11-03,2025-12-05
+TOMOUSDT,tomo,True,,,303814810.58985,2023-05-09,1129.0,2020-10-12,2023-11-14
+TONUSDT,ton,True,,,254811528.565185,2024-04-18,845.0,2024-03-01,2026-06-23
+TOSHIUSDT,toshi,False,never reached the threshold (best 30-day median $20.4M),,20363268.692065753,,465.0,2025-09-17,2026-12-25
+TOWNSUSDT,towns,False,never reached the threshold (best 30-day median $52.9M),,52947567.665405,,508.0,2025-08-05,2026-12-25
+TQQQUSDT,tqqq,False,"not a crypto asset: fund (ETF, plain or leveraged)",,215933485.45235002,2026-11-19,180.0,2026-06-29,2026-12-25
+TRADOORUSDT,tradoor,False,never reached the threshold (best 30-day median $56.1M),,56146447.8375,,463.0,2025-09-19,2026-12-25
+TRBUSDT,trb,True,,,710825202.7902501,2022-07-31,2305.0,2020-09-03,2026-12-25
+TREEUSDT,tree,False,never reached the threshold (best 30-day median $96.9M),,96855252.55395001,,515.0,2025-07-29,2026-12-25
+TRIAUSDT,tria,False,never reached the threshold (best 30-day median $28.6M),,28622687.364985,,323.0,2026-02-06,2026-12-25
+TROYUSDT,troy,True,,,161657504.80306602,2024-11-29,166.0,2024-10-31,2025-04-14
+TRUMPUSDC,,False,not USDT-margined,,,,,,
+TRUMPUSDT,trump,True,,,2735596082.47696,2025-02-16,707.0,2025-01-18,2026-12-25
+TRUSTUSDT,trust,False,never reached the threshold (best 30-day median $41.2M),,41182880.8012,,416.0,2025-11-05,2026-12-25
+TRUTHUSDT,truth,False,never reached the threshold (best 30-day median $36.7M),,36661832.7452005,,451.0,2025-10-01,2026-12-25
+TRUUSDT,tru,False,never reached the threshold (best 30-day median $74.3M),,74258241.33177,,1142.0,2023-03-07,2026-04-21
+TRXBUSD,,False,not USDT-margined,,,,,,
+TRXUSDC,,False,not USDT-margined,,,,,,
+TRXUSDT,trx,True,,,915247891.06671,2021-02-13,2537.0,2020-01-15,2026-12-25
+TSLAUSDT,tsla,False,not a crypto asset: stock,,151653378.54295,2026-04-21,332.0,2026-01-28,2026-12-25
+TSLLUSDT,tsll,False,never reached the threshold (best 30-day median $1.9M),,1891890.7386699999,,115.0,2026-09-02,2026-12-25
+TSMCUSDT,tsmc,False,never reached the threshold (best 30-day median $0.0M),,0.0,,9.0,2026-12-17,2026-12-25
+TSMUSDT,tsm,False,never reached the threshold (best 30-day median $38.0M),,37956879.742699996,,264.0,2026-04-06,2026-12-25
+TSTUSDT,tst,True,,,308393626.5324,2025-03-10,685.0,2025-02-09,2026-12-25
+TTWOUSDT,ttwo,False,never reached the threshold (best 30-day median $5.5M),,5486224.90125,,177.0,2026-07-02,2026-12-25
+TURBOUSDT,turbo,True,,,236799718.47765774,2024-06-28,940.0,2024-05-30,2026-12-25
+TURTLEUSDT,turtle,False,never reached the threshold (best 30-day median $36.7M),,36716108.306600004,,430.0,2025-10-22,2026-12-25
+TUSDT,t,False,never reached the threshold (best 30-day median $41.1M),,41112232.735249996,,1424.0,2023-02-01,2026-12-25
+TUTUSDT,tut,True,,,124444047.923455,2026-08-26,646.0,2025-03-20,2026-12-25
+TWSTUSDT,twst,False,never reached the threshold (best 30-day median $0.7M),,689327.1808,,89.0,2026-09-28,2026-12-25
+TWTUSDT,twt,False,never reached the threshold (best 30-day median $33.7M),,33740805.9377,,1149.0,2023-11-03,2026-12-25
+TXNUSDT,txn,False,never reached the threshold (best 30-day median $1.0M),,1046587.6869999999,,177.0,2026-07-02,2026-12-25
+TZAUSDT,tza,False,never reached the threshold (best 30-day median $0.7M),,736692.01405,,163.0,2026-07-16,2026-12-25
+UAIUSDT,uai,False,never reached the threshold (best 30-day median $59.4M),,59416462.34725,,415.0,2025-11-06,2026-12-25
+UBERUSDT,uber,False,never reached the threshold (best 30-day median $1.0M),,1033513.2292,,225.0,2026-05-15,2026-12-25
+UBUSDT,ub,False,never reached the threshold (best 30-day median $97.5M),,97524456.189365,,470.0,2025-09-12,2026-12-25
+UMAUSDT,uma,True,,,148565970.3005,2024-02-02,1326.0,2023-05-10,2026-12-25
+UNFIUSDT,unfi,True,,,252123950.3922,2022-06-18,1350.0,2021-02-19,2024-10-30
+UNHUSDT,unh,False,never reached the threshold (best 30-day median $0.4M),,394797.35435000004,,88.0,2026-09-29,2026-12-25
+UNIBUSD,,False,not USDT-margined,,,,,,
+UNITREEUSDT,unitree,False,never reached the threshold (best 30-day median $48.9M),,48925915.6154,,129.0,2026-08-19,2026-12-25
+UNIUSDC,,False,not USDT-margined,,,,,,
+UNIUSDT,uni,True,,,468257673.56630003,2020-10-17,2290.0,2020-09-18,2026-12-25
+URNMUSDT,urnm,False,never reached the threshold (best 30-day median $0.9M),,871850.9283,,200.0,2026-06-09,2026-12-25
+USARUSDT,usar,False,never reached the threshold (best 30-day median $6.7M),,6658329.9493,,234.0,2026-05-06,2026-12-25
+USDBRLUSDT,usdbrl,False,never reached the threshold (best 30-day median $1.6M),,1631439.671747,,96.0,2026-09-21,2026-12-25
+USDCUSDT,usdc,False,stablecoin or fiat underlying,,16718315.254744,,1385.0,2023-03-12,2026-12-25
+USDEXUSDT,usdex,False,never reached the threshold (best 30-day median $1.1M),,1058686.3839500002,,81.0,2026-10-06,2026-12-25
+USDJPYUSDC,,False,not USDT-margined,,,,,,
+USELESSUSDT,useless,True,,,123646094.00867999,2026-09-21,498.0,2025-08-15,2026-12-25
+USTCUSDT,ustc,True,,,121710793.62882501,2023-12-26,1125.0,2023-11-27,2026-12-25
+USUALUSDT,usual,True,,,425745442.4084,2025-01-16,738.0,2024-12-18,2026-12-25
+USUSDT,us,False,never reached the threshold (best 30-day median $69.3M),,69285680.806811,,379.0,2025-12-12,2026-12-25
+UVXYUSDT,uvxy,False,never reached the threshold (best 30-day median $19.4M),,19368973.06375,,198.0,2026-06-11,2026-12-25
+UXLINKUSDT,uxlink,True,,,488808306.49144995,2024-10-14,377.0,2024-09-15,2025-09-26
+VANAUSDT,vana,True,,,136444613.99839997,2025-01-14,740.0,2024-12-16,2026-12-25
+VANRYUSDT,vanry,False,never reached the threshold (best 30-day median $41.9M),,41906760.39521,,878.0,2024-03-13,2026-08-07
+VELODROMEUSDT,velodrome,False,never reached the threshold (best 30-day median $42.3M),,42263683.224795,,685.0,2024-12-13,2026-10-28
+VELVETUSDT,velvet,True,,,161386481.43862498,2026-06-29,529.0,2025-07-15,2026-12-25
+VETUSDT,vet,True,,,524196289.0160635,2021-03-03,2507.0,2020-02-14,2026-12-25
+VFYUSDT,vfy,False,never reached the threshold (best 30-day median $33.6M),,33567450.56849,,169.0,2025-09-30,2026-03-17
+VICUSDT,vic,False,never reached the threshold (best 30-day median $21.4M),,21437003.50525,,514.0,2025-03-12,2026-08-07
+VIDTUSDT,vidt,False,never reached the threshold (best 30-day median $82.9M),,82855931.29205,,235.0,2024-08-23,2025-04-14
+VINEUSDT,vine,True,,,328676581.08034,2025-02-22,460.0,2025-01-24,2026-04-28
+VIRTUALUSDT,virtual,True,,,370869693.73366,2025-01-08,746.0,2024-12-10,2026-12-25
+VKTXUSDT,vktx,False,never reached the threshold (best 30-day median $1.1M),,1077899.40395,,81.0,2026-10-06,2026-12-25
+VOXELUSDT,voxel,False,never reached the threshold (best 30-day median $69.3M),,69319366.61089,,478.0,2024-08-20,2025-12-10
+VRTUSDT,vrt,False,never reached the threshold (best 30-day median $1.7M),,1661722.35855,,169.0,2026-07-10,2026-12-25
+VSTUSDT,vst,False,never reached the threshold (best 30-day median $0.9M),,900337.6152,,131.0,2026-08-17,2026-12-25
+VTHOUSDT,vtho,False,never reached the threshold (best 30-day median $53.5M),,53540816.636880994,,703.0,2025-01-22,2026-12-25
+VUSDT,v,False,never reached the threshold (best 30-day median $0.6M),,638935.14475,,222.0,2026-05-18,2026-12-25
+VVVUSDT,vvv,True,,,171443217.89727002,2025-02-27,696.0,2025-01-29,2026-12-25
+WALUSDT,wal,False,never reached the threshold (best 30-day median $44.2M),,44164012.1654,,639.0,2025-03-27,2026-12-25
+WAVESBUSD,,False,not USDT-margined,,,,,,
+WAVESUSDT,waves,True,,,738893536.42345,2021-05-08,1400.0,2020-08-12,2024-06-11
+WAXPUSDT,waxp,False,never reached the threshold (best 30-day median $24.2M),,24204311.468945,,1165.0,2023-10-18,2026-12-25
+WCTUSDT,wct,True,,,205748788.5293,2025-05-14,620.0,2025-04-15,2026-12-25
+WDCUSDT,wdc,False,never reached the threshold (best 30-day median $31.5M),,31534599.325999998,,214.0,2026-05-26,2026-12-25
+WENUSDT,wen,False,never reached the threshold (best 30-day median $0.9M),,866944.3618900001,,170.0,2026-07-09,2026-12-25
+WETUSDT,wet,False,never reached the threshold (best 30-day median $30.8M),,30753575.028454997,,381.0,2025-12-10,2026-12-25
+WIFUSDC,,False,not USDT-margined,,,,,,
+WIFUSDT,wif,True,,,1265323013.49573,2024-02-16,1073.0,2024-01-18,2026-12-25
+WLDUSDC,,False,not USDT-margined,,,,,,
+WLDUSDT,wld,True,,,1187291149.9565,2023-08-22,1251.0,2023-07-24,2026-12-25
+WLFIUSDC,,False,not USDT-margined,,,,,,
+WLFIUSDT,wlfi,True,,,955194052.55415,2025-09-21,490.0,2025-08-23,2026-12-25
+WMTUSDT,wmt,False,never reached the threshold (best 30-day median $1.9M),,1879097.4708500002,,222.0,2026-05-18,2026-12-25
+WOOUSDT,woo,False,never reached the threshold (best 30-day median $99.7M),,99708722.76713,,1723.0,2022-04-08,2026-12-25
+WUSDT,w,True,,,291918942.669755,2024-05-02,997.0,2024-04-03,2026-12-25
+XAGUSDC,,False,not USDT-margined,,,,,,
+XAGUSDT,xag,False,not a crypto asset: metal,,1748320067.5322452,2026-02-05,353.0,2026-01-07,2026-12-25
+XAIUSDT,xai,True,,,225284194.5785,2024-02-07,1082.0,2024-01-09,2026-12-25
+XANUSDT,xan,False,never reached the threshold (best 30-day median $49.3M),,49293595.765695,,453.0,2025-09-29,2026-12-25
+XAUTUSDT,xaut,False,never reached the threshold (best 30-day median $46.4M),,46414517.00045,,275.0,2026-03-26,2026-12-25
+XAUUSDC,,False,not USDT-margined,,,,,,
+XAUUSDT,xau,False,not a crypto asset: metal,,2440866339.2194595,2026-02-06,380.0,2025-12-11,2026-12-25
+XBIUSDT,xbi,False,never reached the threshold (best 30-day median $0.6M),,638235.0037,,170.0,2026-07-09,2026-12-25
+XCNUSDT,xcn,False,never reached the threshold (best 30-day median $12.4M),,12381338.120575,,225.0,2025-04-11,2025-11-21
+XEMUSDT,xem,False,never reached the threshold (best 30-day median $72.1M),,72075606.35080001,,1378.0,2021-03-03,2024-12-09
+XIAOMIUSDT,xiaomi,False,never reached the threshold (best 30-day median $0.0M),,0.0,,29.0,2026-11-27,2026-12-25
+XLEUSDT,xle,False,never reached the threshold (best 30-day median $0.7M),,719462.34595,,199.0,2026-06-10,2026-12-25
+XLMUSDT,xlm,True,,,898021458.42552,2020-12-11,2532.0,2020-01-20,2026-12-25
+XMRUSDT,xmr,True,,,154017325.63577998,2021-05-06,2518.0,2020-02-03,2026-12-25
+XNYUSDT,xny,True,,,162229001.6050295,2025-09-11,500.0,2025-08-13,2026-12-25
+XOMUSDT,xom,False,never reached the threshold (best 30-day median $1.7M),,1702902.82715,,89.0,2026-09-28,2026-12-25
+XPDUSDT,xpd,False,never reached the threshold (best 30-day median $14.8M),,14768788.38059,,330.0,2026-01-30,2026-12-25
+XPINUSDT,xpin,False,never reached the threshold (best 30-day median $56.7M),,56714558.2154513,,470.0,2025-09-12,2026-12-25
+XPLUSDT,xpl,True,,,978409120.733,2025-10-03,491.0,2025-08-22,2026-12-25
+XPTUSDT,xpt,False,never reached the threshold (best 30-day median $17.4M),,17428555.399625,,330.0,2026-01-30,2026-12-25
+XRPBUSD,,False,not USDT-margined,,,,,,
+XRPUSDC,,False,not USDT-margined,,,,,,
+XRPUSDT,xrp,False,already in the main store,,5590607473.364295,2020-08-10,2546.0,2020-01-06,2026-12-25
+XTZUSDT,xtz,True,,,549383673.5432501,2020-08-19,2515.0,2020-02-06,2026-12-25
+XVGUSDT,xvg,True,,,134705290.3370943,2024-12-24,1270.0,2023-07-05,2026-12-25
+XVSUSDT,xvs,False,never reached the threshold (best 30-day median $31.0M),,31014679.046,,1353.0,2023-04-13,2026-12-25
+YALAUSDT,yala,False,never reached the threshold (best 30-day median $22.6M),,22574158.46175,,188.0,2025-08-07,2026-02-10
+YBUSDT,yb,False,never reached the threshold (best 30-day median $98.5M),,98532283.2279,,442.0,2025-10-10,2026-12-25
+YFIIUSDT,yfii,False,never reached the threshold (best 30-day median $96.9M),,96855193.48124999,,587.0,2020-09-03,2022-04-12
+YFIUSDT,yfi,True,,,332230449.49665,2020-09-29,2308.0,2020-08-31,2026-12-25
+YGGUSDT,ygg,True,,,188633476.21615,2024-03-29,1239.0,2023-08-05,2026-12-25
+ZAMAUSDT,zama,False,never reached the threshold (best 30-day median $46.1M),,46135635.47807,,351.0,2026-01-09,2026-12-25
+ZBTUSDT,zbt,False,never reached the threshold (best 30-day median $39.1M),,39102256.11445,,435.0,2025-10-17,2026-12-25
+ZCSHUSDT,zcsh,False,never reached the threshold (best 30-day median $1.2M),,1216877.78125,,75.0,2026-10-12,2026-12-25
+ZECUSDC,,False,not USDT-margined,,,,,,
+ZECUSDT,zec,True,,,2752257819.0771646,2021-04-23,2516.0,2020-02-05,2026-12-25
+ZENUSDT,zen,True,,,225550505.28455,2025-01-03,2223.0,2020-11-24,2026-12-25
+ZEREBROUSDT,zerebro,True,,,101347228.41675,2025-01-31,723.0,2025-01-02,2026-12-25
+ZESTUSDT,zest,False,never reached the threshold (best 30-day median $3.7M),,3710916.548615,,205.0,2026-06-04,2026-12-25
+ZETAUSDT,zeta,True,,,113720425.8847,2024-03-02,1058.0,2024-02-02,2026-12-25
+ZHIPUUSDT,zhipu,False,never reached the threshold (best 30-day median $58.9M),,58883550.54825,,162.0,2026-07-17,2026-12-25
+ZHONGJIUSDT,zhongji,False,never reached the threshold (best 30-day median $49.9M),,49904633.671450004,,134.0,2026-08-14,2026-12-25
+ZILUSDT,zil,True,,,1135583831.2573051,2022-04-09,2382.0,2020-06-18,2026-12-25
+ZKCUSDT,zkc,False,never reached the threshold (best 30-day median $63.5M),,63539398.4473,,467.0,2025-09-15,2026-12-25
+ZKJUSDT,zkj,False,never reached the threshold (best 30-day median $29.3M),,29311739.80936,,352.0,2025-05-13,2026-04-29
+ZKPUSDT,zkp,False,never reached the threshold (best 30-day median $50.9M),,50907776.490825,,370.0,2025-12-21,2026-12-25
+ZKUSDT,zk,True,,,148835266.3833,2024-07-16,922.0,2024-06-17,2026-12-25
+ZMUSDT,zm,False,never reached the threshold (best 30-day median $1.1M),,1119257.1350500002,,199.0,2026-06-10,2026-12-25
+ZORAUSDT,zora,True,,,166577923.462065,2025-08-23,519.0,2025-07-25,2026-12-25
+ZRCUSDT,zrc,False,never reached the threshold (best 30-day median $5.9M),,5938353.797095,,177.0,2025-07-29,2026-01-21
+ZROUSDT,zro,True,,,416325692.81645,2024-07-19,919.0,2024-06-20,2026-12-25
+ZRXUSDT,zrx,True,,,202609831.703355,2022-05-10,2376.0,2020-06-24,2026-12-25
+ZSUSDT,zs,False,never reached the threshold (best 30-day median $0.6M),,573712.331,,115.0,2026-09-02,2026-12-25
+哈基米USDT,哈基米,False,never reached the threshold (best 30-day median $5.6M),,5634126.71206,,111.0,2026-09-06,2026-12-25
+币安人生USDT,币安人生,True,,,219068855.145095,2025-11-18,432.0,2025-10-20,2026-12-25
+我踏马来了USDT,我踏马来了,False,never reached the threshold (best 30-day median $58.3M),,58272528.164803505,,339.0,2026-01-21,2026-12-25
+牛来USDT,牛来,True,,,118984588.404525,2026-09-28,118.0,2026-08-30,2026-12-25
+龙虾USDT,龙虾,True,,,171537813.45120752,2026-09-23,290.0,2026-03-11,2026-12-25

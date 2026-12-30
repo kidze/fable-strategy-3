@@ -1,0 +1,325 @@
+{
+ "final|all": {
+  "scale": 0.967,
+  "cagr": 0.366,
+  "mdd": -0.234,
+  "calmar": 1.562,
+  "sharpe": 1.378,
+  "by_year": {
+   "2020": 0.456,
+   "2021": 0.975,
+   "2022": -0.151,
+   "2023": 0.516,
+   "2024": 0.367,
+   "2025": 0.01
+  },
+  "turnover_yr": 33.3,
+  "cost_yr": 0.03,
+  "fund_yr": 0.0533,
+  "worst_short_coin_day": 0.0,
+  "worst_long_coin_day": -0.0521,
+  "largest_target": 0.29,
+  "median_coins_held": 16
+ },
+ "final|majors": {
+  "scale": 0.967,
+  "cagr": 0.509,
+  "mdd": -0.245,
+  "calmar": 2.079,
+  "sharpe": 1.7,
+  "by_year": {
+   "2020": 0.438,
+   "2021": 1.372,
+   "2022": -0.132,
+   "2023": 0.63,
+   "2024": 0.615,
+   "2025": 0.107
+  },
+  "turnover_yr": 40.4,
+  "cost_yr": 0.0285,
+  "fund_yr": 0.0551,
+  "worst_short_coin_day": 0.0,
+  "worst_long_coin_day": -0.0534,
+  "largest_target": 0.29,
+  "median_coins_held": 3
+ },
+ "final|outside9": {
+  "scale": 0.967,
+  "cagr": 0.177,
+  "mdd": -0.309,
+  "calmar": 0.572,
+  "sharpe": 0.798,
+  "by_year": {
+   "2020": 0.043,
+   "2021": 0.644,
+   "2022": -0.189,
+   "2023": 0.474,
+   "2024": 0.303,
+   "2025": -0.121
+  },
+  "turnover_yr": 29.7,
+  "cost_yr": 0.0456,
+  "fund_yr": 0.0361,
+  "worst_short_coin_day": 0.0,
+  "worst_long_coin_day": -0.0467,
+  "largest_target": 0.097,
+  "median_coins_held": 13
+ },
+ "alt1|all": {
+  "scale": 0.809,
+  "cagr": 0.221,
+  "mdd": -0.214,
+  "calmar": 1.033,
+  "sharpe": 0.885,
+  "by_year": {
+   "2020": 0.059,
+   "2021": 0.509,
+   "2022": 0.185,
+   "2023": 0.174,
+   "2024": 0.187,
+   "2025": 0.077
+  },
+  "turnover_yr": 30.8,
+  "cost_yr": 0.0327,
+  "fund_yr": 0.0379,
+  "worst_short_coin_day": -0.0431,
+  "worst_long_coin_day": -0.0228,
+  "largest_target": 0.081,
+  "median_coins_held": 48
+ },
+ "alt1|majors": {
+  "scale": 0.809,
+  "cagr": 0.199,
+  "mdd": -0.3,
+  "calmar": 0.663,
+  "sharpe": 0.853,
+  "by_year": {
+   "2020": 0.108,
+   "2021": 0.832,
+   "2022": 0.181,
+   "2023": -0.081,
+   "2024": 0.274,
+   "2025": -0.078
+  },
+  "turnover_yr": 23.9,
+  "cost_yr": 0.0169,
+  "fund_yr": 0.0383,
+  "worst_short_coin_day": -0.0839,
+  "worst_long_coin_day": -0.0542,
+  "largest_target": 0.081,
+  "median_coins_held": 7
+ },
+ "alt1|outside9": {
+  "scale": 0.809,
+  "cagr": 0.161,
+  "mdd": -0.228,
+  "calmar": 0.707,
+  "sharpe": 0.699,
+  "by_year": {
+   "2020": -0.038,
+   "2021": 0.346,
+   "2022": 0.181,
+   "2023": 0.191,
+   "2024": 0.109,
+   "2025": 0.081
+  },
+  "turnover_yr": 29.5,
+  "cost_yr": 0.0331,
+  "fund_yr": 0.0331,
+  "worst_short_coin_day": -0.0431,
+  "worst_long_coin_day": -0.0308,
+  "largest_target": 0.081,
+  "median_coins_held": 40
+ },
+ "alt2|all": {
+  "scale": 1.372,
+  "cagr": 0.174,
+  "mdd": -0.238,
+  "calmar": 0.73,
+  "sharpe": 0.898,
+  "by_year": {
+   "2020": 0.222,
+   "2021": 0.532,
+   "2022": -0.118,
+   "2023": 0.381,
+   "2024": 0.093,
+   "2025": -0.074
+  },
+  "turnover_yr": 4.6,
+  "cost_yr": 0.0076,
+  "fund_yr": 0.0351,
+  "worst_short_coin_day": 0.0,
+  "worst_long_coin_day": -0.0267,
+  "largest_target": 0.137,
+  "median_coins_held": 6
+ },
+ "alt2|majors": {
+  "scale": 1.372,
+  "cagr": 0.408,
+  "mdd": -0.286,
+  "calmar": 1.428,
+  "sharpe": 1.364,
+  "by_year": {
+   "2020": 0.243,
+   "2021": 1.099,
+   "2022": -0.128,
+   "2023": 0.489,
+   "2024": 0.817,
+   "2025": -0.025
+  },
+  "turnover_yr": 10.8,
+  "cost_yr": 0.0104,
+  "fund_yr": 0.0555,
+  "worst_short_coin_day": 0.0,
+  "worst_long_coin_day": -0.0792,
+  "largest_target": 0.137,
+  "median_coins_held": 1
+ },
+ "alt2|outside9": {
+  "scale": 1.372,
+  "cagr": 0.083,
+  "mdd": -0.214,
+  "calmar": 0.386,
+  "sharpe": 0.518,
+  "by_year": {
+   "2020": 0.053,
+   "2021": 0.325,
+   "2022": -0.12,
+   "2023": 0.353,
+   "2024": 0.004,
+   "2025": -0.092
+  },
+  "turnover_yr": 4.5,
+  "cost_yr": 0.0087,
+  "fund_yr": 0.0281,
+  "worst_short_coin_day": 0.0,
+  "worst_long_coin_day": -0.0327,
+  "largest_target": 0.129,
+  "median_coins_held": 5
+ },
+ "tradable_coins_by_year": {
+  "2020": {
+   "min": 5,
+   "median": 7,
+   "max": 10
+  },
+  "2021": {
+   "min": 10,
+   "median": 46,
+   "max": 69
+  },
+  "2022": {
+   "min": 33,
+   "median": 49,
+   "max": 61
+  },
+  "2023": {
+   "min": 32,
+   "median": 42,
+   "max": 57
+  },
+  "2024": {
+   "min": 49,
+   "median": 61,
+   "max": 100
+  },
+  "2025": {
+   "min": 43,
+   "median": 57,
+   "max": 98
+  }
+ },
+ "bar|trend_slow": {
+  "official_scale": 1.04,
+  "cagr": 0.412,
+  "sharpe": 1.72,
+  "since_2022": 0.192,
+  "calmar_size1": 1.66
+ },
+ "bar|found_trend": {
+  "official_scale": 1.54,
+  "cagr": 0.554,
+  "sharpe": 1.83,
+  "since_2022": 0.419,
+  "calmar_size1": 2.54
+ },
+ "bar|macro_fed": {
+  "official_scale": 1.38,
+  "cagr": 0.475,
+  "sharpe": 1.85,
+  "since_2022": 0.303,
+  "calmar_size1": 2.05
+ },
+ "bar|wide_baseline": {
+  "official_scale": 0.97,
+  "cagr": 0.186,
+  "sharpe": 0.87,
+  "since_2022": 0.12,
+  "calmar_size1": 0.74
+ },
+ "daily_correlation": {
+  "final|all": {
+   "final|all": 1.0,
+   "alt1|all": 0.34,
+   "alt2|all": 0.82,
+   "trend_slow": 0.74,
+   "found_trend": 0.72,
+   "macro_fed": 0.74,
+   "wide_baseline": 0.47
+  },
+  "alt1|all": {
+   "final|all": 0.34,
+   "alt1|all": 1.0,
+   "alt2|all": 0.52,
+   "trend_slow": 0.43,
+   "found_trend": 0.49,
+   "macro_fed": 0.47,
+   "wide_baseline": 0.8
+  },
+  "alt2|all": {
+   "final|all": 0.82,
+   "alt1|all": 0.52,
+   "alt2|all": 1.0,
+   "trend_slow": 0.78,
+   "found_trend": 0.64,
+   "macro_fed": 0.74,
+   "wide_baseline": 0.52
+  },
+  "trend_slow": {
+   "final|all": 0.74,
+   "alt1|all": 0.43,
+   "alt2|all": 0.78,
+   "trend_slow": 1.0,
+   "found_trend": 0.78,
+   "macro_fed": 0.92,
+   "wide_baseline": 0.4
+  },
+  "found_trend": {
+   "final|all": 0.72,
+   "alt1|all": 0.49,
+   "alt2|all": 0.64,
+   "trend_slow": 0.78,
+   "found_trend": 1.0,
+   "macro_fed": 0.84,
+   "wide_baseline": 0.62
+  },
+  "macro_fed": {
+   "final|all": 0.74,
+   "alt1|all": 0.47,
+   "alt2|all": 0.74,
+   "trend_slow": 0.92,
+   "found_trend": 0.84,
+   "macro_fed": 1.0,
+   "wide_baseline": 0.46
+  },
+  "wide_baseline": {
+   "final|all": 0.47,
+   "alt1|all": 0.8,
+   "alt2|all": 0.52,
+   "trend_slow": 0.4,
+   "found_trend": 0.62,
+   "macro_fed": 0.46,
+   "wide_baseline": 1.0
+  }
+ }
+}

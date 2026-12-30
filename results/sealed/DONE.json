@@ -1,0 +1,31 @@
+{
+ "opened": "2026-12-26T13:10:05+00:00",
+ "freeze_commit": "de7b972b19ce598a18a4eb0ae5c256e6788f4332",
+ "lab_sha": "ae53e752c3d88e411115157dd1cd157c4c5dc895eae846f9cf2589d0dd116b74",
+ "books": {
+  "base_btc_200d.json": "24485031e3da801e3426889a7bb23d2c62af79d3cb889ecc51fe03db8380caee",
+  "base_btc_hold.json": "78d2462e2049d6966f69bb1a740e4dc3a375c4cf18def05ac50062693da0dc5f",
+  "base_trend.json": "1d800a50aa2fe3bf0a6d5c13cfbdf992c820c4b6623fdb61838e8fc4b358d779",
+  "base_wide_trend.json": "4216341cb971a384dae23653f72687bb752867b38f60f222e84d4326e4807663",
+  "carry_funding.json": "fee787cf72389d94e3c002e48fbe4aaf5dc2246db6c519ed0d441bdad8b1e272",
+  "cycle_clock.json": "9c027a32c0d844180038484e710ddb3060c683b46de0a1e470e0a7ca0e9b6a4c",
+  "cycle_value.json": "ea82b49d59e5414acbd9d705e8c1b7cc5cfb651de8e691d390950b5187e46118",
+  "events.json": "db39ed8a701597199dc4ab3ebce6ea096a5efcae8299a5ae59d5d5e3b23a05ba",
+  "intraday_clock.json": "7301c336d0f3528b546cc13b06b3cc174fb5ca394142861b39cce3f5e9bfe4df",
+  "intraday_momo.json": "7d5772d88740b00820ab116ae57e5fe43683df87b2ba431c3a7e2929ce68fbf3",
+  "macro_fed.json": "e3d9adfe6d00e4802d3e1f94a5ff238c95ecf1cbc3695681ac04ba5d18b9461f",
+  "mix.json": "aff17cd012e3f11658546cf7575ad33d38cc28cb247494079f28d15cef1a9a0e",
+  "mix_blind.json": "be6331cf236bded3944b3c6134c576b52103991340b0d1259b7e28f4bbfffed0",
+  "mix_majors.json": "2153136084df42676358e9a3c915a852a5a84d98bc759ce4b4d38ba2813fd1a6",
+  "mix_plan.json": "b7f6f9641d1807b8e0f49493f27f27c0fa232ae88b9b8ce740ddb7c226fd1beb",
+  "mix_plan_blind.json": "131a8e5b4bde0702f236c3e13bdaa6c5644b47ea68d9f49a1271979f5f76ba19",
+  "mix_plan_majors.json": "7020af4b0c39a803e2d1847f00935816dcdd76c014842b56a25a3c828370e259",
+  "positioning.json": "795ff2094ac29ea550bc5b86ee85f0fadb9a217960f93f0b0ab8b737e21e1800",
+  "trend_slow.json": "09910487d97919c49de1f6c2332d5de45d16c2daa1e5c3af4b4be5f76fc49b43",
+  "found_trend.json": "2fb419f4fab5b8f491911c6cbcd45fe085684d611b8896b00fcad1f97b1c5544",
+  "volatility.json": "a2afcdd38192575527ff2d18b0d6b55592716866eafac67845d15478f893ee2d",
+  "wide_trend.json": "055703bd7b111ebf39c6735e3a1aba8d8527c49447fa58d48248861786a6db25",
+  "wide_xsection.json": "751b8417bd2b339b42ea210e7fa11706feb716165e277af4e8ae888df254c73c",
+  "xsection.json": "3a04fc61e17d6ddafe62c9b7ace9ce922cbfbff7bebb224c56ae88d0c92927d7"
+ }
+}

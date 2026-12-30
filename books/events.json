@@ -1,0 +1,25 @@
+{
+ "name": "events",
+ "scale": 1.3715377160319688,
+ "parts": [
+  {
+   "file": "strategies/events/final.py",
+   "alloc": 1.0,
+   "kwargs": null,
+   "sha256": "099ad6ee9b924b4c5365e5905a28b1c1cc18231fc6b8bae56fb98bb30fae7c99"
+  }
+ ],
+ "kind": "finalist",
+ "haircut": 0.25,
+ "wf_sharpe": -0.1,
+ "plan_growth": -0.033495309190262335,
+ "seen": null,
+ "other_scales": {
+  "20%": 1.0777722878248575,
+  "35%": 1.9201528024447563
+ },
+ "past_growth": 0.254737500042743,
+ "past_drop_inbar": -0.24936221919245782,
+ "weights_sha": "2561e140913f9e7c8fcf6ee26882796064b81268a7ec6aa04711dd681afc367c",
+ "lab_sha": "ae53e752c3d88e411115157dd1cd157c4c5dc895eae846f9cf2589d0dd116b74"
+}

@@ -1,0 +1,21 @@
+{
+ "name": "base_trend",
+ "scale": 0.398677773802202,
+ "parts": [
+  {
+   "file": "strategies/_baselines/trend_plain.py",
+   "alloc": 1.0,
+   "kwargs": null,
+   "sha256": "4f9097b036f685b1125a91e98387fbde31d69f107f9bff0a8da6c94aa9c20dbf"
+  }
+ ],
+ "kind": "baseline",
+ "other_scales": {
+  "20%": 0.3138460703482071,
+  "35%": 0.5581488833230828
+ },
+ "past_growth": 0.12272717833301505,
+ "past_drop_inbar": -0.2478909146913092,
+ "weights_sha": "8b809745c0c40b50d8b385124a958456c1942714fc38d6c982d77df479a01628",
+ "lab_sha": "ae53e752c3d88e411115157dd1cd157c4c5dc895eae846f9cf2589d0dd116b74"
+}

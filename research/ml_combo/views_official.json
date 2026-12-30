@@ -1,0 +1,164 @@
+{
+ "final|all": {
+  "cagr": 0.098,
+  "mdd_inbar": -0.248,
+  "sharpe": 0.68,
+  "calmar": 0.4,
+  "by_year": {
+   "2021": 0.0,
+   "2022": 0.203,
+   "2023": -0.145,
+   "2024": 0.08,
+   "2025": 0.306
+  },
+  "worst_single_coin_day": -0.034,
+  "worst_coin": "myx 2025-09-08",
+  "largest_position": 0.032,
+  "largest_short": 0.032,
+  "avg_gross": 0.61,
+  "funding_x": -0.136,
+  "cost_x": -0.053
+ },
+ "final|majors": {
+  "cagr": -0.092,
+  "mdd_inbar": -0.445,
+  "sharpe": -0.55,
+  "calmar": -0.21,
+  "by_year": {
+   "2021": 0.0,
+   "2022": -0.059,
+   "2023": -0.164,
+   "2024": -0.201,
+   "2025": 0.085
+  },
+  "worst_single_coin_day": -0.088,
+  "worst_coin": "ada 2025-03-02",
+  "largest_position": 0.16,
+  "largest_short": 0.16,
+  "avg_gross": 0.6,
+  "funding_x": -0.029,
+  "cost_x": -0.06
+ },
+ "final|outside": {
+  "cagr": 0.043,
+  "mdd_inbar": -0.332,
+  "sharpe": 0.36,
+  "calmar": 0.13,
+  "by_year": {
+   "2021": 0.0,
+   "2022": 0.192,
+   "2023": -0.183,
+   "2024": -0.001,
+   "2025": 0.218
+  },
+  "worst_single_coin_day": -0.042,
+  "worst_coin": "myx 2025-09-08",
+  "largest_position": 0.032,
+  "largest_short": 0.032,
+  "avg_gross": 0.6,
+  "funding_x": -0.141,
+  "cost_x": -0.062
+ },
+ "alt1|all": {
+  "cagr": 0.201,
+  "mdd_inbar": -0.25,
+  "sharpe": 0.91,
+  "calmar": 0.82,
+  "by_year": {
+   "2021": 0.0,
+   "2022": 0.097,
+   "2023": 0.0,
+   "2024": 0.215,
+   "2025": 0.558
+  },
+  "worst_single_coin_day": -0.022,
+  "worst_coin": "gmt 2023-01-14",
+  "largest_position": 0.059,
+  "largest_short": 0.059,
+  "avg_gross": 1.08,
+  "funding_x": 0.243,
+  "cost_x": -0.196
+ },
+ "alt1|majors": {
+  "cagr": 0.142,
+  "mdd_inbar": -0.239,
+  "sharpe": 0.69,
+  "calmar": 0.6,
+  "by_year": {
+   "2021": 0.0,
+   "2022": 0.11,
+   "2023": 0.049,
+   "2024": 0.225,
+   "2025": 0.191
+  },
+  "worst_single_coin_day": -0.064,
+  "worst_coin": "ada 2023-07-13",
+  "largest_position": 0.295,
+  "largest_short": 0.295,
+  "avg_gross": 1.09,
+  "funding_x": 0.078,
+  "cost_x": -0.161
+ },
+ "alt1|outside": {
+  "cagr": 0.113,
+  "mdd_inbar": -0.281,
+  "sharpe": 0.59,
+  "calmar": 0.41,
+  "by_year": {
+   "2021": 0.0,
+   "2022": 0.011,
+   "2023": -0.042,
+   "2024": 0.077,
+   "2025": 0.469
+  },
+  "worst_single_coin_day": -0.026,
+  "worst_coin": "luna 2022-05-11",
+  "largest_position": 0.059,
+  "largest_short": 0.059,
+  "avg_gross": 1.06,
+  "funding_x": 0.263,
+  "cost_x": -0.187
+ },
+ "alt2|majors": {
+  "cagr": 0.206,
+  "mdd_inbar": -0.249,
+  "sharpe": 0.87,
+  "calmar": 0.84,
+  "by_year": {
+   "2021": 0.0,
+   "2022": 0.039,
+   "2023": 0.031,
+   "2024": 0.731,
+   "2025": 0.139
+  },
+  "worst_single_coin_day": -0.02,
+  "worst_coin": "sol 2022-05-11",
+  "largest_position": 0.135,
+  "largest_short": 0.135,
+  "avg_gross": 0.38,
+  "funding_x": -0.081,
+  "cost_x": -0.07
+ },
+ "grid|majors": {
+  "median_sharpe": -0.4,
+  "median_calmar": -0.19,
+  "share_positive": 0.27,
+  "wf": {
+   "cagr": 0.09156871719124404,
+   "mdd": -0.32092804396353825,
+   "calmar": 0.2853247602183606,
+   "sharpe": 0.49565975515416544
+  }
+ },
+ "grid|outside": {
+  "median_sharpe": 0.2,
+  "median_calmar": 0.05,
+  "share_positive": 0.64,
+  "wf": {
+   "cagr": -0.056425823698855404,
+   "mdd": -0.25763042109677714,
+   "calmar": -0.21901848181841624,
+   "sharpe": -0.344047100057483
+  }
+ }
+}

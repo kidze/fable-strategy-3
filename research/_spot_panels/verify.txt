@@ -1,0 +1,129 @@
+GAP |spot close / perp close - 1| in bps, bars where both are valid; corr of 5-minute returns spot[t] vs perp[t+lag]
+coin          both   median      p99    p99.9       max    lag-1     lag0    lag+1
+btc         767140     4.56    16.88    30.41     419.6   -0.029    0.995   -0.032
+eth         744274     4.67    21.61    41.75    1975.1   -0.018    0.981   -0.031
+sol         670170     0.00     7.40     9.57      88.9   -0.020    1.000   -0.020
+xrp         732747     5.57    29.18    61.21    1369.9   -0.023    0.989   -0.033
+ada         725551     6.08    28.40    52.15    3004.7   -0.026    0.987   -0.033
+doge        679350     5.30    34.36    70.06     907.3   -0.029    0.988   -0.033
+bnb         722683     5.53    31.70    63.95    1236.9   -0.029    0.982   -0.037
+hype         26713     4.87    11.05    13.98      23.7   -0.021    0.997   -0.023
+fartcoin   no spot market: all NaN, valid 0
+
+STRUCTURE
+btc       holes follow the convention: True   bars with high/low inconsistent: 0
+btc       perp bar without spot bar:     514   spot bar without perp bar:       0
+eth       holes follow the convention: True   bars with high/low inconsistent: 0
+eth       perp bar without spot bar:     462   spot bar without perp bar:   22866
+sol       holes follow the convention: True   bars with high/low inconsistent: 0
+sol       perp bar without spot bar:     283   spot bar without perp bar:       0
+xrp       holes follow the convention: True   bars with high/low inconsistent: 0
+xrp       perp bar without spot bar:     462   spot bar without perp bar:   34393
+ada       holes follow the convention: True   bars with high/low inconsistent: 0
+ada       perp bar without spot bar:     462   spot bar without perp bar:   41589
+doge      holes follow the convention: True   bars with high/low inconsistent: 0
+doge      perp bar without spot bar:     283   spot bar without perp bar:   87790
+bnb       holes follow the convention: True   bars with high/low inconsistent: 0
+bnb       perp bar without spot bar:     450   spot bar without perp bar:   44457
+hype      holes follow the convention: True   bars with high/low inconsistent: 0
+hype      perp bar without spot bar:  138822   spot bar without perp bar:       0
+
+BY YEAR: gap bps (abs median, abs p99), then perp/spot - 1 bps (median, min, max)
+coin       year     bars   median      p99  med basis       min       max
+btc        2019    32853     3.59    16.29      -2.34    -364.3     107.4
+btc        2020   105159     4.94    19.70       0.58    -333.4     121.1
+btc        2021   104923     5.93    23.54       4.69    -402.7     286.6
+btc        2022   105120     4.45     8.40      -4.44     -65.1      57.0
+btc        2023   105104     4.26     9.62      -3.85    -208.5     103.1
+btc        2024   105408     4.50    12.48      -2.81    -110.3      47.6
+btc        2025   105120     4.44     6.53      -4.44     -51.4      69.3
+btc        2026   103453     4.67     6.97      -4.67     -13.7       6.0
+eth        2019     9987     4.15    21.60      -4.09   -1459.1     164.6
+eth        2020   105159     5.55    25.33       4.10    -261.1     106.8
+eth        2021   104923     5.95    33.46       4.89   -1649.3     235.3
+eth        2022   105120     4.77    11.17      -4.77     -85.9     161.7
+eth        2023   105104     4.30     9.88      -3.80    -384.0     110.5
+eth        2024   105408     4.53    12.19      -2.94    -231.0      44.1
+eth        2025   105120     4.44     6.80      -4.44     -70.3      77.7
+eth        2026   103453     4.74     7.52      -4.74     -33.7      11.4
+sol        2020    41042     0.00     0.00       0.00       0.0      50.7
+sol        2021   104923     0.00     0.00       0.00     -88.1      85.3
+sol        2022   105120     0.00     0.00       0.00      -1.0       0.0
+sol        2023   105104     0.00     0.00       0.00       0.0       0.0
+sol        2024   105408     0.00     0.00       0.00       0.0       0.0
+sol        2025   105120     0.00     0.00       0.00       0.0       0.0
+sol        2026   103453     4.09     9.28      -4.08     -26.9       8.0
+xrp        2020   103619     7.68    42.49       4.16    -668.9     470.9
+xrp        2021   104923     8.26    42.97       7.46   -1083.9     366.0
+xrp        2022   105120     5.97    14.70      -5.96    -104.0      29.9
+xrp        2023   105104     5.50    13.35      -4.21    -207.4      83.5
+xrp        2024   105408     5.36    15.53      -1.97    -473.0      37.4
+xrp        2025   105120     4.72     9.01      -4.68   -1204.9      95.8
+xrp        2026   103453     5.24     8.75      -5.24     -20.2       7.2
+ada        2020    96423     7.90    42.26       5.22    -656.0     355.8
+ada        2021   104923     7.66    39.95       5.50   -2310.5     343.1
+ada        2022   105120     6.30    17.18      -6.22     -69.4      30.3
+ada        2023   105104     5.26    15.10      -3.44    -262.7      22.3
+ada        2024   105408     5.66    15.51      -2.34    -234.2      25.8
+ada        2025   105120     5.21    11.09      -5.20    -126.4     171.9
+ada        2026   103453     6.97    18.28      -6.92     -26.0      18.0
+doge       2020    50222    10.42    46.19       3.73    -225.8     103.9
+doge       2021   104923     8.24    57.40       5.90    -831.9     356.8
+doge       2022   105120     5.07    16.07      -4.99    -114.0      42.6
+doge       2023   105104     5.00    12.68      -3.66    -190.2      32.2
+doge       2024   105408     4.99    15.68      -2.59    -259.4     102.0
+doge       2025   105120     4.71     8.13      -4.70    -106.3     340.4
+doge       2026   103453     5.28     8.88      -5.27     -68.9      17.0
+bnb        2020    93555     9.04    46.99       5.11    -277.3     198.3
+bnb        2021   104923     7.44    48.99       3.03   -1100.7     624.1
+bnb        2022   105120     5.58    20.62      -5.46    -172.7      52.3
+bnb        2023   105104     5.53    24.73      -0.41    -339.3      82.0
+bnb        2024   105408     5.27    18.67       0.17    -296.7      24.9
+bnb        2025   105120     4.47    12.53       0.60     -50.5     197.4
+bnb        2026   103453     5.00     8.57       4.92     -16.0      25.4
+hype       2026    26713     4.87    11.05      -4.83     -23.6       9.1
+
+MONTHS where lag 0 is not clearly the best (or below 0.5):
+eth 2019-11: lag-1 0.029 lag0 0.230 lag+1 -0.044
+
+FIVE WIDEST DAYS per coin (widest bar of the day)
+btc       2021-05-19 13:40:00  gap    419.6 bps   spot close 37406.5  perp close 35900
+btc       2019-09-08 18:25:00  gap    378.0 bps   spot close 10378  perp close 10000
+btc       2020-03-13 02:15:00  gap    344.9 bps   spot close 4055.19  perp close 3920
+btc       2021-01-11 08:05:00  gap    278.6 bps   spot close 34350.4  perp close 35334.8
+btc       2023-03-24 11:45:00  gap    213.0 bps   spot close 28080  perp close 27494.5
+eth       2021-05-19 13:05:00  gap   1975.1 bps   spot close 1925.16  perp close 1607.64
+eth       2019-11-27 08:20:00  gap   1708.4 bps   spot close 146.39  perp close 125.03
+eth       2019-11-28 01:40:00  gap    443.5 bps   spot close 153.29  perp close 146.78
+eth       2023-08-17 21:40:00  gap    399.3 bps   spot close 1558.49  perp close 1498.65
+eth       2023-03-24 11:45:00  gap    272.3 bps   spot close 1789.52  perp close 1742.09
+sol       2021-04-22 02:15:00  gap     88.9 bps   spot close 34.3076  perp close 34.0054
+sol       2021-04-23 01:50:00  gap     84.6 bps   spot close 36.783  perp close 37.0968
+sol       2020-12-21 13:55:00  gap     50.4 bps   spot close 1.5186  perp close 1.5263
+sol       2026-06-04 02:00:00  gap     27.0 bps   spot close 66.97  perp close 66.79
+sol       2021-12-06 03:15:00  gap     18.8 bps   spot close 191.26  perp close 191.62
+xrp       2025-10-10 21:15:00  gap   1369.9 bps   spot close 1.7952  perp close 1.5789
+xrp       2021-05-19 13:40:00  gap   1215.6 bps   spot close 1.2271  perp close 1.0941
+xrp       2020-12-11 23:55:00  gap    716.8 bps   spot close 0.54945  perp close 0.5127
+xrp       2024-01-03 12:05:00  gap    496.5 bps   spot close 0.537  perp close 0.5116
+xrp       2020-01-06 10:10:00  gap    449.7 bps   spot close 0.2081  perp close 0.2179
+ada       2021-05-19 13:35:00  gap   3004.7 bps   spot close 1.5949  perp close 1.2264
+ada       2020-02-28 17:20:00  gap    702.1 bps   spot close 0.04817  perp close 0.04501
+ada       2021-09-07 15:10:00  gap    441.6 bps   spot close 2.291  perp close 2.1941
+ada       2020-02-02 02:55:00  gap    343.6 bps   spot close 0.05593  perp close 0.05792
+ada       2021-02-11 03:40:00  gap    331.8 bps   spot close 0.88301  perp close 0.91331
+doge      2021-05-19 13:35:00  gap    907.3 bps   spot close 0.37098  perp close 0.34012
+doge      2021-01-29 04:35:00  gap    849.2 bps   spot close 0.0759164  perp close 0.069974
+doge      2021-01-31 18:50:00  gap    766.3 bps   spot close 0.0469495  perp close 0.043608
+doge      2021-09-07 15:05:00  gap    563.2 bps   spot close 0.2155  perp close 0.20401
+doge      2021-04-23 02:15:00  gap    371.9 bps   spot close 0.202939  perp close 0.195662
+bnb       2021-05-19 13:05:00  gap   1236.9 bps   spot close 282.09  perp close 251.04
+bnb       2021-09-07 15:05:00  gap    483.8 bps   spot close 372.7  perp close 355.5
+bnb       2023-08-17 21:40:00  gap    351.2 bps   spot close 217.8  perp close 210.41
+bnb       2021-04-18 03:30:00  gap    308.1 bps   spot close 445.049  perp close 431.747
+bnb       2024-04-13 20:05:00  gap    305.8 bps   spot close 512  perp close 496.81
+hype      2026-10-01 14:45:00  gap     23.7 bps   spot close 88.81  perp close 88.6
+hype      2026-09-30 11:15:00  gap     17.2 bps   spot close 86.79  perp close 86.641
+hype      2026-09-25 00:30:00  gap     16.9 bps   spot close 91.71  perp close 91.555
+hype      2026-09-24 22:05:00  gap     15.7 bps   spot close 92.47  perp close 92.325
+hype      2026-09-29 07:35:00  gap     15.5 bps   spot close 88.42  perp close 88.283

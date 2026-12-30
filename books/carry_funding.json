@@ -1,0 +1,25 @@
+{
+ "name": "carry_funding",
+ "scale": 1.4625900661454085,
+ "parts": [
+  {
+   "file": "strategies/carry_funding/final.py",
+   "alloc": 1.0,
+   "kwargs": null,
+   "sha256": "a509247c5e84b28a4d9709467faad7d0e86e46988f223bbaeb227db109494d85"
+  }
+ ],
+ "kind": "finalist",
+ "haircut": 0.45,
+ "wf_sharpe": 0.22,
+ "plan_growth": 0.024450746501324172,
+ "seen": null,
+ "other_scales": {
+  "20%": 1.1513763117825593,
+  "35%": 2.0476260926035716
+ },
+ "past_growth": 0.4084940273351465,
+ "past_drop_inbar": -0.24953234691502502,
+ "weights_sha": "1fc5767c77387f6b55021621012d076d7929f4d229d9eeccf2b31088b594553b",
+ "lab_sha": "ae53e752c3d88e411115157dd1cd157c4c5dc895eae846f9cf2589d0dd116b74"
+}

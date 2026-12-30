@@ -1,0 +1,21 @@
+{
+ "name": "base_btc_hold",
+ "scale": 0.06929746975217023,
+ "parts": [
+  {
+   "file": "strategies/_baselines/btc_hold.py",
+   "alloc": 1.0,
+   "kwargs": null,
+   "sha256": "536edffa186db320f294028b3df251df89e92477c66bae33cfc9395ce3fb7659"
+  }
+ ],
+ "kind": "baseline",
+ "other_scales": {
+  "20%": 0.05152272628762389,
+  "35%": 0.09701645765303832
+ },
+ "past_growth": 0.08091897495051659,
+ "past_drop_inbar": -0.24996291091303213,
+ "weights_sha": "a26b139b4a99509364604f969a5716ff0f0522bd805b108054e192e834db50f1",
+ "lab_sha": "ae53e752c3d88e411115157dd1cd157c4c5dc895eae846f9cf2589d0dd116b74"
+}

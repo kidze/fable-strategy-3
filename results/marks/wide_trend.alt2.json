@@ -1,0 +1,2187 @@
+{
+ "family": "wide_trend",
+ "name": "alt2",
+ "file": "strategies/wide_trend/alt2.py",
+ "desc": "wide universe, long/flat ensemble of 9 Donchian breakouts with trailing mid stop, inverse vol, daily",
+ "params": {
+  "speed_mult": 1.0,
+  "vol_days": 90,
+  "cap": 0.1,
+  "band": 0.2
+ },
+ "scope": "dev",
+ "scale": 1.0,
+ "costs": "v2",
+ "grid": "5min",
+ "window": [
+  "2020-10-01 00:05:00+00:00",
+  "2025-12-26 05:05:00+00:00"
+ ],
+ "instruments": [
+  "btc",
+  "eth",
+  "sol",
+  "xrp",
+  "ada",
+  "doge",
+  "bnb",
+  "hype",
+  "fartcoin",
+  "1000bonk",
+  "1000floki",
+  "1000lunc",
+  "1000pepe",
+  "1000rats",
+  "1000sats",
+  "1000shib",
+  "1inch",
+  "1mbabydoge",
+  "aave",
+  "ace",
+  "ach",
+  "act",
+  "aevo",
+  "agix",
+  "agld",
+  "ai",
+  "ai16z",
+  "aia",
+  "aixbt",
+  "alch",
+  "algo",
+  "alice",
+  "alpha",
+  "alt",
+  "ankr",
+  "ape",
+  "api3",
+  "apt",
+  "ar",
+  "arb",
+  "arc",
+  "ark",
+  "arkm",
+  "arpa",
+  "aster",
+  "astr",
+  "ata",
+  "atom",
+  "auction",
+  "avax",
+  "axs",
+  "bake",
+  "ban",
+  "bananas31",
+  "band",
+  "bat",
+  "bb",
+  "bch",
+  "bel",
+  "bera",
+  "bigtime",
+  "bio",
+  "blur",
+  "blz",
+  "bnx",
+  "bnx_presplit",
+  "bome",
+  "bsv",
+  "btt",
+  "c98",
+  "cake",
+  "cati",
+  "celr",
+  "cfx",
+  "chillguy",
+  "chr",
+  "chz",
+  "ckb",
+  "coai",
+  "cocos",
+  "comp",
+  "coti",
+  "cow",
+  "crv",
+  "ctsi",
+  "dash",
+  "dent",
+  "dodo",
+  "dogs",
+  "dot",
+  "dydx",
+  "dym",
+  "edu",
+  "egld",
+  "eigen",
+  "ena",
+  "enj",
+  "ens",
+  "eos",
+  "etc",
+  "ethfi",
+  "fet",
+  "fil",
+  "flm",
+  "front",
+  "ftm",
+  "fun",
+  "gal",
+  "gala",
+  "gas",
+  "giggle",
+  "gmt",
+  "goat",
+  "grass",
+  "griffain",
+  "grt",
+  "gtc",
+  "hbar",
+  "high",
+  "hmstr",
+  "hnt",
+  "hook",
+  "hot",
+  "hyper",
+  "icp",
+  "id",
+  "imx",
+  "init",
+  "inj",
+  "io",
+  "iost",
+  "iota",
+  "iotx",
+  "ip",
+  "jasmy",
+  "jto",
+  "jup",
+  "kaito",
+  "kava",
+  "knc",
+  "ksm",
+  "layer",
+  "ldo",
+  "lever",
+  "lina",
+  "linea",
+  "link",
+  "lista",
+  "lit",
+  "lpt",
+  "lqty",
+  "lrc",
+  "ltc",
+  "luna",
+  "m",
+  "magic",
+  "mana",
+  "manta",
+  "mask",
+  "matic",
+  "meme",
+  "mew",
+  "mina",
+  "mkr",
+  "moodeng",
+  "morpho",
+  "move",
+  "mtl",
+  "mubarak",
+  "myx",
+  "near",
+  "neiro",
+  "neiroeth",
+  "neo",
+  "nfp",
+  "not",
+  "ocean",
+  "ogn",
+  "om",
+  "omg",
+  "ondo",
+  "one",
+  "ong",
+  "ont",
+  "op",
+  "ordi",
+  "pendle",
+  "pengu",
+  "people",
+  "perp",
+  "pippin",
+  "pixel",
+  "pnut",
+  "pol",
+  "polyx",
+  "popcat",
+  "pump",
+  "pyth",
+  "qtum",
+  "reef",
+  "ren",
+  "render",
+  "resolv",
+  "rlc",
+  "rndr",
+  "rose",
+  "rsr",
+  "rune",
+  "rvn",
+  "s",
+  "saga",
+  "sand",
+  "sei",
+  "sfp",
+  "snx",
+  "somi",
+  "spell",
+  "spk",
+  "spx",
+  "srm",
+  "stg",
+  "stmx",
+  "storj",
+  "strk",
+  "stx",
+  "sui",
+  "sushi",
+  "swarms",
+  "sxp",
+  "syrup",
+  "tao",
+  "theta",
+  "tia",
+  "tlm",
+  "tnsr",
+  "tomo",
+  "ton",
+  "trb",
+  "troy",
+  "trump",
+  "trx",
+  "tst",
+  "turbo",
+  "uma",
+  "unfi",
+  "uni",
+  "usual",
+  "uxlink",
+  "vet",
+  "vine",
+  "virtual",
+  "w",
+  "waves",
+  "wct",
+  "wif",
+  "wld",
+  "wlfi",
+  "xai",
+  "xlm",
+  "xmr",
+  "xpl",
+  "xtz",
+  "xvg",
+  "yfi",
+  "ygg",
+  "zec",
+  "zen",
+  "zil",
+  "zk",
+  "zro",
+  "zrx"
+ ],
+ "decisions": 2210,
+ "lookahead": {
+  "passed": true,
+  "problems": []
+ },
+ "base": {
+  "cagr": 0.12997296751617538,
+  "mdd": -0.22045997883971535,
+  "mdd_intrabar": -0.22127152833595354,
+  "calmar": 0.5895535697691042,
+  "sharpe": 0.9143682099399401,
+  "sortino": 1.2867847814859799,
+  "vol": 0.14506633241795555,
+  "orders_per_week": 7.398390940624901,
+  "turnover_per_year": 2.5436677849312628,
+  "avg_gross": 0.12407749406165833,
+  "max_gross": 0.5621977875168737,
+  "avg_net": 0.12407749406165833,
+  "time_in_market": 0.8765972359669304,
+  "time_at_cap": 0.0,
+  "pnl_price_x": 1.1316246912982642,
+  "pnl_funding_x": -0.2156795149920527,
+  "pnl_cost_x": -0.019982132457321944,
+  "longest_underwater_days": 978.7152777777778,
+  "worst_month": -0.07499004295171108,
+  "bust": false,
+  "years": 5.235350597003575,
+  "total_return": 0.8959630438488775,
+  "by_year": {
+   "2020": 0.15917533091178693,
+   "2021": 0.3604789955244463,
+   "2022": -0.08284473566564932,
+   "2023": 0.2705547221340656,
+   "2024": 0.09025455174367258,
+   "2025": -0.05370891130873734
+  }
+ },
+ "cost2": {
+  "cagr": 0.1272565067399054,
+  "mdd": -0.2237722108994269,
+  "mdd_intrabar": -0.22458062690932845,
+  "calmar": 0.5686877125109163,
+  "sharpe": 0.8976676003163955,
+  "sortino": 1.2622853497161313,
+  "vol": 0.14509015396813896,
+  "orders_per_week": 7.398390940624901,
+  "turnover_per_year": 2.545755897144679,
+  "avg_gross": 0.12410176090305444,
+  "max_gross": 0.5623480598698795,
+  "avg_net": 0.12410176090305444,
+  "time_in_market": 0.8766153941134921,
+  "time_at_cap": 0.0,
+  "pnl_price_x": 1.1266890491915025,
+  "pnl_funding_x": -0.2147675489031543,
+  "pnl_cost_x": -0.03969952043977512,
+  "longest_underwater_days": 978.9201388888889,
+  "worst_month": -0.07515484908399073,
+  "bust": false,
+  "years": 5.235350597003575,
+  "total_return": 0.872221979848544,
+  "by_year": {
+   "2020": 0.1574191770365676,
+   "2021": 0.3571997695991618,
+   "2022": -0.0839941713315806,
+   "2023": 0.26554799356594794,
+   "2024": 0.0880122918914068,
+   "2025": -0.055042601097043176
+  }
+ },
+ "late15": {
+  "cagr": 0.12947878486044107,
+  "mdd": -0.213937916855359,
+  "mdd_intrabar": -0.21475923647491124,
+  "calmar": 0.6052166290278511,
+  "sharpe": 0.9139812244661953,
+  "sortino": 1.2857925618820072,
+  "vol": 0.1445705439077761,
+  "orders_per_week": 7.424016243239634,
+  "turnover_per_year": 2.549696266115153,
+  "avg_gross": 0.12386649137264082,
+  "max_gross": 0.5675086755777787,
+  "avg_net": 0.12386649137264082,
+  "time_in_market": 0.8754096931817975,
+  "time_at_cap": 0.0,
+  "pnl_price_x": 1.1243777445192498,
+  "pnl_funding_x": -0.21280947638610576,
+  "pnl_cost_x": -0.019942258688617102,
+  "longest_underwater_days": 978.2291666666666,
+  "worst_month": -0.07330490297645098,
+  "bust": false,
+  "years": 5.235350597003575,
+  "total_return": 0.8916260094444981,
+  "by_year": {
+   "2020": 0.15631439978471584,
+   "2021": 0.354553057194825,
+   "2022": -0.0814731263402394,
+   "2023": 0.27071975587273345,
+   "2024": 0.0933868647975471,
+   "2025": -0.053658641651492256
+  }
+ },
+ "late60": {
+  "cagr": 0.13116029841837595,
+  "mdd": -0.21478646187536854,
+  "mdd_intrabar": -0.21561955846764957,
+  "calmar": 0.6106544019263314,
+  "sharpe": 0.9237071392061387,
+  "sortino": 1.3000281725733904,
+  "vol": 0.14467327321120332,
+  "orders_per_week": 7.409373213174072,
+  "turnover_per_year": 2.551479748850129,
+  "avg_gross": 0.12407728260424292,
+  "max_gross": 0.5711011961971921,
+  "avg_net": 0.12407728260424292,
+  "time_in_market": 0.8762195465184478,
+  "time_at_cap": 0.0,
+  "pnl_price_x": 1.1403327680044673,
+  "pnl_funding_x": -0.21375396425431656,
+  "pnl_cost_x": -0.020162644281424485,
+  "longest_underwater_days": 978.2291666666666,
+  "worst_month": -0.07249568905670156,
+  "bust": false,
+  "years": 5.235350597003575,
+  "total_return": 0.9064161594686926,
+  "by_year": {
+   "2020": 0.15969805166088813,
+   "2021": 0.36591382834059805,
+   "2022": -0.07798855252858927,
+   "2023": 0.26619598140784695,
+   "2024": 0.08960959139263802,
+   "2025": -0.0538906820644659
+  }
+ },
+ "halves": {
+  "first": {
+   "cagr": 0.1583094977052737,
+   "mdd": -0.19702760115276274,
+   "calmar": 0.8034889364690103,
+   "sharpe": 0.9920069574064483
+  },
+  "second": {
+   "cagr": 0.10221263353723153,
+   "mdd": -0.15812148059088793,
+   "calmar": 0.6464183939795574,
+   "sharpe": 0.8378368484114129
+  },
+  "split": "2023-05-15 02:35:00+00:00"
+ },
+ "years": {
+  "by_year": {
+   "2020": 0.16152257829888894,
+   "2021": 0.3604789955244456,
+   "2022": -0.08284473566565087,
+   "2023": 0.2705547221340674,
+   "2024": 0.09025455174367303,
+   "2025": -0.05370891130873867
+  },
+  "days": {
+   "2020": 91,
+   "2021": 365,
+   "2022": 365,
+   "2023": 365,
+   "2024": 366,
+   "2025": 360
+  },
+  "years_counted": 6,
+  "share_positive": 0.6666666666666666,
+  "best_year": 2021,
+  "without_best_year_total": 0.3964215839170493,
+  "without_best_year_cagr": 0.08202854360077216
+ },
+ "common_window": null,
+ "by_instrument": {
+  "btc": {
+   "pnl_price": 0.20751189444407134,
+   "pnl_funding": -0.02521321172519509,
+   "pnl_cost": -0.0009934808461526884
+  },
+  "eth": {
+   "pnl_price": 0.12997918999207356,
+   "pnl_funding": -0.022808423683482702,
+   "pnl_cost": -0.0008001751878552555
+  },
+  "sol": {
+   "pnl_price": 0.06870742138481774,
+   "pnl_funding": -0.005399375512918421,
+   "pnl_cost": -0.00020881643268834757
+  },
+  "xrp": {
+   "pnl_price": 0.021076963180415513,
+   "pnl_funding": -0.005559865967413151,
+   "pnl_cost": -0.00045090026235453947
+  },
+  "ada": {
+   "pnl_price": 0.08202148314637545,
+   "pnl_funding": -0.010065545069665793,
+   "pnl_cost": -0.0005578311370357477
+  },
+  "doge": {
+   "pnl_price": 0.04876393787257488,
+   "pnl_funding": -0.004891922210484093,
+   "pnl_cost": -0.0003952140200861413
+  },
+  "bnb": {
+   "pnl_price": 0.13245080694431755,
+   "pnl_funding": -0.004856864325730467,
+   "pnl_cost": -0.0008464251057512499
+  },
+  "hype": {
+   "pnl_price": -0.004356221744562871,
+   "pnl_funding": -0.0002945709387276477,
+   "pnl_cost": -7.014744838532903e-05
+  },
+  "fartcoin": {
+   "pnl_price": -0.006189869674962447,
+   "pnl_funding": -7.064990169329449e-05,
+   "pnl_cost": -9.064285331979094e-05
+  },
+  "1000bonk": {
+   "pnl_price": 0.00429363627013754,
+   "pnl_funding": -0.000532996626911474,
+   "pnl_cost": -6.823761832629161e-05
+  },
+  "1000floki": {
+   "pnl_price": -0.0007661597037145039,
+   "pnl_funding": -0.00022437202309782698,
+   "pnl_cost": -2.0019787414997276e-05
+  },
+  "1000lunc": {
+   "pnl_price": -0.0029932917277835035,
+   "pnl_funding": -0.0001133828777703541,
+   "pnl_cost": -1.9819448140433157e-05
+  },
+  "1000pepe": {
+   "pnl_price": 0.030401463659549995,
+   "pnl_funding": -0.0022446911916645315,
+   "pnl_cost": -0.00013212234228304298
+  },
+  "1000rats": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "1000sats": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "1000shib": {
+   "pnl_price": 0.024238549490801127,
+   "pnl_funding": -0.002700573734515818,
+   "pnl_cost": -0.00045892499708503453
+  },
+  "1inch": {
+   "pnl_price": -0.010086330308602882,
+   "pnl_funding": -0.0006897907265919457,
+   "pnl_cost": -7.168139346161773e-05
+  },
+  "1mbabydoge": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "aave": {
+   "pnl_price": 0.0006628731138912766,
+   "pnl_funding": -0.004080461784629059,
+   "pnl_cost": -0.00014183552533948316
+  },
+  "ace": {
+   "pnl_price": 0.0003253860554249025,
+   "pnl_funding": -0.0005986827876406142,
+   "pnl_cost": -1.9182343221681758e-05
+  },
+  "ach": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "act": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "aevo": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "agix": {
+   "pnl_price": 0.0014409380882542638,
+   "pnl_funding": -0.0006856780670640513,
+   "pnl_cost": -2.6461280175837923e-05
+  },
+  "agld": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "ai": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "ai16z": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "aia": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "aixbt": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "alch": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "algo": {
+   "pnl_price": -0.00909017661565299,
+   "pnl_funding": -0.0007097248153304075,
+   "pnl_cost": -3.425988704913057e-05
+  },
+  "alice": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "alpha": {
+   "pnl_price": -0.003142119176701393,
+   "pnl_funding": -0.00037296671972665313,
+   "pnl_cost": -1.465915627458096e-05
+  },
+  "alt": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "ankr": {
+   "pnl_price": -0.0020321367172571126,
+   "pnl_funding": -0.0002909405180201302,
+   "pnl_cost": -1.729291425565646e-05
+  },
+  "ape": {
+   "pnl_price": -0.005197939621832669,
+   "pnl_funding": 0.0006227531838130379,
+   "pnl_cost": -0.0002012400641030177
+  },
+  "api3": {
+   "pnl_price": 8.54492813183257e-06,
+   "pnl_funding": -0.0006598118194785694,
+   "pnl_cost": -1.9672026733493807e-05
+  },
+  "apt": {
+   "pnl_price": 0.02001754936039029,
+   "pnl_funding": -0.0014592005316144577,
+   "pnl_cost": -0.0002456076739495332
+  },
+  "ar": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "arb": {
+   "pnl_price": -0.0026174313419812132,
+   "pnl_funding": -0.0022656687177021084,
+   "pnl_cost": -0.0002733045358724936
+  },
+  "arc": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "ark": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "arkm": {
+   "pnl_price": -0.002325408992307542,
+   "pnl_funding": -0.00020276282561865753,
+   "pnl_cost": -1.892651750183932e-05
+  },
+  "arpa": {
+   "pnl_price": -0.004582514735685285,
+   "pnl_funding": 4.511739370568068e-05,
+   "pnl_cost": -2.1017775644445444e-05
+  },
+  "aster": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "astr": {
+   "pnl_price": -5.994019630577978e-05,
+   "pnl_funding": -5.194919704710052e-05,
+   "pnl_cost": -2.2343307574943135e-05
+  },
+  "ata": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "atom": {
+   "pnl_price": -0.001986258382871628,
+   "pnl_funding": -0.004118007560724402,
+   "pnl_cost": -0.00029341530460913685
+  },
+  "auction": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "avax": {
+   "pnl_price": 0.046944527374536894,
+   "pnl_funding": -0.0036189915611682818,
+   "pnl_cost": -0.00031778764856666715
+  },
+  "axs": {
+   "pnl_price": 0.00638799689571523,
+   "pnl_funding": 0.0011284111797678254,
+   "pnl_cost": -8.525754815615087e-05
+  },
+  "bake": {
+   "pnl_price": -0.0033670404417345126,
+   "pnl_funding": -0.0002192701116075839,
+   "pnl_cost": -1.638145193106322e-05
+  },
+  "ban": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "bananas31": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "band": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "bat": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "bb": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "bch": {
+   "pnl_price": 0.0013378127124634637,
+   "pnl_funding": -0.004729080684380482,
+   "pnl_cost": -0.000872628890663885
+  },
+  "bel": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "bera": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "bigtime": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "bio": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "blur": {
+   "pnl_price": 0.001392129551542218,
+   "pnl_funding": -0.0006925943138525365,
+   "pnl_cost": -3.4242449691192685e-05
+  },
+  "blz": {
+   "pnl_price": 0.0008611992747717416,
+   "pnl_funding": 0.005668606678652078,
+   "pnl_cost": -4.392326112830474e-05
+  },
+  "bnx": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "bnx_presplit": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "bome": {
+   "pnl_price": -0.005856762521570165,
+   "pnl_funding": -0.00031357004606160987,
+   "pnl_cost": -3.886965115943964e-05
+  },
+  "bsv": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "btt": {
+   "pnl_price": -0.003832144647385028,
+   "pnl_funding": -0.00012118865593909784,
+   "pnl_cost": -2.0321828182101624e-05
+  },
+  "c98": {
+   "pnl_price": -0.0015893779239418186,
+   "pnl_funding": -6.55580884718539e-05,
+   "pnl_cost": -1.4874387960908662e-05
+  },
+  "cake": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "cati": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "celr": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "cfx": {
+   "pnl_price": 0.004405929038379281,
+   "pnl_funding": -0.0012193939399093177,
+   "pnl_cost": -7.236432328031998e-05
+  },
+  "chillguy": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "chr": {
+   "pnl_price": 0.006305614685715745,
+   "pnl_funding": -0.0005427886357801967,
+   "pnl_cost": -4.110323308654679e-05
+  },
+  "chz": {
+   "pnl_price": -0.012154576345217544,
+   "pnl_funding": -0.0006075993446911607,
+   "pnl_cost": -8.701175215427872e-05
+  },
+  "ckb": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "coai": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "cocos": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "comp": {
+   "pnl_price": -0.0017939524916560094,
+   "pnl_funding": 0.001165292106979944,
+   "pnl_cost": -2.200224124594701e-05
+  },
+  "coti": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "cow": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "crv": {
+   "pnl_price": -0.01343067144584914,
+   "pnl_funding": -0.0026832637684135233,
+   "pnl_cost": -0.0003029424231266199
+  },
+  "ctsi": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "dash": {
+   "pnl_price": -0.005279307636212998,
+   "pnl_funding": -0.00010424582570475391,
+   "pnl_cost": -1.5016805079260412e-05
+  },
+  "dent": {
+   "pnl_price": -0.0025940511626008707,
+   "pnl_funding": -0.0001811265387751729,
+   "pnl_cost": -1.3665906553674755e-05
+  },
+  "dodo": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "dogs": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "dot": {
+   "pnl_price": 0.053391408875927,
+   "pnl_funding": -0.007906565272023946,
+   "pnl_cost": -0.0006034424230830903
+  },
+  "dydx": {
+   "pnl_price": -0.011888080038461885,
+   "pnl_funding": -0.0011847324471423685,
+   "pnl_cost": -0.0002361440403233417
+  },
+  "dym": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "edu": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "egld": {
+   "pnl_price": 0.0015368311990020078,
+   "pnl_funding": -0.0003361355670862975,
+   "pnl_cost": -4.2110327666412654e-05
+  },
+  "eigen": {
+   "pnl_price": -0.003975945615506502,
+   "pnl_funding": 1.942987089722236e-05,
+   "pnl_cost": -1.867835457231827e-05
+  },
+  "ena": {
+   "pnl_price": 0.009719610287181593,
+   "pnl_funding": 0.0005481101745430116,
+   "pnl_cost": -5.1211576054821535e-05
+  },
+  "enj": {
+   "pnl_price": -0.011750929476510656,
+   "pnl_funding": -0.002061743964248279,
+   "pnl_cost": -4.7712850681201804e-05
+  },
+  "ens": {
+   "pnl_price": -0.011195833443129794,
+   "pnl_funding": -0.00105279977717993,
+   "pnl_cost": -8.483088241664399e-05
+  },
+  "eos": {
+   "pnl_price": -0.014362225123564254,
+   "pnl_funding": -0.005639787032609054,
+   "pnl_cost": -0.0005361103937341282
+  },
+  "etc": {
+   "pnl_price": 0.02560048317109356,
+   "pnl_funding": -0.003503781973938083,
+   "pnl_cost": -0.0005245535727128028
+  },
+  "ethfi": {
+   "pnl_price": -0.0028240530314746146,
+   "pnl_funding": -9.34113684467298e-05,
+   "pnl_cost": -2.0381025721978485e-05
+  },
+  "fet": {
+   "pnl_price": 0.00039067235192583564,
+   "pnl_funding": -0.0019140796567601829,
+   "pnl_cost": -0.0001216062640161231
+  },
+  "fil": {
+   "pnl_price": 0.016856012629680058,
+   "pnl_funding": -0.004395797756233557,
+   "pnl_cost": -0.0005035386300101339
+  },
+  "flm": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "front": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "ftm": {
+   "pnl_price": 0.018519069110052678,
+   "pnl_funding": -0.002374182555130604,
+   "pnl_cost": -0.0001855926730329928
+  },
+  "fun": {
+   "pnl_price": -0.0004605810699686589,
+   "pnl_funding": 0.00022514620390065538,
+   "pnl_cost": -2.293335995574056e-05
+  },
+  "gal": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "gala": {
+   "pnl_price": 0.01080215514815434,
+   "pnl_funding": -0.00182742346048356,
+   "pnl_cost": -0.00017097808808781462
+  },
+  "gas": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "giggle": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "gmt": {
+   "pnl_price": -0.0017889705511208319,
+   "pnl_funding": -0.0006375890042259836,
+   "pnl_cost": -9.167993314055678e-05
+  },
+  "goat": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "grass": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "griffain": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "grt": {
+   "pnl_price": -0.010371484551068514,
+   "pnl_funding": -0.0009141662834835992,
+   "pnl_cost": -9.320556869845797e-05
+  },
+  "gtc": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "hbar": {
+   "pnl_price": 0.0010765021054092083,
+   "pnl_funding": -0.0002028925321547867,
+   "pnl_cost": -2.39712768994895e-05
+  },
+  "high": {
+   "pnl_price": -7.247856282437218e-06,
+   "pnl_funding": -1.7132917499958317e-05,
+   "pnl_cost": -1.880942954249243e-05
+  },
+  "hmstr": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "hnt": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "hook": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "hot": {
+   "pnl_price": -0.003915576220705901,
+   "pnl_funding": -0.00011641103115511486,
+   "pnl_cost": -1.619652199204983e-05
+  },
+  "hyper": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "icp": {
+   "pnl_price": 0.00507367104256181,
+   "pnl_funding": -0.001368723983693296,
+   "pnl_cost": -4.604289905604385e-05
+  },
+  "id": {
+   "pnl_price": -0.0007756213458725609,
+   "pnl_funding": -6.807918431408284e-06,
+   "pnl_cost": -1.5228815879869525e-05
+  },
+  "imx": {
+   "pnl_price": -0.0022528339608045285,
+   "pnl_funding": -0.00046975126688687433,
+   "pnl_cost": -4.638819513237838e-05
+  },
+  "init": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "inj": {
+   "pnl_price": 0.023803082740879007,
+   "pnl_funding": -0.0011391364743563428,
+   "pnl_cost": -0.00017476632583478328
+  },
+  "io": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "iost": {
+   "pnl_price": -0.0031865083500995906,
+   "pnl_funding": -0.00033909381062220147,
+   "pnl_cost": -1.357462705258175e-05
+  },
+  "iota": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "iotx": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "ip": {
+   "pnl_price": -0.00973814679151232,
+   "pnl_funding": 3.743049796662765e-05,
+   "pnl_cost": -1.928912320816338e-05
+  },
+  "jasmy": {
+   "pnl_price": -0.005594401507555031,
+   "pnl_funding": -4.099941763031139e-05,
+   "pnl_cost": -1.8539458756560873e-05
+  },
+  "jto": {
+   "pnl_price": -0.0021799275488550147,
+   "pnl_funding": -0.0001331271069303043,
+   "pnl_cost": -2.009412715868102e-05
+  },
+  "jup": {
+   "pnl_price": -0.003036342719533152,
+   "pnl_funding": -0.00027048321090927574,
+   "pnl_cost": -2.9753450804837786e-05
+  },
+  "kaito": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "kava": {
+   "pnl_price": -0.011868233659377728,
+   "pnl_funding": 7.228656748826571e-05,
+   "pnl_cost": -6.840416143148828e-05
+  },
+  "knc": {
+   "pnl_price": 0.004690986121255824,
+   "pnl_funding": 2.1420103876284363e-05,
+   "pnl_cost": -2.829879241110004e-05
+  },
+  "ksm": {
+   "pnl_price": -0.00296134464238007,
+   "pnl_funding": -0.0007511830926580119,
+   "pnl_cost": -1.6986584408333266e-05
+  },
+  "layer": {
+   "pnl_price": -0.0005663086500373198,
+   "pnl_funding": 0.002167021270886243,
+   "pnl_cost": -1.9852847533456504e-05
+  },
+  "ldo": {
+   "pnl_price": -0.009736817981471937,
+   "pnl_funding": -0.0011281740397127928,
+   "pnl_cost": -0.00012153742741006907
+  },
+  "lever": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "lina": {
+   "pnl_price": -0.006319646723692162,
+   "pnl_funding": 0.0016729777516245317,
+   "pnl_cost": -3.590999644802235e-05
+  },
+  "linea": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "link": {
+   "pnl_price": 0.03658180106983125,
+   "pnl_funding": -0.011706147427747157,
+   "pnl_cost": -0.0008492350776863887
+  },
+  "lista": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "lit": {
+   "pnl_price": -0.0024255092753868966,
+   "pnl_funding": -1.211852571645175e-06,
+   "pnl_cost": -1.4569012950185772e-05
+  },
+  "lpt": {
+   "pnl_price": -6.3367641944072115e-06,
+   "pnl_funding": 0.0016394191302209979,
+   "pnl_cost": -1.4700025578194649e-05
+  },
+  "lqty": {
+   "pnl_price": -0.001120558757269874,
+   "pnl_funding": -0.00020673536242612575,
+   "pnl_cost": -4.726669892697698e-05
+  },
+  "lrc": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "ltc": {
+   "pnl_price": 0.04372010265725647,
+   "pnl_funding": -0.014611146762615029,
+   "pnl_cost": -0.0008622858800420916
+  },
+  "luna": {
+   "pnl_price": 0.006786831608234967,
+   "pnl_funding": -0.0007516001831515924,
+   "pnl_cost": -4.5242862108757136e-05
+  },
+  "m": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "magic": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "mana": {
+   "pnl_price": -0.010897463354007098,
+   "pnl_funding": -0.0002807908092340492,
+   "pnl_cost": -0.00010877674383853073
+  },
+  "manta": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "mask": {
+   "pnl_price": -0.0012331991610732725,
+   "pnl_funding": -0.0006920678619026903,
+   "pnl_cost": -9.070647232775175e-05
+  },
+  "matic": {
+   "pnl_price": 0.01143244128079188,
+   "pnl_funding": -0.0032652302545640092,
+   "pnl_cost": -0.0003143424027312269
+  },
+  "meme": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "mew": {
+   "pnl_price": -0.003488049400341182,
+   "pnl_funding": -0.0003537777813424628,
+   "pnl_cost": -1.8412744192582337e-05
+  },
+  "mina": {
+   "pnl_price": -0.0033883125390321523,
+   "pnl_funding": -0.0009176861450340698,
+   "pnl_cost": -1.9460403967340095e-05
+  },
+  "mkr": {
+   "pnl_price": 0.026732596265392795,
+   "pnl_funding": -0.005748107287032122,
+   "pnl_cost": -0.00016092777818200936
+  },
+  "moodeng": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "morpho": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "move": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "mtl": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "mubarak": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "myx": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "near": {
+   "pnl_price": 0.025257268134736437,
+   "pnl_funding": -0.0032797330927627536,
+   "pnl_cost": -0.0002613874927600189
+  },
+  "neiro": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "neiroeth": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "neo": {
+   "pnl_price": -0.010064294403395764,
+   "pnl_funding": -0.00058591157698574,
+   "pnl_cost": -3.447855292183906e-05
+  },
+  "nfp": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "not": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "ocean": {
+   "pnl_price": 0.007972152663283865,
+   "pnl_funding": -2.9040540026058115e-05,
+   "pnl_cost": -2.581929930439409e-05
+  },
+  "ogn": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "om": {
+   "pnl_price": -0.0018251558009666471,
+   "pnl_funding": 0.000965854912540621,
+   "pnl_cost": -1.9124422619199604e-05
+  },
+  "omg": {
+   "pnl_price": -0.0030556878811772675,
+   "pnl_funding": 0.0030137457558766668,
+   "pnl_cost": -1.617487625499404e-05
+  },
+  "ondo": {
+   "pnl_price": 0.003742596204001483,
+   "pnl_funding": -0.00014734627182285578,
+   "pnl_cost": -8.974829738506751e-05
+  },
+  "one": {
+   "pnl_price": -0.005528413847248505,
+   "pnl_funding": -0.0004516099109247321,
+   "pnl_cost": -3.1074835738498955e-05
+  },
+  "ong": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "ont": {
+   "pnl_price": -0.0095884394130501,
+   "pnl_funding": -0.0006783943803642916,
+   "pnl_cost": -3.531485417274059e-05
+  },
+  "op": {
+   "pnl_price": 0.02556951371024204,
+   "pnl_funding": -0.0030069677595304985,
+   "pnl_cost": -0.00019459893911162265
+  },
+  "ordi": {
+   "pnl_price": -0.002959976018844566,
+   "pnl_funding": -0.0002939133170570177,
+   "pnl_cost": -2.086505771371824e-05
+  },
+  "pendle": {
+   "pnl_price": -0.0013140245235009165,
+   "pnl_funding": -0.0008489717448695464,
+   "pnl_cost": -4.0343399712123145e-05
+  },
+  "pengu": {
+   "pnl_price": 0.007131392699494824,
+   "pnl_funding": 4.297988687479709e-05,
+   "pnl_cost": -5.005323197871034e-05
+  },
+  "people": {
+   "pnl_price": -0.002007258388721277,
+   "pnl_funding": -1.1553125291306941e-05,
+   "pnl_cost": -3.1068608994169426e-05
+  },
+  "perp": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "pippin": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "pixel": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "pnut": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "pol": {
+   "pnl_price": -0.000784786614502093,
+   "pnl_funding": -0.00021781906054618187,
+   "pnl_cost": -2.9044152898581723e-05
+  },
+  "polyx": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "popcat": {
+   "pnl_price": -0.0011879611145645412,
+   "pnl_funding": -0.0004872124977014872,
+   "pnl_cost": -1.9091990448030155e-05
+  },
+  "pump": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "pyth": {
+   "pnl_price": 0.007798771134512925,
+   "pnl_funding": -0.00030669624890950766,
+   "pnl_cost": -2.561076760633702e-05
+  },
+  "qtum": {
+   "pnl_price": -0.0049097315712863755,
+   "pnl_funding": -0.0003990704288037264,
+   "pnl_cost": -1.956192926745868e-05
+  },
+  "reef": {
+   "pnl_price": -0.007330273558961059,
+   "pnl_funding": 0.0024941020655320483,
+   "pnl_cost": -7.498307277612331e-05
+  },
+  "ren": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "render": {
+   "pnl_price": 0.0011671546071684079,
+   "pnl_funding": -0.0003008685672506183,
+   "pnl_cost": -2.6356173642726964e-05
+  },
+  "resolv": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "rlc": {
+   "pnl_price": 0.005245816542518766,
+   "pnl_funding": -8.348628823253889e-05,
+   "pnl_cost": -3.3096228800989984e-05
+  },
+  "rndr": {
+   "pnl_price": 0.0052419752101110495,
+   "pnl_funding": -0.0016775353572902967,
+   "pnl_cost": -9.168397017605962e-05
+  },
+  "rose": {
+   "pnl_price": -0.0007142112347239786,
+   "pnl_funding": -4.28988625939114e-05,
+   "pnl_cost": -1.833811779524087e-05
+  },
+  "rsr": {
+   "pnl_price": -0.0024977654959841603,
+   "pnl_funding": -8.803478680963859e-06,
+   "pnl_cost": -1.482680326404067e-05
+  },
+  "rune": {
+   "pnl_price": 0.0221158443450586,
+   "pnl_funding": -0.001267548664698958,
+   "pnl_cost": -0.00010159804679217887
+  },
+  "rvn": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "s": {
+   "pnl_price": -0.001965487176677808,
+   "pnl_funding": 1.3186435201085995e-05,
+   "pnl_cost": -2.0841007161601057e-05
+  },
+  "saga": {
+   "pnl_price": 0.002821567650002442,
+   "pnl_funding": -8.512406546810577e-05,
+   "pnl_cost": -2.1431124140029238e-05
+  },
+  "sand": {
+   "pnl_price": 0.02608484660630318,
+   "pnl_funding": -0.00173518251918395,
+   "pnl_cost": -0.0002051915278226485
+  },
+  "sei": {
+   "pnl_price": 0.01722355872084913,
+   "pnl_funding": -0.001870710215236163,
+   "pnl_cost": -8.92747536759071e-05
+  },
+  "sfp": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "snx": {
+   "pnl_price": -0.0007625822146872268,
+   "pnl_funding": 7.370218768756914e-07,
+   "pnl_cost": -1.554155158197276e-05
+  },
+  "somi": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "spell": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "spk": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "spx": {
+   "pnl_price": -0.0035378272532513005,
+   "pnl_funding": -0.00022182186834096093,
+   "pnl_cost": -2.2069900216695165e-05
+  },
+  "srm": {
+   "pnl_price": -0.00888579686597304,
+   "pnl_funding": -0.00030953795913101666,
+   "pnl_cost": -3.136331187124188e-05
+  },
+  "stg": {
+   "pnl_price": -0.0051230015533909115,
+   "pnl_funding": -5.259109583212061e-05,
+   "pnl_cost": -2.6827665895809548e-05
+  },
+  "stmx": {
+   "pnl_price": -0.0012979317865604823,
+   "pnl_funding": 0.00023172908071228155,
+   "pnl_cost": -4.769730729546234e-05
+  },
+  "storj": {
+   "pnl_price": -0.005305675855069072,
+   "pnl_funding": -0.0002213389125653305,
+   "pnl_cost": -6.253019316249553e-05
+  },
+  "strk": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "stx": {
+   "pnl_price": 0.00800508472201393,
+   "pnl_funding": -0.0022199451715894845,
+   "pnl_cost": -0.00010363903594518701
+  },
+  "sui": {
+   "pnl_price": 0.021990509332395776,
+   "pnl_funding": -0.002009750908971898,
+   "pnl_cost": -0.00014289026401975366
+  },
+  "sushi": {
+   "pnl_price": 0.04436595810921566,
+   "pnl_funding": -0.005943914776157236,
+   "pnl_cost": -0.00019365049879119052
+  },
+  "swarms": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "sxp": {
+   "pnl_price": -0.009436621895300288,
+   "pnl_funding": -0.003448868811650601,
+   "pnl_cost": -8.578344525744647e-05
+  },
+  "syrup": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "tao": {
+   "pnl_price": -0.011581205728807536,
+   "pnl_funding": -0.0003441166615943699,
+   "pnl_cost": -9.544648870544263e-05
+  },
+  "theta": {
+   "pnl_price": -0.004743865364888334,
+   "pnl_funding": -0.00219830378316772,
+   "pnl_cost": -4.6945820049141675e-05
+  },
+  "tia": {
+   "pnl_price": -0.0016864137007956978,
+   "pnl_funding": -0.00043540451614946726,
+   "pnl_cost": -1.6860033571025518e-05
+  },
+  "tlm": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "tnsr": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "tomo": {
+   "pnl_price": 0.003092269820511034,
+   "pnl_funding": -0.00023103181506840058,
+   "pnl_cost": -4.570977748773541e-05
+  },
+  "ton": {
+   "pnl_price": -0.0022891210720227006,
+   "pnl_funding": -0.00017673142839091767,
+   "pnl_cost": -0.00011325159478082522
+  },
+  "trb": {
+   "pnl_price": 0.01826780636554435,
+   "pnl_funding": 0.022557269208307442,
+   "pnl_cost": -6.466817156579374e-05
+  },
+  "troy": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "trump": {
+   "pnl_price": -0.00207103345545076,
+   "pnl_funding": -2.3208793685759478e-05,
+   "pnl_cost": -4.586588177044344e-05
+  },
+  "trx": {
+   "pnl_price": 0.04900522902724157,
+   "pnl_funding": -0.0036692571467975715,
+   "pnl_cost": -0.0006681244362988201
+  },
+  "tst": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "turbo": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "uma": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "unfi": {
+   "pnl_price": 0.0018240213680400783,
+   "pnl_funding": 0.003613558980086089,
+   "pnl_cost": -2.5591572527350408e-05
+  },
+  "uni": {
+   "pnl_price": 0.04435470846860213,
+   "pnl_funding": -0.009633721543700064,
+   "pnl_cost": -0.00045183278548240454
+  },
+  "usual": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "uxlink": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "vet": {
+   "pnl_price": 0.02046746670705339,
+   "pnl_funding": -0.003890405071889453,
+   "pnl_cost": -7.954528718630067e-05
+  },
+  "vine": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "virtual": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "w": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "waves": {
+   "pnl_price": -0.0005331561675206337,
+   "pnl_funding": 7.162743594704283e-05,
+   "pnl_cost": -5.577192453428946e-05
+  },
+  "wct": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "wif": {
+   "pnl_price": -0.004369033045064835,
+   "pnl_funding": -0.00044735487167455487,
+   "pnl_cost": -3.865405747402585e-05
+  },
+  "wld": {
+   "pnl_price": 0.012623591214651555,
+   "pnl_funding": -0.0010997071054553176,
+   "pnl_cost": -9.445314242980403e-05
+  },
+  "wlfi": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "xai": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "xlm": {
+   "pnl_price": 0.0061261868403087215,
+   "pnl_funding": -0.007321716818206627,
+   "pnl_cost": -0.00021720800935416754
+  },
+  "xmr": {
+   "pnl_price": -0.006926404917721929,
+   "pnl_funding": -5.7761259333957335e-05,
+   "pnl_cost": -1.9465269354337318e-05
+  },
+  "xpl": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "xtz": {
+   "pnl_price": -0.019462801542967253,
+   "pnl_funding": -0.002047316004178065,
+   "pnl_cost": -9.755790254992922e-05
+  },
+  "xvg": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "yfi": {
+   "pnl_price": 0.018553410832530263,
+   "pnl_funding": -0.004963218343688137,
+   "pnl_cost": -0.00019737187202659794
+  },
+  "ygg": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "zec": {
+   "pnl_price": -0.003517067901834825,
+   "pnl_funding": -0.00036906086179884826,
+   "pnl_cost": -3.144126588880042e-05
+  },
+  "zen": {
+   "pnl_price": -0.002434720277969653,
+   "pnl_funding": 7.064179579980364e-05,
+   "pnl_cost": -1.7194965790264516e-05
+  },
+  "zil": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "zk": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  },
+  "zro": {
+   "pnl_price": -0.002336213557547683,
+   "pnl_funding": -1.4508157412615017e-05,
+   "pnl_cost": -1.986636750900084e-05
+  },
+  "zrx": {
+   "pnl_price": 0.0,
+   "pnl_funding": 0.0,
+   "pnl_cost": 0.0
+  }
+ },
+ "late15_share_of_growth": 0.9961978043190188,
+ "late60_share_of_growth": 1.0091352142287036,
+ "weaker_half_calmar": 0.6464183939795574,
+ "neighbours": {
+  "n": 8,
+  "share_growing": 1.0,
+  "middle_calmar": 0.7063690332001038,
+  "rows": [
+   {
+    "setting": "speed_mult",
+    "value": 0.7,
+    "cagr": 0.1418907818691375,
+    "calmar": 0.7525775221588881,
+    "mdd": -0.18853975529604083,
+    "sharpe": 0.9827369990682642
+   },
+   {
+    "setting": "speed_mult",
+    "value": 1.4,
+    "cagr": 0.1369881576975458,
+    "calmar": 0.7035110604409766,
+    "mdd": -0.19472068798986408,
+    "sharpe": 0.9686549670312086
+   },
+   {
+    "setting": "vol_days",
+    "value": 45,
+    "cagr": 0.15959168023133796,
+    "calmar": 1.0577560994182358,
+    "mdd": -0.15087757973611604,
+    "sharpe": 1.0779066717694563
+   },
+   {
+    "setting": "vol_days",
+    "value": 130,
+    "cagr": 0.13783942187706733,
+    "calmar": 0.7691333357624968,
+    "mdd": -0.17921394830769788,
+    "sharpe": 0.9741513847866414
+   },
+   {
+    "setting": "cap",
+    "value": 0.07,
+    "cagr": 0.12951230390499813,
+    "calmar": 0.5874639703620708,
+    "mdd": -0.22045999489156076,
+    "sharpe": 0.9117769383508386
+   },
+   {
+    "setting": "cap",
+    "value": 0.15,
+    "cagr": 0.13378017607897386,
+    "calmar": 0.6068229561803469,
+    "mdd": -0.22045997883971713,
+    "sharpe": 0.937603531213414
+   },
+   {
+    "setting": "band",
+    "value": 0.1,
+    "cagr": 0.1318247385257214,
+    "calmar": 0.6608013458636538,
+    "mdd": -0.19949223673784922,
+    "sharpe": 0.9317059500089205
+   },
+   {
+    "setting": "band",
+    "value": 0.35,
+    "cagr": 0.14327319985549836,
+    "calmar": 0.7092270059592312,
+    "mdd": -0.2020131758261532,
+    "sharpe": 0.9444006679930453
+   }
+  ]
+ },
+ "official": {
+  "scale": 1.3715377160319688,
+  "cagr": 0.1746987248374472,
+  "mdd": -0.24632008856647492,
+  "mdd_intrabar": -0.24729121521795638,
+  "calmar": 0.7092345811263415,
+  "sharpe": 0.9014549194101971,
+  "sortino": 1.2541776041217207,
+  "vol": 0.20102844059504785,
+  "orders_per_week": 12.113446621735674,
+  "turnover_per_year": 4.402344757715356,
+  "avg_gross": 0.1796233848027832,
+  "max_gross": 0.7670695699222182,
+  "avg_net": 0.1796233848027832,
+  "time_in_market": 0.9163853667128489,
+  "time_at_cap": 0.0,
+  "pnl_price_x": 1.7223026850399221,
+  "pnl_funding_x": -0.3572341009646494,
+  "pnl_cost_x": -0.04185183809327324,
+  "longest_underwater_days": 942.1944444444445,
+  "worst_month": -0.10520538164601301,
+  "bust": false,
+  "years": 5.235350597003575,
+  "total_return": 1.3232167459820214,
+  "by_year": {
+   "2020": 0.2229477407637197,
+   "2021": 0.5302730735386938,
+   "2022": -0.11710499422643372,
+   "2023": 0.38690629639480023,
+   "2024": 0.09429171522679436,
+   "2025": -0.07354655059123949
+  },
+  "since_2021": {
+   "cagr": 0.13742104769872232,
+   "mdd": -0.24632008856647492,
+   "calmar": 0.5578962255919951,
+   "sharpe": 0.7627403288690284
+  },
+  "since_2022": {
+   "cagr": 0.05577557259804,
+   "mdd": -0.2200046647816074,
+   "calmar": 0.2535199544673604,
+   "sharpe": 0.4177944719034025
+  },
+  "since_2023": {
+   "cagr": 0.12094738291631324,
+   "mdd": -0.2200046647816074,
+   "calmar": 0.5497491748021542,
+   "sharpe": 0.7245686927164376
+  }
+ },
+ "capacity": {
+  "n_orders": 3303,
+  "n_without_volume": 0,
+  "p50": 4.964068304028821e-05,
+  "p99": 0.0005021400922686381,
+  "max": 0.00128698624675896,
+  "share_under_1pct": 1.0,
+  "worst_by_instrument": {
+   "eth": 0.0002470510768509828,
+   "btc": 8.509949947968391e-05,
+   "bch": 0.001100201393874531,
+   "link": 0.0003039493360123201,
+   "yfi": 0.0002997788208649156,
+   "ltc": 0.0003921898167515092,
+   "uni": 0.0006548114745611208,
+   "xrp": 9.744899676289113e-05,
+   "sushi": 0.0003232367343526172,
+   "xlm": 0.000527272711066931,
+   "ada": 0.00040299453299230036,
+   "bnb": 0.00128698624675896,
+   "eos": 0.0006929080498228276,
+   "dot": 0.00042578339989235735,
+   "mkr": 0.0006894988391217548,
+   "crv": 0.00041683525593757414,
+   "aave": 0.00027643205259445967,
+   "doge": 0.00010776090521994105,
+   "sxp": 0.000404803181685629,
+   "alpha": 0.00018112991502244638,
+   "trx": 0.0008098946229305215,
+   "grt": 0.00018949608470987376,
+   "xtz": 0.00044847338918416614,
+   "avax": 0.0002659416344332485,
+   "etc": 0.0006106429268104338,
+   "fil": 0.0003402092642003513,
+   "egld": 0.00036196198318100856,
+   "atom": 0.000621849966415868,
+   "vet": 0.00014959135288446855,
+   "sol": 0.0001352234717254522,
+   "matic": 0.00029122930464172276,
+   "enj": 0.00018192024844680457,
+   "theta": 0.00019264855364804447,
+   "ankr": 0.00032912946729324273,
+   "ksm": 0.0002107361476855984,
+   "1inch": 0.00015415248253385574,
+   "ont": 0.00034402121267584337,
+   "algo": 6.876279299033013e-05,
+   "qtum": 9.247485835217183e-05,
+   "chz": 0.0002561525099321997,
+   "neo": 8.397420546693374e-05,
+   "zec": 0.0001366910054176145,
+   "dash": 8.316224232352747e-05,
+   "ftm": 0.00021108139005489366,
+   "srm": 0.00019730090588997235,
+   "rune": 0.000358962122832165,
+   "iota": 3.7854177602762575e-05,
+   "xmr": 9.732920378709172e-05,
+   "waves": 0.000303895514203792,
+   "reef": 0.00034091226217727134,
+   "omg": 0.00010365465029110305,
+   "axs": 0.00018849814798479295,
+   "alice": 6.448153218382217e-05,
+   "sand": 0.0003857453412578979,
+   "luna": 7.070805100375036e-05,
+   "chr": 8.096058121823138e-05,
+   "icp": 0.0007149365070786419,
+   "comp": 0.00026969112506777993,
+   "1000shib": 0.000380058936987279,
+   "btt": 5.577022677733275e-05,
+   "bake": 0.00027038169116529106,
+   "dent": 0.00026733116421119205,
+   "kava": 0.00014396679262095673,
+   "near": 0.0002879199628672898,
+   "iost": 0.00012279182383948095,
+   "celr": 6.910176000097578e-05,
+   "coti": 0.00018141683574075077,
+   "one": 5.5322210235971396e-05,
+   "c98": 0.00023776869681313849,
+   "hbar": 0.00026593085216693944,
+   "hot": 0.00037444568004129,
+   "storj": 0.00019008738807559013,
+   "bat": 0.00026105770546699356,
+   "mask": 0.00028016175498142077,
+   "knc": 0.000247212467987242,
+   "rose": 0.00021467315092749687,
+   "dydx": 0.0008222697075888204,
+   "trb": 0.000188636495916662,
+   "ape": 0.0003996270487025928,
+   "op": 0.0002633276992209461,
+   "mana": 0.0002982321824857049,
+   "zil": 6.89879124280979e-05,
+   "snx": 0.0003469379364400127,
+   "gala": 0.00025318853439331297,
+   "ens": 0.0003728149812849441,
+   "people": 0.0012438969613547725,
+   "rsr": 9.477872087540976e-05,
+   "gmt": 0.00016275802916432023,
+   "lit": 0.0001943823208163993,
+   "apt": 0.0003442737638189988,
+   "ocean": 0.00029574998637540273,
+   "rlc": 0.0008668838605666024,
+   "ldo": 0.00022369627880557973,
+   "stg": 0.00039840204350788063,
+   "imx": 0.0005695813345185985,
+   "inj": 0.0008416204253907897,
+   "lina": 9.731932286395788e-05,
+   "fet": 0.00035551702997738496,
+   "magic": 0.00025582686223019546,
+   "rndr": 0.0005174942336759513,
+   "ctsi": 0.00012628629720182367,
+   "tomo": 0.00016391327659814184,
+   "cocos": 0.00026811119850857017,
+   "arpa": 6.044543462156716e-05,
+   "arb": 0.00035487247937627115,
+   "cfx": 0.00029403676235821786,
+   "id": 0.0002513001897707149,
+   "stx": 0.0003830179215940025,
+   "1000pepe": 0.0001631593806330787,
+   "mtl": 0.0003843608490572134,
+   "sui": 0.00031903259946338823,
+   "stmx": 0.001058541732973449,
+   "lpt": 0.00037769433369671233,
+   "blz": 0.0006614998243588948,
+   "unfi": 0.0008840322248946235,
+   "wld": 0.00017596090084123436,
+   "lqty": 0.00037228074083417456,
+   "lever": 0.0009548714933113056,
+   "blur": 0.00010343161657661076,
+   "sei": 0.0002858538218953647,
+   "1000lunc": 0.0001640443834181565,
+   "mina": 0.0005525320156892777,
+   "tia": 0.00013404771485313669,
+   "bsv": 0.00035955622281876504,
+   "astr": 0.00046791177622805893,
+   "pyth": 0.00014451439999417666,
+   "api3": 0.0008610191728229709,
+   "pendle": 0.00027890036223154793,
+   "ace": 0.0004940966098456679,
+   "1000sats": 0.00014176905927163895,
+   "jto": 0.00038052148455719763,
+   "ckb": 0.00024162330398666679,
+   "agix": 7.830688014867328e-05,
+   "arkm": 0.00013770282542569838,
+   "ordi": 8.049801231877389e-05,
+   "jasmy": 0.0009993277210438769,
+   "ai": 0.00010366708638573297,
+   "uma": 0.0002896871784750743,
+   "nfp": 0.0002043381909526664,
+   "alt": 8.790179356756095e-05,
+   "ygg": 0.0001859562707187131,
+   "jup": 0.0001766049463233212,
+   "ton": 0.00041226527315960614,
+   "high": 0.00020823508205245104,
+   "ar": 0.00013612597553269885,
+   "ondo": 0.00033431097498962,
+   "1000bonk": 0.00033622665648127875,
+   "ena": 0.0001012288644142909,
+   "1000floki": 0.0002487776453690282,
+   "w": 5.985535591353565e-05,
+   "aevo": 0.00023736943631709102,
+   "bnx": 0.00015569779979082257,
+   "bome": 0.0001282302786301625,
+   "saga": 6.03735742977802e-05,
+   "zro": 0.00012617344891461803,
+   "mew": 0.00018861057093266857,
+   "1000rats": 8.523194758733686e-05,
+   "io": 0.00012145585180522714,
+   "bigtime": 0.00016450821790286947,
+   "not": 7.283330015199894e-05,
+   "wif": 2.841528003806405e-05,
+   "tao": 0.00016220913235299452,
+   "turbo": 0.0002568689645918712,
+   "ark": 0.0004172602365658417,
+   "popcat": 8.359166307392057e-05,
+   "dogs": 0.00012484088248641563,
+   "cati": 6.0765129533650765e-05,
+   "render": 0.0001239489828611698,
+   "pol": 0.00019625465897656527,
+   "ethfi": 0.00012556429675148484,
+   "strk": 0.00011865580549605693,
+   "om": 0.0012275120509183074,
+   "auction": 1.1241563799441496e-05,
+   "move": 0.00012784722968361747,
+   "layer": 8.460787239893292e-05,
+   "s": 0.0004143900021519494,
+   "virtual": 0.0002939584249067334,
+   "ai16z": 6.54619743652e-05,
+   "bera": 0.0004394873733447336,
+   "pengu": 0.00024747310250407766,
+   "kaito": 0.0003077680078470498,
+   "fun": 0.00016368725200879288,
+   "spx": 0.00018237132851453835,
+   "bananas31": 3.221544766689034e-05,
+   "fartcoin": 1.548598377213944e-05,
+   "trump": 0.00026130814943681776,
+   "syrup": 0.00022474781529754697,
+   "hype": 0.00013178934539941534,
+   "bio": 6.496962689518716e-05,
+   "pump": 7.505492763754802e-05,
+   "pnut": 0.0001932353332975152,
+   "ip": 0.0004323444613026572,
+   "eigen": 0.00014129826702712292,
+   "zen": 6.0750569073865965e-05,
+   "wlfi": 0.00020863904840769866
+  },
+  "max_since_2022": 0.0012438969613547725
+ },
+ "small_account": {
+  "account": 2000.0,
+  "venue": "smallest minimum of the venues measured",
+  "largest_minimum_usd": 6.0,
+  "min_trade_share": 0.005,
+  "cagr": 0.1746987248374432,
+  "calmar": 0.7092345811263308,
+  "mdd": -0.24632008856647303,
+  "share_of_official_growth": 0.9999999999999771
+ },
+ "small_account_binance": {
+  "account": 2000.0,
+  "venue": "binance_usdm",
+  "largest_minimum_usd": 97.9186,
+  "min_trade_share": 0.0489593,
+  "cagr": 0.11619675063894386,
+  "calmar": 0.7713777871227392,
+  "mdd": -0.15063533404605933,
+  "share_of_official_growth": 0.6651264956115852
+ },
+ "marks": {
+  "a_lookahead": true,
+  "b_double_cost": true,
+  "c_late_15min": true,
+  "d_both_halves": true,
+  "e_years": true,
+  "f_neighbours": true,
+  "g_capacity": true
+ },
+ "is_candidate": true,
+ "failed": [],
+ "not_computed": [],
+ "seconds": 177.8,
+ "judge_sha": "709983861693f33f173ed7fab9839e34a3b8312a9648b6182294766eeabe47eb"
+}

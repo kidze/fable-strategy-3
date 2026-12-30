@@ -1,0 +1,94 @@
+{
+ "primary_ls": {
+  "cagr": 0.287,
+  "mdd": -0.332,
+  "calmar": 0.864,
+  "sharpe": 0.86,
+  "years": {
+   "2022": 0.041,
+   "2023": 0.023,
+   "2024": 1.185,
+   "2025": 0.174
+  }
+ },
+ "no_learning_ls": {
+  "cagr": -0.002,
+  "mdd": -0.57,
+  "calmar": -0.003,
+  "sharpe": 0.243,
+  "years": {
+   "2022": -0.367,
+   "2023": 0.6,
+   "2024": 0.058,
+   "2025": -0.074
+  }
+ },
+ "primary_lf": {
+  "cagr": 0.278,
+  "mdd": -0.272,
+  "calmar": 1.023,
+  "sharpe": 0.926,
+  "years": {
+   "2022": -0.168,
+   "2023": 0.382,
+   "2024": 1.151,
+   "2025": 0.076
+  }
+ },
+ "no_learning_lf": {
+  "cagr": 0.203,
+  "mdd": -0.38,
+  "calmar": 0.535,
+  "sharpe": 0.694,
+  "years": {
+   "2022": -0.338,
+   "2023": 0.942,
+   "2024": 0.736,
+   "2025": -0.064
+  }
+ },
+ "groups_removed": [
+  {
+   "removed": "price",
+   "learned_ls": 0.669,
+   "learned_lf": 0.853,
+   "twin_ls": 0.062,
+   "twin_lf": 0.462
+  },
+  {
+   "removed": "funding",
+   "learned_ls": 0.88,
+   "learned_lf": 0.895,
+   "twin_ls": 0.289,
+   "twin_lf": 0.764
+  },
+  {
+   "removed": "positioning",
+   "learned_ls": 0.823,
+   "learned_lf": 0.859,
+   "twin_ls": 0.116,
+   "twin_lf": 0.597
+  },
+  {
+   "removed": "onchain",
+   "learned_ls": 0.507,
+   "learned_lf": 0.752,
+   "twin_ls": 0.357,
+   "twin_lf": 0.783
+  },
+  {
+   "removed": "macro",
+   "learned_ls": 0.737,
+   "learned_lf": 0.754,
+   "twin_ls": 0.122,
+   "twin_lf": 0.623
+  },
+  {
+   "removed": "market",
+   "learned_ls": 1.064,
+   "learned_lf": 1.075,
+   "twin_ls": 0.175,
+   "twin_lf": 0.647
+  }
+ ]
+}
